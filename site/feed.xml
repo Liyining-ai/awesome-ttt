@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Awesome TTT — Curated Research</title>
+    <link>https://github.com/topics/test-time-training</link>
+    <description>Community-curated test-time training research. Updates follow human review.</description>
+    <item>
+      <title>ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories</title>
+      <link>https://arxiv.org/abs/2610.38255</link>
+      <guid>awesome-ttt:parattt-2026</guid>
+      <description>Iteratively refines inner-loop gradient trajectories to parallelize deep nonlinear fast-weight memories. [Efficient &amp; Parallel TTT; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>Select-TTT: Query-Conditioned Selective Fast Weight Updates for In-Place Test-Time Training</title>
+      <link>https://arxiv.org/abs/2610.36794</link>
+      <guid>awesome-ttt:select-ttt-2026</guid>
+      <description>Weights fast-memory writes by query relevance instead of updating every context chunk uniformly. [End-to-End &amp; In-Place; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models</title>
+      <link>https://arxiv.org/abs/2610.17434</link>
+      <guid>awesome-ttt:world-t3-2026</guid>
+      <description>Uses recursive least-squares updates for persistent pose-keyed visual memory in video world models. [Applications; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>Agentic-TTT: Training Test-Time Policy for Test-Time Training</title>
+      <link>https://arxiv.org/abs/2610.12002</link>
+      <guid>awesome-ttt:agentic-ttt-2026</guid>
+      <description>Learns a policy for deciding when and how to invoke test-time parameter adaptation. [Applications; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>DeltaTTT: Layerwise Optimization for Nonlinear Recurrent Memory</title>
+      <link>https://arxiv.org/abs/2610.08553</link>
+      <guid>awesome-ttt:delta-ttt-2026</guid>
+      <description>Replaces joint nonlinear inner optimization with layerwise local prediction targets and state-dependent delta updates. [Architecture &amp; Fast Weights; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>Universal Test-Time Training</title>
+      <link>https://arxiv.org/abs/2610.05484</link>
+      <guid>awesome-ttt:universal-ttt-2026</guid>
+      <description>Shares fast-weight memory across layers and time, including dense and MoE memory variants. [Architecture &amp; Fast Weights; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>PrimeTTT: Priming Test-Time Training for LLMs via Meta-Learned Initialization</title>
+      <link>https://aclanthology.org/2026.emnlp-main.271/</link>
+      <guid>awesome-ttt:primettt-2026</guid>
+      <description>Meta-learns prompt-specific LoRA initializations to improve the utility of test-time gradient updates. [End-to-End &amp; In-Place; EMNLP 2026]</description>
+    </item>
+    <item>
+      <title>ProTTT: Learning to Learn Semantic User Memory with Test-Time Training</title>
+      <link>https://arxiv.org/abs/2609.32564</link>
+      <guid>awesome-ttt:prottt-2026</guid>
+      <description>Meta-learns an initialization that compresses evolving user histories into lightweight semantic memory. [Applications; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>Modular TTT: Rethinking Test-Time Training as Composable Modules</title>
+      <link>https://arxiv.org/abs/2608.07110</link>
+      <guid>awesome-ttt:modular-ttt-2026</guid>
+      <description>Represents an inner learner as composable operations with train-view, backward and query-view rules. [Architecture &amp; Fast Weights; arXiv 2026]</description>
+    </item>
+    <item>
+      <title>Test-Time Training with Next-Token Prediction</title>
+      <link>https://arxiv.org/abs/2606.21803</link>
+      <guid>awesome-ttt:ttt-ntp-2026</guid>
+      <description>Aligns fast-weight writes with next-token prediction using next-position contextual representations. [End-to-End &amp; In-Place; EMNLP 2026 Findings]</description>
+    </item>
+    <item>
+      <title>In-Place Test-Time Training</title>
+      <link>https://arxiv.org/abs/2604.06169</link>
+      <guid>awesome-ttt:in-place-ttt-2026</guid>
+      <description>Reuses an existing Transformer MLP down-projection as fast weights for test-time adaptation. [End-to-End &amp; In-Place; ICLR 2026 (Oral)]</description>
+    </item>
+    <item>
+      <title>Test-Time Training with KV Binding Is Secretly Linear Attention</title>
+      <link>https://arxiv.org/abs/2602.21204</link>
+      <guid>awesome-ttt:ttt-linear-attention-2026</guid>
+      <description>Shows that broad KV-binding TTT formulations can be recast as learned linear-attention operators. [Theory &amp; Analysis; ICML 2026]</description>
+    </item>
+    <item>
+      <title>End-to-End Test-Time Training for Long Context</title>
+      <link>https://arxiv.org/abs/2512.23675</link>
+      <guid>awesome-ttt:ttt-e2e-2025</guid>
+      <description>Updates the main model on context via next-token prediction and meta-learns a suitable initialization. [End-to-End &amp; In-Place; arXiv 2025]</description>
+    </item>
+    <item>
+      <title>One-Minute Video Generation with Test-Time Training</title>
+      <link>https://openaccess.thecvf.com/content/CVPR2025/html/Dalal_One-Minute_Video_Generation_with_Test-Time_Training_CVPR_2025_paper.html</link>
+      <guid>awesome-ttt:ttt-one-minute-video-2025</guid>
+      <description>Inserts TTT memory layers into a diffusion Transformer to extend video generation to minute-long clips. [Applications; CVPR 2025]</description>
+    </item>
+    <item>
+      <title>Test-Time Training Done Right (LaCT)</title>
+      <link>https://arxiv.org/abs/2505.23884</link>
+      <guid>awesome-ttt:lact-2025</guid>
+      <description>Uses very large chunk updates to improve GPU utilization and scale nonlinear fast-weight memory. [Efficient &amp; Parallel TTT; ICLR 2026]</description>
+    </item>
+    <item>
+      <title>ATLAS: Learning to Optimally Memorize the Context at Test Time</title>
+      <link>https://arxiv.org/abs/2505.23735</link>
+      <guid>awesome-ttt:atlas-2025</guid>
+      <description>Expands long-term memory optimization to incorporate present and past context information. [Related Neural Memory; ICML 2026]</description>
+    </item>
+    <item>
+      <title>Titans: Learning to Memorize at Test Time</title>
+      <link>https://arxiv.org/abs/2501.00663</link>
+      <guid>awesome-ttt:titans-2025</guid>
+      <description>Combines attention with a neural long-term memory updated by a surprise-based learning rule. [Related Neural Memory; arXiv 2025]</description>
+    </item>
+    <item>
+      <title>Learning to (Learn at Test Time): RNNs with Expressive Hidden States</title>
+      <link>https://arxiv.org/abs/2407.04620</link>
+      <guid>awesome-ttt:ttt-layers-2024</guid>
+      <description>Introduces TTT-Linear and TTT-MLP, treating a trainable model as a recurrent hidden state. [Architecture &amp; Fast Weights; ICML 2025]</description>
+    </item>
+    <item>
+      <title>Test-Time Training on Video Streams</title>
+      <link>https://arxiv.org/abs/2307.05014</link>
+      <guid>awesome-ttt:ttt-video-streams-2023</guid>
+      <description>Adapts models on sequential video frames using a moving temporal window. [Applications; JMLR 2025]</description>
+    </item>
+    <item>
+      <title>Test-Time Training on Nearest Neighbors for Large Language Models</title>
+      <link>https://arxiv.org/abs/2305.18466</link>
+      <guid>awesome-ttt:ttt-nearest-neighbors-2023</guid>
+      <description>Fine-tunes language models on retrieved nearby sequences during inference rather than adding them to the prompt. [End-to-End &amp; In-Place; arXiv 2023]</description>
+    </item>
+    <item>
+      <title>Test-Time Training with Masked Autoencoders</title>
+      <link>https://arxiv.org/abs/2209.07522</link>
+      <guid>awesome-ttt:ttt-mae-2022</guid>
+      <description>Uses masked reconstruction as a per-image self-supervised objective for test-time adaptation. [Foundations &amp; TTA; NeurIPS 2022]</description>
+    </item>
+    <item>
+      <title>Test-Time Training with Self-Supervision for Generalization under Distribution Shifts</title>
+      <link>https://arxiv.org/abs/1909.13231</link>
+      <guid>awesome-ttt:ttt-original-2020</guid>
+      <description>Foundational test-time self-supervised adaptation on an unlabeled test example. [Foundations &amp; TTA; ICML 2020]</description>
+    </item>
+  </channel>
+</rss>

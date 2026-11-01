@@ -1,0 +1,89 @@
+"""Catalog validation and rendering utilities. Standard library only."""
+from __future__ import annotations
+import json
+import re
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = ROOT / 'data/papers.json'
+CATEGORIES = (
+    'Architecture & Fast Weights', 'Efficient & Parallel TTT',
+    'End-to-End & In-Place', 'Theory & Analysis', 'Applications',
+    'Foundations & TTA', 'Related Neural Memory',
+)
+TRACKS = ('core', 'foundation', 'related')
+TAGS = frozenset('agents adaptation adaptation-policy delta-rule diffusion distribution-shift exact-recurrence fast-weights framework kv-binding language-modeling large-chunk linear-attention long-context meta-learning moe multimodal neural-memory next-token-prediction nonlinear-memory online-learning optimization parallelism personalization pretrained-llm retrieval selective-memory shared-memory theory video vision world-model'.split())
+ID_PATTERN = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
+DATE_PATTERN = re.compile(r'^20\d\d-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01]))?$')
+ARXIV_PATTERN = re.compile(r'^\d{4}\.\d{4,5}$')
+
+
+def load_catalog(path: Path = CATALOG) -> list[dict]:
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def paper_link(p: dict) -> str:
+    return p.get('paper') or f"https://arxiv.org/abs/{p['arxiv']}"
+
+
+def validate(papers: list[dict]) -> list[str]:
+    errors = []
+    if not isinstance(papers, list):
+        return ['root must be a list']
+    ids, arxiv_ids, titles = set(), set(), set()
+    required = ('id', 'title', 'authors', 'date', 'venue', 'category', 'track', 'tags', 'summary', 'featured')
+    for index, p in enumerate(papers):
+        if not isinstance(p, dict):
+            errors.append(f'#{index}: record must be a dictionary'); continue
+        name = p.get('id', f'#{index}')
+        for field in required:
+            if field not in p:
+                errors.append(f'{name}: missing {field}')
+        if not isinstance(p.get('id'), str) or not ID_PATTERN.fullmatch(p['id']):
+            errors.append(f'{name}: invalid id')
+        if name in ids: errors.append(f'{name}: duplicate id')
+        ids.add(name)
+        for field in ('title', 'authors', 'venue', 'summary'):
+            if not isinstance(p.get(field), str) or not p[field].strip():
+                errors.append(f'{name}: invalid {field}')
+        if isinstance(p.get('title'), str):
+            title = p['title'].casefold()
+            if title in titles: errors.append(f'{name}: duplicate title')
+            titles.add(title)
+        if not isinstance(p.get('date'), str) or not DATE_PATTERN.fullmatch(p['date']):
+            errors.append(f'{name}: invalid date')
+        if p.get('category') not in CATEGORIES: errors.append(f'{name}: unknown category')
+        if p.get('track') not in TRACKS: errors.append(f'{name}: unknown track')
+        if type(p.get('featured')) is not bool: errors.append(f'{name}: featured must be bool')
+        if not isinstance(p.get('tags'), list) or not p['tags'] or any(not isinstance(t, str) or t not in TAGS for t in p['tags']):
+            errors.append(f'{name}: tags must be a nonempty list of allowed tags')
+        elif len(set(p['tags'])) != len(p['tags']):
+            errors.append(f'{name}: duplicate tags')
+        aid = p.get('arxiv')
+        if not aid and not p.get('paper'): errors.append(f'{name}: paper URL or arxiv ID required')
+        if aid:
+            if not isinstance(aid, str) or not ARXIV_PATTERN.fullmatch(aid):
+                errors.append(f'{name}: invalid arxiv ID')
+            if aid in arxiv_ids: errors.append(f'{name}: duplicate arxiv ID')
+            arxiv_ids.add(aid)
+        for field in ('code', 'project', 'paper'):
+            value = p.get(field, '')
+            if not isinstance(value, str):
+                errors.append(f'{name}: invalid URL type in {field}')
+            elif value and (urlsplit(value).scheme != 'https' or not urlsplit(value).netloc or urlsplit(value).username):
+                errors.append(f'{name}: {field} must be an HTTPS URL without embedded credentials')
+    return errors
+
+
+def sorted_papers(papers: list[dict]) -> list[dict]:
+    return sorted(papers, key=lambda p: (p['date'], p['id']), reverse=True)
+
+
+def stats(papers: list[dict]) -> dict:
+    return {'total': len(papers), 'core': sum(p['track'] == 'core' for p in papers),
+            'code': sum(bool(p.get('code')) for p in papers),
+            'years': dict(sorted(Counter(p['date'][:4] for p in papers).items())),
+            'categories': dict(Counter(p['category'] for p in papers)),
+            'tracks': dict(Counter(p['track'] for p in papers))}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An open, living research map of Test-Time Training, fast weights, nonlinear recurrent memory and long-context language models.">
+  <meta name="theme-color" content="#08111d">
+  <link rel="alternate" type="application/rss+xml" title="Awesome TTT research feed" href="./feed.xml">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <title>Awesome TTT · The living map of test-time learning</title>
+  <script src="./assets/catalog.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="identity" href="#top" aria-label="Awesome TTT home"><span class="mark" aria-hidden="true">✳</span><span>awesome<span class="identity-em">TTT</span><span class="identity-dot">.</span></span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#explore">Explore</a><a href="#landscape">Landscape</a><a href="#about">About</a>
+        <a class="nav-cta" href="../README.md" data-repo-file="README.md" id="repo-link" title="Repository documentation">Repository <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> OPEN RESEARCH INDEX <span class="eyebrow-separator">/</span> 2026 EDITION</div>
+          <h1 id="hero-title">Models that <span class="accent">learn</span><br>while they think<span class="accent">.</span></h1>
+          <p class="hero-description">The living research map of <strong>Test-Time Training</strong> — from online fast weights and expressive memory to long-context language models, efficient kernels, and real-world applications.</p>
+          <div class="hero-actions"><a class="primary-btn" href="#explore">Explore papers <span aria-hidden="true">↗</span></a><a class="secondary-btn" href="./feed.xml">Subscribe to updates <span aria-hidden="true">↗</span></a></div>
+          <p class="transparency"><span aria-hidden="true">◉</span> Human-curated · arXiv discovery automated daily after deployment</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="diagram-label top">INFERENCE-TIME MEMORY</div>
+          <div class="neural-scene"><div class="track-ring outer"></div><div class="track-ring mid"></div><div class="track-ring inner"></div><div class="node n1"></div><div class="node n2"></div><div class="node n3"></div><div class="node n4"></div><div class="node n5"></div><div class="core"><span class="core-small">θ</span><span class="core-caption">UPDATE</span></div><div class="ray r1"></div><div class="ray r2"></div><div class="ray r3"></div></div>
+          <div class="diagram-label bottom"><span>CONTEXT</span><span class="arrow">→</span><span>GRADIENT</span><span class="arrow">→</span><span>MEMORY</span></div>
+        </div>
+      </section>
+      <section class="metric-strip" aria-label="Catalog summary"><div><span class="metric" id="count-all">—</span><span class="metric-name">Curated papers</span></div><div><span class="metric" id="count-core">—</span><span class="metric-name">Core TTT works</span></div><div><span class="metric" id="count-code">—</span><span class="metric-name">With code links</span></div><div><span class="metric" id="count-years">—</span><span class="metric-name">Years of research</span></div></section>
+      <section class="section landscape" id="landscape">
+        <div class="section-heading"><div><p class="kicker">01 / RESEARCH LANDSCAPE</p><h2>One field. Multiple frontiers.</h2><p>Follow the research questions, not just a growing bibliography.</p></div><div class="muted-note">Tap a direction to filter papers ↘</div></div>
+        <div class="category-grid" id="category-grid" aria-label="Filter by research direction"></div>
+      </section>
+      <section class="section explore" id="explore">
+        <div class="section-heading"><div><p class="kicker">02 / THE PAPER INDEX</p><h2>Find your next paper.</h2><p>Search titles, authors, research tags, or methods. Every entry links to its source.</p></div><a href="./feed.xml" class="feed-link">RSS feed <span aria-hidden="true">↗</span></a></div>
+        <div class="explorer-panel"><div class="search-row"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search TTT, LaCT, nonlinear memory, authors..." autocomplete="off" aria-label="Search papers"><kbd>/</kbd></label><button id="reset" type="button" class="reset-btn">Reset filters ↺</button></div>
+          <div class="filter-row"><label>Research area<select id="filter-category" aria-label="Research area"><option value="all">All areas</option></select></label><label>Research track<select id="filter-track" aria-label="Research track"><option value="all">All tracks</option><option value="core">Core TTT</option><option value="foundation">Foundations</option><option value="related">Related memory</option></select></label><label>Year<select id="filter-year" aria-label="Year"><option value="all">All years</option></select></label><label>Code<select id="filter-code" aria-label="Code availability"><option value="all">All papers</option><option value="yes">Code available</option></select></label><label>Sort<select id="sort" aria-label="Sort papers"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="title">Title A–Z</option></select></label></div>
+          <div class="results-top"><div><span id="result-count">0 papers</span><span class="results-hint" id="results-hint"> across all research areas</span></div><label class="featured-switch"><input type="checkbox" id="featured-only"><span>Must-read only</span></label></div>
+          <div id="paper-list" class="paper-list" aria-live="polite"></div><div id="empty-state" class="empty-state" hidden><span>⌕</span><h3>No matching papers</h3><p>Try fewer filters or a broader search query.</p><button id="empty-reset" type="button" class="primary-btn">Clear filters</button></div>
+          <p class="catalog-note">A missing code link means <em>not verified in this catalog</em>, not necessarily that code does not exist. Dates denote first public preprint where known. <a href="../TAXONOMY.md" data-repo-file="TAXONOMY.md">Scope & taxonomy ↗</a></p>
+        </div>
+      </section>
+      <section class="section lower-grid" id="about"><div class="how-card"><p class="kicker">03 / HOW WE KEEP UP</p><h2>Automated discovery.<br><span class="accent">Human judgment.</span></h2><p>Each day, a lightweight bot searches new arXiv metadata, deduplicates it and opens reviewable candidates. Maintainers verify the scope, update mechanism, date, and code before an entry joins the curated index.</p><div class="process"><span>arXiv</span><b>→</b><span>Candidate PR</span><b>→</b><span>Review</span><b>→</b><span>Catalog + RSS</span></div></div><div class="contribute-card"><p class="kicker">OPEN COMMUNITY</p><h3>Research moves fast.<br>Help the map keep up.</h3><p>Know a missing paper, better implementation, or taxonomy correction? Contributions are welcome.</p><a class="primary-btn" href="../CONTRIBUTING.md" data-repo-file="CONTRIBUTING.md">Contribution guide <span aria-hidden="true">↗</span></a><div class="smallprint">The live site is compiled from an auditable JSON catalog. No user accounts or tracking pixels.</div></div></section>
+    </main>
+    <footer><div class="footer-brand">✳ awesomeTTT<span>.</span></div><span>Curated with care for the research community · <span id="year-footer">2026</span></span><a href="https://github.com/huskydoge/Awesome-Loop-Models" target="_blank" rel="noopener noreferrer">Inspired by Awesome Loop Models ↗</a></footer>
+  </div>
+</body>
+</html>

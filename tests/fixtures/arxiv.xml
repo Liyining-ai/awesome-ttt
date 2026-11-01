@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry><id>http://arxiv.org/abs/2610.99999v2</id><title>Test-Time Training with Fast Weights for Memory</title><summary>Test-time training improves nonlinear memory with fast weights.</summary><published>2026-10-30T08:00:00Z</published><updated>2026-10-31T08:00:00Z</updated><author><name>Jane Doe</name></author></entry>
+  <entry><id>http://arxiv.org/abs/2610.99998v1</id><title>Test-Time Scaling without Parameter Updates</title><summary>We use search and more compute only.</summary><published>2026-10-30T08:00:00Z</published><updated>2026-10-31T08:00:00Z</updated><author><name>John Doe</name></author></entry>
+</feed>
