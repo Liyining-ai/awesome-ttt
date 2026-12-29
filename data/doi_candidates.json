@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "title": "Position as Structure: Scaling Attention-Free, Position-Encoding-Free Language Models via Dyadic Fenwick Trees and Associative Fast-Weight Memory",
+    "date": "2026-12-22",
+    "url": "https://doi.org/10.5281/zenodo.25514621",
+    "venue": "Zenodo",
+    "authors": "Merna Hafez",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "Spectral Cone Geometry for Local Intelligence: Zero-Optimizer-State Geometric Test-Time Training and Bit-Packed Cone-Debiased KV Compression from 4B Dense Models to 35B Hybrid Sparse MoEs",
+    "date": "2026-12-21",
+    "url": "https://doi.org/10.5281/zenodo.25502869",
+    "venue": "Zenodo",
+    "authors": "C.Aleman",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "When Is an Online Update Worth the Compute? Efficacy, Boundaries, and Real-Series Evaluation of Frustration-Gated Test-Time Training",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.5281/zenodo.25269904",
+    "venue": "Zenodo",
+    "authors": "邢克明",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "Vortex: Separating Recall, Binding, and Revision in Recurrent Fast-Weight Memory",
+    "date": "2026-12-14",
+    "url": "https://doi.org/10.6084/m9.figshare.35308915.v1",
+    "venue": "Figshare",
+    "authors": "Qiucheng Gong",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "Session-Persistent Test-Time Training for Language Models: Transfer and Interference of a Carried Fast Weigh",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.5281/zenodo.24722720",
+    "venue": "Zenodo",
+    "authors": "Suchitra Malimbada, Roshan Dharshana Yapa",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "Polyphase TTT: Reducing Chunk-Boundary Sensitivity in Frozen Test-Time Training Models",
+    "date": "2026-11-26",
+    "url": "https://doi.org/10.21203/rs.3.rs-11872967/v1",
+    "venue": "Research Square",
+    "authors": "Dian Yu",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "A Query Update Is Not a Memory Write: What Test-Time Training on a Long Context Changes, Why Its Advantage Over Thinking Tokens Narrows Outside the Setup That Produced It, and the Controls That Would Credit the Gradient",
+    "date": "2026-11-18",
+    "url": "https://doi.org/10.5281/zenodo.24344792",
+    "venue": "Zenodo",
+    "authors": "Pranay M. Mahendrakar",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "PointT3: Simple Test-Time Training for point cloud analysis",
+    "date": "2026-11-10",
+    "url": "https://doi.org/10.1016/j.patcog.2026.115320",
+    "venue": "Pattern Recognition",
+    "authors": "Song Zhao, Xuejie Zhang, Jin Wang, Meng Liu, Xiaobing Zhou",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "AuditRxn: Auditable Fast-Weight Memories for Multi-Step Chemical Reaction Prefix-Prediction",
+    "date": "2026-11-05",
+    "url": "https://doi.org/10.26434/chemrxiv.15011769/v1",
+    "venue": "ChemRxiv",
+    "authors": "Ardit Hoxha, Erion Kola, Besnik Shehu, Klajdi Dervishi, Anisa Leka",
+    "status": "UNVERIFIED — requires human review"
+  }
+]

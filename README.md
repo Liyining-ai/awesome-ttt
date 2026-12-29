@@ -9,13 +9,13 @@
 <!-- CATALOG:START -->
 ## Recent papers and posts
 
-**62 papers** (22 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
+**89 papers** (22 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
 
 | Published | Type | Title |
 | :--- | :--- | :--- |
 | 2026-12-22 | Paper · Auto | [PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation](https://arxiv.org/abs/2612.40781) |
-| 2026-12-18 | Paper · Auto | [Robust neural inference for gravitational waves through test-time adaptation](https://arxiv.org/abs/2612.31042) |
-| 2026-12-18 | Paper · Auto | [CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training](https://arxiv.org/abs/2612.30624) |
+| 2026-12-22 | Paper · Auto | [Position as Structure: Scaling Attention-Free, Position-Encoding-Free Language Models via Dyadic Fenwick Trees and Associative Fast-Weight Memory](https://doi.org/10.5281/zenodo.25514621) |
+| 2026-12-21 | Paper · Auto | [Spectral Cone Geometry for Local Intelligence: Zero-Optimizer-State Geometric Test-Time Training and Bit-Packed Cone-Debiased KV Compression from 4B Dense Models to 35B Hybrid Sparse MoEs](https://doi.org/10.5281/zenodo.25502869) |
 | 2026-12-16 | Blog · Auto | [Test-Time Generation](https://zefancai.com/en/blog/ttg/) |
 | 2026-12-02 | Blog · Curated | [Universal Test-Time Training](https://zefancai.com/en/blog/uttt/) |
 <!-- CATALOG:END -->

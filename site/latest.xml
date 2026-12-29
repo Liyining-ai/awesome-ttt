@@ -14,6 +14,24 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] Position as Structure: Scaling Attention-Free, Position-Encoding-Free Language Models via Dyadic Fenwick Trees and Associative Fast-Weight Memory</title>
+      <link>https://doi.org/10.5281/zenodo.25514621</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.25514621</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — Merna Hafez</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Spectral Cone Geometry for Local Intelligence: Zero-Optimizer-State Geometric Test-Time Training and Bit-Packed Cone-Debiased KV Compression from 4B Dense Models to 35B Hybrid Sparse MoEs</title>
+      <link>https://doi.org/10.5281/zenodo.25502869</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.25502869</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — C.Aleman</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] Robust neural inference for gravitational waves through test-time adaptation</title>
       <link>https://arxiv.org/abs/2612.31042</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.31042</guid>
@@ -29,6 +47,15 @@
       <category>paper</category>
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Shengzhe Gan, Zijian Wu, Xinglei Yu, Mazeyu Ji, Haowen Gong et al.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation</title>
+      <link>https://arxiv.org/abs/2612.30389</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.30389</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Choo Sin Wai, Dake Zhong, Jingye Zhang, Zirong Ding, Kangjie Chen et al.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -86,6 +113,24 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models</title>
+      <link>https://arxiv.org/abs/2612.25816</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25816</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yuxiang Wang, Kunyu Feng, Haoning Xu, Shengbo Cai, Yingda Shen et al.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] When Is an Online Update Worth the Compute? Efficacy, Boundaries, and Real-Series Evaluation of Frustration-Gated Test-Time Training</title>
+      <link>https://doi.org/10.5281/zenodo.25269904</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.25269904</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — 邢克明</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] Test-Time Generation</title>
       <link>https://zefancai.com/en/blog/ttg/</link>
       <guid isPermaLink="false">https://zefancai.com/en/blog/ttg/</guid>
@@ -113,12 +158,39 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection</title>
+      <link>https://arxiv.org/abs/2612.23687</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.23687</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Tianyi Ma, Feng Xue, Dayou Huang, Xurui Li, Shilei Zeng et al.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] How Far Can Associative Learning Take a Pretrained Language Model?</title>
+      <link>https://arxiv.org/abs/2612.23547</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.23547</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Maxwell Fung, Arman Omidvar</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] How Far Must Gradients Travel in Fast-Weight Language Models?</title>
       <link>https://arxiv.org/abs/2612.23341</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.23341</guid>
       <category>paper</category>
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Marcus Armstrong</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Vortex: Separating Recall, Binding, and Revision in Recurrent Fast-Weight Memory</title>
+      <link>https://doi.org/10.6084/m9.figshare.35308915.v1</link>
+      <guid isPermaLink="false">https://doi.org/10.6084/m9.figshare.35308915.v1</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Figshare · Unreviewed — Qiucheng Gong</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -149,6 +221,33 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] GG4D: Geometry-Guided Dynamic Novel-View Synthesis</title>
+      <link>https://arxiv.org/abs/2612.12890</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12890</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Daeyeon Kim, Jinhyeok Kim, Jungeon Kim, Kyuwon Kim, Sunghyun Cho</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Sparse Gradient Merging for Test-Time Adaptation of Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.12865</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12865</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Nicolas Richet, Nairouz Mrabah, Ismail Ben Ayed, Eric Granger</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2612.12304</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12304</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Xinying Yi, Jingjing Jiang, Chao Ma</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models</title>
       <link>https://arxiv.org/abs/2612.11112</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.11112</guid>
@@ -167,12 +266,39 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</title>
+      <link>https://arxiv.org/abs/2612.04347</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04347</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Duochao Shi, Weijie Wang, Donny Y. Chen, Huanyi Zheng, Jia-Wang Bian et al.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT</title>
+      <link>https://arxiv.org/abs/2612.03732</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.03732</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yao Shan, Xingyu Chen, Yuliang Xiu, Naiyan Wang</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos</title>
       <link>https://arxiv.org/abs/2612.03722</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.03722</guid>
       <category>paper</category>
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Zihao Wu, Bohan Zeng, Kuo Wang, Yifan Dai, Yuran Wang et al.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision</title>
+      <link>https://arxiv.org/abs/2612.03543</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.03543</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Riku Inoue, Yu Mitsuzumi, Tomoyasu Shimada, Shogo Sato, Kazuhiko Murasaki et al.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -201,6 +327,15 @@
       <category>Curated</category>
       <description>Zefan Cai · Curated — An interactive walkthrough of how several layers can read from and write to the same fast weights.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Session-Persistent Test-Time Training for Language Models: Transfer and Interference of a Carried Fast Weigh</title>
+      <link>https://doi.org/10.5281/zenodo.24722720</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.24722720</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — Suchitra Malimbada, Roshan Dharshana Yapa</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>[Unreviewed] ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection</title>
@@ -257,6 +392,24 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] Dynamic Duos for Reliable Test-Time Adaptation: Two Models are Better than One</title>
+      <link>https://arxiv.org/abs/2611.35347</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35347</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Alexandre St-Aubin, Evan Shelhamer</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Polyphase TTT: Reducing Chunk-Boundary Sensitivity in Frozen Test-Time Training Models</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11872967/v1</link>
+      <guid isPermaLink="false">https://doi.org/10.21203/rs.3.rs-11872967/v1</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Research Square · Unreviewed — Dian Yu</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation</title>
       <link>https://arxiv.org/abs/2611.34560</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.34560</guid>
@@ -273,6 +426,24 @@
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Xiangkai Ma, Zhihao Yuan, Linbo Zhai, Xinyi Wang, Junjie Wang et al.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Coordinating Perception and Planning for Test-Time Adaptation in End-to-End Driving under Distribution Shifts</title>
+      <link>https://arxiv.org/abs/2611.30739</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.30739</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Shiyu Fang, Yiming Cui, Qihang Huang, Zhan Chen, Collister Chua et al.</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning in Large Language Models</title>
+      <link>https://arxiv.org/abs/2611.29532</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.29532</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Honghao Feng, Shanhan Qu, Kai Tong, Shuquan Man, Huiping Zhuang</description>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>[Unreviewed] What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach</title>
@@ -302,6 +473,15 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] CAMA: Calibrated Anti-Collapse Marginal Alignment for Test-Time Adaptation of Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2611.28461</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.28461</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Jinho Kang, Yunhui Guo</description>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation</title>
       <link>https://arxiv.org/abs/2611.27219</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.27219</guid>
@@ -318,6 +498,15 @@
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Sheng Cheng, Deqian Kong</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] A Query Update Is Not a Memory Write: What Test-Time Training on a Long Context Changes, Why Its Advantage Over Thinking Tokens Narrows Outside the Setup That Produced It, and the Controls That Would Credit the Gradient</title>
+      <link>https://doi.org/10.5281/zenodo.24344792</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.24344792</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — Pranay M. Mahendrakar</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>[Unreviewed] FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies</title>
@@ -338,6 +527,15 @@
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] Mutable Inference: Architecting LLM Accelerators for Inference-Time Learning</title>
+      <link>https://arxiv.org/abs/2611.18523</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.18523</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yimin Gao, Liangtao Dai, Melika Morsali, Junting Huo, Mircea Stan</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models</title>
       <link>https://arxiv.org/abs/2611.17331</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.17331</guid>
@@ -347,6 +545,24 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] What Entropy-Based View Selection Cannot See: An Audit of Test-Time Adaptation for Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2611.14686</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.14686</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Sivasuthan Sukumar, Uthayasanker Thayasivam</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] PointT3: Simple Test-Time Training for point cloud analysis</title>
+      <link>https://doi.org/10.1016/j.patcog.2026.115320</link>
+      <guid isPermaLink="false">https://doi.org/10.1016/j.patcog.2026.115320</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Pattern Recognition · Unreviewed — Song Zhao, Xuejie Zhang, Jin Wang, Meng Liu, Xiaobing Zhou</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time</title>
       <link>https://arxiv.org/abs/2611.12324</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.12324</guid>
@@ -354,6 +570,24 @@
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Ku Onoda, Haruto Kawano, Shota Takashiro, Kohei Hayashi</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] AuditRxn: Auditable Fast-Weight Memories for Multi-Step Chemical Reaction Prefix-Prediction</title>
+      <link>https://doi.org/10.26434/chemrxiv.15011769/v1</link>
+      <guid isPermaLink="false">https://doi.org/10.26434/chemrxiv.15011769/v1</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>ChemRxiv · Unreviewed — Ardit Hoxha, Erion Kola, Besnik Shehu, Klajdi Dervishi, Anisa Leka</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Going Deeper With Memories</title>
+      <link>https://arxiv.org/abs/2611.05255</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.05255</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Afshin Khadangi</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>[Unreviewed] Anchor: Augmented Cross-Layer Recurrent State for Long-Context Retrieval in Test-Time Training</title>
@@ -380,6 +614,15 @@
       <category>paper</category>
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Haotian Wu, Zeming Chen, Hao Zhao, Antoine Bosselut</description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] MIRA: Mutual Information guided calibration for Reliable Test-Time Adaptation</title>
+      <link>https://arxiv.org/abs/2611.02003</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.02003</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Hyeongyu Kim, Mingyeong Jang, Youngjun Song, GeonHui Han, Dosik Hwang</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

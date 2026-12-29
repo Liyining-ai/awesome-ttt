@@ -39,6 +39,19 @@
     "status": "UNVERIFIED — requires human review"
   },
   {
+    "arxiv": "2612.30389",
+    "title": "Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation",
+    "authors": "Choo Sin Wai, Dake Zhong, Jingye Zhang, Zirong Ding, Kangjie Chen et al.",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "paper": "https://arxiv.org/abs/2612.30389",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.30232",
     "title": "TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation",
     "authors": "Jiayi Yuan, De Wen Soh, Na Zhao",
@@ -118,6 +131,19 @@
     "status": "UNVERIFIED — requires human review"
   },
   {
+    "arxiv": "2612.25816",
+    "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+    "authors": "Yuxiang Wang, Kunyu Feng, Haoning Xu, Shengbo Cai, Yingda Shen et al.",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "paper": "https://arxiv.org/abs/2612.25816",
+    "keywords": [
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.24498",
     "title": "Modular Counting in Fast-Weight Memories with Frozen Gradients",
     "authors": "Yunhe Li, Haoyu Zhang, Tao Jiang, Linqi Song",
@@ -141,6 +167,34 @@
     "keywords": [
       "test time training",
       "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.23687",
+    "title": "AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection",
+    "authors": "Tianyi Ma, Feng Xue, Dayou Huang, Xurui Li, Shilei Zeng et al.",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "paper": "https://arxiv.org/abs/2612.23687",
+    "keywords": [
+      "test time training",
+      "test time trainable"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.23547",
+    "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
+    "authors": "Maxwell Fung, Arman Omidvar",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "paper": "https://arxiv.org/abs/2612.23547",
+    "keywords": [
+      "long context",
+      "inference time training"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
@@ -201,6 +255,45 @@
     "status": "UNVERIFIED — requires human review"
   },
   {
+    "arxiv": "2612.12890",
+    "title": "GG4D: Geometry-Guided Dynamic Novel-View Synthesis",
+    "authors": "Daeyeon Kim, Jinhyeok Kim, Jungeon Kim, Kyuwon Kim, Sunghyun Cho",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "paper": "https://arxiv.org/abs/2612.12890",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.12865",
+    "title": "Sparse Gradient Merging for Test-Time Adaptation of Vision-Language Models",
+    "authors": "Nicolas Richet, Nairouz Mrabah, Ismail Ben Ayed, Eric Granger",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "paper": "https://arxiv.org/abs/2612.12865",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.12304",
+    "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+    "authors": "Xinying Yi, Jingjing Jiang, Chao Ma",
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "paper": "https://arxiv.org/abs/2612.12304",
+    "keywords": [
+      "test time reinforcement learning"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.11112",
     "title": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
     "authors": "YiZhan Qu, Ziming Liu, Di Yang, Qinghong Sun, Leichen Wang et al.",
@@ -228,6 +321,32 @@
     "status": "UNVERIFIED — requires human review"
   },
   {
+    "arxiv": "2612.04347",
+    "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+    "authors": "Duochao Shi, Weijie Wang, Donny Y. Chen, Huanyi Zheng, Jia-Wang Bian et al.",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "paper": "https://arxiv.org/abs/2612.04347",
+    "keywords": [
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.03732",
+    "title": "AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT",
+    "authors": "Yao Shan, Xingyu Chen, Yuliang Xiu, Naiyan Wang",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "paper": "https://arxiv.org/abs/2612.03732",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.03722",
     "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
     "authors": "Zihao Wu, Bohan Zeng, Kuo Wang, Yifan Dai, Yuran Wang et al.",
@@ -237,6 +356,19 @@
     "keywords": [
       "test time training",
       "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.03543",
+    "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+    "authors": "Riku Inoue, Yu Mitsuzumi, Tomoyasu Shimada, Shogo Sato, Kazuhiko Murasaki et al.",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "paper": "https://arxiv.org/abs/2612.03543",
+    "keywords": [
+      "test time adaptation"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
@@ -349,6 +481,19 @@
     "status": "UNVERIFIED — requires human review"
   },
   {
+    "arxiv": "2611.35347",
+    "title": "Dynamic Duos for Reliable Test-Time Adaptation: Two Models are Better than One",
+    "authors": "Alexandre St-Aubin, Evan Shelhamer",
+    "published": "2026-11-26",
+    "updated": "2026-12-15",
+    "paper": "https://arxiv.org/abs/2611.35347",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2611.34560",
     "title": "M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation",
     "authors": "Liufan Tan, Tong Wang, Yuehao Yin, Jian Chen, Yihang Yin et al.",
@@ -372,6 +517,32 @@
     "keywords": [
       "test time training",
       "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2611.30739",
+    "title": "Coordinating Perception and Planning for Test-Time Adaptation in End-to-End Driving under Distribution Shifts",
+    "authors": "Shiyu Fang, Yiming Cui, Qihang Huang, Zhan Chen, Collister Chua et al.",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "paper": "https://arxiv.org/abs/2611.30739",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2611.29532",
+    "title": "Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning in Large Language Models",
+    "authors": "Honghao Feng, Shanhan Qu, Kai Tong, Shuquan Man, Huiping Zhuang",
+    "published": "2026-11-22",
+    "updated": "2026-11-22",
+    "paper": "https://arxiv.org/abs/2611.29532",
+    "keywords": [
+      "test time learning"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
@@ -412,6 +583,19 @@
     "paper": "https://arxiv.org/abs/2611.28972",
     "keywords": [
       "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2611.28461",
+    "title": "CAMA: Calibrated Anti-Collapse Marginal Alignment for Test-Time Adaptation of Vision-Language Models",
+    "authors": "Jinho Kang, Yunhui Guo",
+    "published": "2026-11-21",
+    "updated": "2026-11-21",
+    "paper": "https://arxiv.org/abs/2611.28461",
+    "keywords": [
+      "test time adaptation"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
@@ -465,8 +649,21 @@
     "updated": "2026-11-15",
     "paper": "https://arxiv.org/abs/2611.20258",
     "keywords": [
-      "test time training",
-      "test time learning"
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2611.18523",
+    "title": "Mutable Inference: Architecting LLM Accelerators for Inference-Time Learning",
+    "authors": "Yimin Gao, Liangtao Dai, Melika Morsali, Junting Huo, Mircea Stan",
+    "published": "2026-11-13",
+    "updated": "2026-11-13",
+    "paper": "https://arxiv.org/abs/2611.18523",
+    "keywords": [
+      "long context",
+      "inference time learning"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
@@ -487,6 +684,19 @@
     "status": "UNVERIFIED — requires human review"
   },
   {
+    "arxiv": "2611.14686",
+    "title": "What Entropy-Based View Selection Cannot See: An Audit of Test-Time Adaptation for Vision-Language Models",
+    "authors": "Sivasuthan Sukumar, Uthayasanker Thayasivam",
+    "published": "2026-11-10",
+    "updated": "2026-11-10",
+    "paper": "https://arxiv.org/abs/2611.14686",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2611.12324",
     "title": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time",
     "authors": "Ku Onoda, Haruto Kawano, Shota Takashiro, Kohei Hayashi",
@@ -496,6 +706,19 @@
     "keywords": [
       "test time training",
       "test time learning"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2611.05255",
+    "title": "Going Deeper With Memories",
+    "authors": "Afshin Khadangi",
+    "published": "2026-11-03",
+    "updated": "2026-11-03",
+    "paper": "https://arxiv.org/abs/2611.05255",
+    "keywords": [
+      "fast weight"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
@@ -537,6 +760,19 @@
     "paper": "https://arxiv.org/abs/2611.02104",
     "keywords": [
       "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2611.02003",
+    "title": "MIRA: Mutual Information guided calibration for Reliable Test-Time Adaptation",
+    "authors": "Hyeongyu Kim, Mingyeong Jang, Youngjun Song, GeonHui Han, Dosik Hwang",
+    "published": "2026-11-01",
+    "updated": "2026-11-01",
+    "paper": "https://arxiv.org/abs/2611.02003",
+    "keywords": [
+      "test time adaptation"
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"

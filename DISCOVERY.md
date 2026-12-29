@@ -7,4 +7,5 @@ Each row links to a scan that saved a snapshot. Dates use Beijing time. **New** 
 <!-- RUNS -->
 | Date | Trigger | Sources checked | New papers | New posts |
 | :--- | :--- | ---: | ---: | ---: |
+| 2026-12-29 | [Manual](https://github.com/Liyining-ai/awesome-ttt/actions/runs/52448390773) | 14/14 | 27 | 0 |
 | 2026-12-29 | [Manual](https://github.com/Liyining-ai/awesome-ttt/actions/runs/52442396976) | 9/9 | 0 | 0 |
