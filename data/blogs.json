@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Universal Test-Time Training",
+    "date": "2026-12-02",
+    "source": "Zefan Cai",
+    "url": "https://zefancai.com/en/blog/uttt/",
+    "summary": "An interactive walkthrough of how several layers can read from and write to the same fast weights.",
+    "paper_id": "universal-ttt-2026"
+  },
+  {
+    "title": "Reimagining LLM Memory: Using Context as Training Data Unlocks Models That Learn at Test-Time",
+    "date": "2026-01-09",
+    "source": "NVIDIA Technical Blog",
+    "url": "https://developer.nvidia.com/blog/reimagining-llm-memory-using-context-as-training-data-unlocks-models-that-learn-at-test-time/",
+    "summary": "Yu Sun and Yejin Choi explain how next-token prediction can compress context into model weights and where meta-training adds cost.",
+    "paper_id": "ttt-e2e-2025"
+  },
+  {
+    "title": "Titans + MIRAS: Helping AI have long-term memory",
+    "date": "2025-12-04",
+    "source": "Google Research",
+    "url": "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/",
+    "summary": "A look at related neural memory models that use surprise to decide what to retain.",
+    "paper_id": "titans-2025"
+  },
+  {
+    "title": "The Rise of Test-Time Training",
+    "date": "2025-07-07",
+    "source": "Yingfa Chen",
+    "url": "https://chen-yingfa.github.io/research_posts/2025-rise-of-ttt/",
+    "summary": "Derives linear attention and the delta rule from different learning objectives, then examines the cost of chunked updates.",
+    "paper_id": "lact-2025"
+  },
+  {
+    "title": "Implementating Test-Time Training - Part 1",
+    "date": "2025-03-19",
+    "source": "Yingfa Chen",
+    "url": "https://chen-yingfa.github.io/research_posts/2025-ttt-implementation/",
+    "summary": "Implementation notes on the dual form for linear and multilayer fast weights.",
+    "paper_id": "ttt-layers-2024"
+  }
+]

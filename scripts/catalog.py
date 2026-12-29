@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -72,7 +73,7 @@ def validate(papers: list[dict]) -> list[str]:
             value = p.get(field, '')
             if not isinstance(value, str):
                 errors.append(f'{name}: invalid URL type in {field}')
-            elif value and (urlsplit(value).scheme != 'https' or not urlsplit(value).netloc or urlsplit(value).username):
+            elif value and not safe_url(value):
                 errors.append(f'{name}: {field} must be an HTTPS URL without embedded credentials')
     return errors
 
@@ -87,3 +88,68 @@ def stats(papers: list[dict]) -> dict:
             'years': dict(sorted(Counter(p['date'][:4] for p in papers).items())),
             'categories': dict(Counter(p['category'] for p in papers)),
             'tracks': dict(Counter(p['track'] for p in papers))}
+
+def title_key(title: str) -> str:
+    return re.sub(r'[\W_]+', ' ', title.casefold()).strip()
+
+
+def safe_url(value: str) -> bool:
+    if not isinstance(value, str) or re.search(r'[\s\\\x00-\x1f]', value):
+        return False
+    try:
+        parts = urlsplit(value)
+        return (parts.scheme == 'https' and bool(parts.hostname) and parts.username is None
+                and parts.port in (None, 443))
+    except ValueError:
+        return False
+
+
+def research_index(papers: list[dict], data: Path = ROOT / 'data') -> dict:
+    """Create a common display format while keeping the four input lists independent."""
+    by_id = {p['id']: p for p in papers}
+    rows = [dict(p, kind='paper', curated=True, url=paper_link(p)) for p in papers]
+    ids = {p.get('arxiv') for p in papers}
+    titles = {title_key(p['title']) for p in papers}
+    for p in load_catalog(data / 'candidates.json'):
+        aid = p['arxiv']
+        if not ARXIV_PATTERN.fullmatch(aid):
+            raise ValueError('Invalid candidate arXiv ID')
+        if aid in ids or title_key(p['title']) in titles:
+            continue
+        ids.add(aid)
+        titles.add(title_key(p['title']))
+        rows.append(dict(kind='paper', curated=False, arxiv=aid, title=p['title'],
+                         authors=p['authors'], date=p['published'], venue='arXiv',
+                         tags=p['keywords'], url=f'https://arxiv.org/abs/{aid}'))
+
+    urls, titles = set(), set()
+    for name, curated in [('blogs', True), ('blog_candidates', False)]:
+        for post in load_catalog(data / (name + '.json')):
+            url, key = post['url'].rstrip('/'), title_key(post['title'])
+            if not safe_url(post['url']) or not post['source'].strip():
+                raise ValueError('Invalid blog source or URL')
+            if url in urls or key in titles:
+                if curated:
+                    raise ValueError('Duplicate curated blog')
+                continue
+            urls.add(url)
+            titles.add(key)
+            row = dict(kind='blog', title=post['title'], venue=post['source'],
+                       curated=curated, date=post['date'], url=post['url'])
+            if curated:
+                row['summary'] = post['summary']
+                if pid := post.get('paper_id'):
+                    row['relatedPaper'] = paper_link(by_id[pid])
+                    row['category'] = by_id[pid]['category']
+                    row['tags'] = by_id[pid]['tags']
+            rows.append(row)
+
+    for row in rows:
+        day = row['date']
+        if not row['title'].strip() or not DATE_PATTERN.fullmatch(day):
+            raise ValueError(f"Invalid metadata for {row['url']}")
+        date.fromisoformat(day if len(day) == 10 else day + '-01')
+    scans = load_catalog(data / 'last_scan.json')
+    sources = ['arXiv', *load_catalog(data / 'sources.json')]
+    return {'items': sorted(rows, key=lambda p: p['date'], reverse=True),
+            'scans': {s: scans.get(s) for s in sources}, 'categories': list(CATEGORIES)}
