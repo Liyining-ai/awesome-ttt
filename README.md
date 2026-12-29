@@ -9,13 +9,13 @@
 <!-- CATALOG:START -->
 ## Recent papers and posts
 
-**245 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
+**248 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
 
 | Published | Type | Title |
 | :--- | :--- | :--- |
-| 2026-12-22 | Paper · Auto | [PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation](https://arxiv.org/abs/2612.40781) |
-| 2026-12-22 | Paper · Auto | [Position as Structure: Scaling Attention-Free, Position-Encoding-Free Language Models via Dyadic Fenwick Trees and Associative Fast-Weight Memory](https://doi.org/10.5281/zenodo.25514621) |
-| 2026-12-21 | Paper · Auto | [Spectral Cone Geometry for Local Intelligence: Zero-Optimizer-State Geometric Test-Time Training and Bit-Packed Cone-Debiased KV Compression from 4B Dense Models to 35B Hybrid Sparse MoEs](https://doi.org/10.5281/zenodo.25502869) |
+| 2026-12-28 | Paper · Auto | [Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation](https://arxiv.org/abs/2612.44892) |
+| 2026-12-28 | Paper · Auto | [DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency](https://arxiv.org/abs/2612.44342) |
+| 2026-12-28 | Paper · Auto | [Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery](https://arxiv.org/abs/2612.44312) |
 | 2026-12-16 | Blog · Auto | [Test-Time Generation](https://zefancai.com/en/blog/ttg/) |
 | 2026-12-02 | Blog · Curated | [Universal Test-Time Training](https://zefancai.com/en/blog/uttt/) |
 <!-- CATALOG:END -->

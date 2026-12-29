@@ -5,7 +5,34 @@
     <link>https://liyining-ai.github.io/awesome-ttt/</link>
     <description>Test-time training research. Automatic matches are marked unreviewed.</description>
     <item>
-      <title>[Unreviewed] PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation</title>
+      <title>[Unreviewed] Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation</title>
+      <link>https://arxiv.org/abs/2612.44892</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.44892</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yachen Gao, Kengyi Wang, Wenxiao Wu, Yanwei Fu, Xinwei Sun</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency</title>
+      <link>https://arxiv.org/abs/2612.44342</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.44342</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Jinyang Du, Guoqing Li, Hongkun Dou, Hongjue Li, Yue Deng</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery</title>
+      <link>https://arxiv.org/abs/2612.44312</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.44312</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Haijian Lu, Yuanhao Zeng, Kai Wu, Wei Wang, Jing Liu</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] PlayForge: Test-Time Training of Multimodal Agents for Game Creation</title>
       <link>https://arxiv.org/abs/2612.40781</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.40781</guid>
       <category>paper</category>
@@ -875,33 +902,6 @@
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Rui Tang, Sicheng Yang, Moxin Zhao, Hongqiu Wang, Guankun Wang et al.</description>
       <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] Distill Globally, Adapt Locally: Reasoning Distillation and Product-Type Test-Time Training for Scalable Trade-Up Recommendation</title>
-      <link>https://arxiv.org/abs/2609.05363</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.05363</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Siliang Liu, Mohammad Ghasemi, Sapan Patel, Amin Banitalebi-Dehkordi</description>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] LongVU-TTT: Causal Test-Time Training for Visual Resampling in Long Video Understanding</title>
-      <link>https://arxiv.org/abs/2608.25729</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2608.25729</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Mahmoud Ahmed, Sameh Abdulah, Olatunji Ruwase, Sam Ade Jacobs, Mathis Bode et al.</description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] Rethinking Expressivity and Efficiency in Test-Time Training</title>
-      <link>https://arxiv.org/abs/2608.21308</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2608.21308</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Zeyun Zhong, Joya Chen, Manuel Martin, Frederik Diederichs, Juergen Gall et al.</description>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

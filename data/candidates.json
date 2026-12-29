@@ -1,10 +1,49 @@
 [
   {
+    "arxiv": "2612.44892",
+    "title": "Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation",
+    "authors": "Yachen Gao, Kengyi Wang, Wenxiao Wu, Yanwei Fu, Xinwei Sun",
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "paper": "https://arxiv.org/abs/2612.44892",
+    "keywords": [
+      "test time adaptation"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.44342",
+    "title": "DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency",
+    "authors": "Jinyang Du, Guoqing Li, Hongkun Dou, Hongjue Li, Yue Deng",
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "paper": "https://arxiv.org/abs/2612.44342",
+    "keywords": [
+      "test time reinforcement learning"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.44312",
+    "title": "Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery",
+    "authors": "Haijian Lu, Yuanhao Zeng, Kai Wu, Wei Wang, Jing Liu",
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "paper": "https://arxiv.org/abs/2612.44312",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.40781",
-    "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+    "title": "PlayForge: Test-Time Training of Multimodal Agents for Game Creation",
     "authors": "Zheng Zhang, Qi Chai, Yibo Gu, Yezhang Huang, Lu Yang et al.",
     "published": "2026-12-22",
-    "updated": "2026-12-22",
+    "updated": "2026-12-28",
     "paper": "https://arxiv.org/abs/2612.40781",
     "keywords": [
       "test time training"
