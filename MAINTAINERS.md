@@ -10,11 +10,19 @@ The scheduled run starts at **04:18 UTC (12:18 in Beijing)**. GitHub can queue s
 
 ## Discovery
 
-- `python scripts/discover.py --dry-run` queries arXiv and the RSS/Atom sources in [sources.json](data/sources.json). The standard run requests the newest 200 matches and considers dates within the last 60 days. This is a topic filter with limited source coverage.
-- `python scripts/discover.py` updates [candidate papers](data/candidates.json), [candidate posts](data/blog_candidates.json) and the successful check dates in `data/last_scan.json`. It retains up to 300 recent paper candidates and 150 blog candidates across runs. Matches can include false positives.
-- Successful snapshots keep previous records from unreachable sources. Exit code 2 signals a partial scan. The workflow publishes the working sources, then flags the run so the failed sources can be retried. If all sources fail, the workflow stops before writing or deploying.
-- The daily commit includes only the queues, dates and derived site files. The same workflow performs deployment because pushes with the built-in GitHub token do not automatically run another push workflow.
-- Automatic and curated results appear together in `site/latest.xml`. `site/feed.xml`, `LATEST.md`, the README paper tables and `site/assets/stats.json` cover curated papers only.
+Each scheduled or manual scan searches the last **60 calendar dates** ending on the Beijing run date. The window overlaps so delayed listings can still be picked up. [Scan history](DISCOVERY.md) shows the last 30 saved runs. New counts compare against the previous snapshot by title and link. A newly indexed paper may have been published days earlier. Push-only deployments do not count as searches.
+
+| Source | What gets searched | Limits |
+| :--- | :--- | :--- |
+| [arXiv](https://info.arxiv.org/help/api/user-manual.html) | Title and abstract queries for TTT, fast weights, inference-time learning and related mechanisms. Broad adaptation matches need evidence of a model update. | Submission dates in UTC, up to five pages of 200 by default, with a pause between pages. |
+| [OpenAlex](https://help.openalex.org/api/authentication/) | Articles and preprints with a DOI and a title mentioning test-time training or fast-weight memory. | Up to 100 hits. Skip arXiv mirrors, Kaggle records and normalized title duplicates. A shared anonymous quota can limit access. |
+| [Blog feeds](data/sources.json) | RSS or Atom titles and the start of the supplied descriptions, with English and Chinese keywords. | Only posts retained in each feed and linked to that publisher's host. |
+
+These searches cover selected metadata, not the full text or the whole web. New terminology, unindexed proceedings, short feeds, different titles for the same work and incidental mentions can cause misses or false positives. The queues keep the newest 300 arXiv papers, 150 DOI papers and 150 posts. Automatic results remain unreviewed.
+
+- Preview the scan with `python scripts/discover.py --dry-run`. Run without `--dry-run` to update local queues and successful source dates.
+- The scheduled job uses `--report` to record new matches and source failures in GitHub Actions. If a feed fails or a query exceeds its cap, its prior snapshot stays available. A partial scan publishes the healthy sources before reporting failure. A total outage leaves the published snapshot unchanged.
+- The workflow saves candidate data, both README tables, the scan log and derived site files together. The same run deploys Pages. `site/latest.xml` mixes reviewed and automatic items. [PAPERS.md](PAPERS.md), [LATEST.md](LATEST.md), `site/feed.xml` and `site/assets/stats.json` cover reviewed papers only.
 
 ## Review
 
@@ -29,3 +37,7 @@ python scripts/build.py --check
 ```
 
 Open `site/index.html` locally to review the page. Commit modified data and generated files together. CI on contributions uses fixtures and requires no network access to research sources.
+
+## Acknowledgements
+
+The original index drew inspiration from [Awesome Loop Models](https://github.com/huskydoge/Awesome-Loop-Models). See also the [TTT research group](https://test-time-training.github.io/) and [Awesome Test-Time Adaptation](https://github.com/Test-Time-Learning/adaptation).

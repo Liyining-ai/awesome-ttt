@@ -540,19 +540,5 @@
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
-  },
-  {
-    "arxiv": "2611.00756",
-    "title": "SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?",
-    "authors": "Ziming Wang, Chuyue Gong, Chutian Wang, Jingmin Zhu, Hongliang Cao et al.",
-    "published": "2026-10-31",
-    "updated": "2026-10-31",
-    "paper": "https://arxiv.org/abs/2611.00756",
-    "keywords": [
-      "test time training",
-      "fast weight"
-    ],
-    "first_seen": "2026-12-29",
-    "status": "UNVERIFIED — requires human review"
   }
 ]

@@ -39,7 +39,7 @@ jobs:
         id: scan
         run: |
           status=0
-          python scripts/discover.py || status=$?
+          python scripts/discover.py --report || status=$?
           case "$status" in
             0) ;;
             2) echo "partial=true" >> "$GITHUB_OUTPUT"
@@ -54,7 +54,8 @@ jobs:
       - name: Save discoveries and successful check dates
         if: github.event_name != 'push'
         run: |
-          git add data/candidates.json data/blog_candidates.json data/last_scan.json site/assets/catalog.js site/latest.xml
+          git add data/candidates.json data/doi_candidates.json data/blog_candidates.json data/last_scan.json
+          git add site/assets/catalog.js site/latest.xml README.md README_zh.md DISCOVERY.md
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

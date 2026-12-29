@@ -6,5 +6,9 @@
   "Together AI": "https://www.together.ai/blog/rss.xml",
   "Sebastian Raschka": "https://sebastianraschka.com/rss_feed.xml",
   "Lil’Log": "https://lilianweng.github.io/index.xml",
-  "Interconnects": "https://www.interconnects.ai/feed"
+  "Interconnects": "https://www.interconnects.ai/feed",
+  "Berkeley AI Research": "https://bair.berkeley.edu/blog/feed.xml",
+  "Stanford AI Lab": "https://ai.stanford.edu/blog/feed.xml",
+  "Apple Machine Learning Research": "https://machinelearning.apple.com/rss.xml",
+  "Microsoft Research": "https://www.microsoft.com/en-us/research/feed/"
 }
