@@ -1,6 +1,6 @@
 # Latest curated TTT papers
 
-**22 curated papers** · 18 core works · 10 code repositories linked.
+**24 curated papers** · 20 core works · 12 code repositories linked.
 
 ### Latest research
 
@@ -16,6 +16,6 @@
 | 2026-09-26 | [ProTTT: Learning to Learn Semantic User Memory with Test-Time Training](https://arxiv.org/abs/2609.32564) | Applications | — |
 | 2026-08-07 | [Modular TTT: Rethinking Test-Time Training as Composable Modules](https://arxiv.org/abs/2608.07110) | Architecture & Fast Weights | [Code](https://github.com/ByteDance-Seed/Modular-TTT) |
 | 2026-06-19 | [Test-Time Training with Next-Token Prediction](https://arxiv.org/abs/2606.21803) | End-to-End & In-Place | [Code](https://github.com/yancyou/TTT-NTP) |
+| 2026-05-04 | [T⁵ · Linearizing Vision Transformer with Test-Time Training](https://arxiv.org/abs/2605.02772) | Efficient & Parallel TTT | [Code](https://github.com/LeapLabTHU/Transformer-to-TTT) |
 | 2026-04-07 | [In-Place Test-Time Training](https://arxiv.org/abs/2604.06169) | End-to-End & In-Place | [Code](https://github.com/ByteDance-Seed/In-Place-TTT) |
-| 2026-02 | [Test-Time Training with KV Binding Is Secretly Linear Attention](https://arxiv.org/abs/2602.21204) | Theory & Analysis | [Code](https://github.com/nv-tlabs/tttla) |
 

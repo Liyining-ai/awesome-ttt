@@ -203,7 +203,7 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>[Unreviewed] ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training</title>
+      <title>[Unreviewed] ET⁵: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training</title>
       <link>https://arxiv.org/abs/2612.17844</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.17844</guid>
       <category>paper</category>
@@ -302,7 +302,7 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>[Unreviewed] LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction</title>
+      <title>[Unreviewed] LoopT³: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction</title>
       <link>https://arxiv.org/abs/2612.03196</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.03196</guid>
       <category>paper</category>
@@ -410,7 +410,7 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>[Unreviewed] M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation</title>
+      <title>[Unreviewed] M²AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation</title>
       <link>https://arxiv.org/abs/2611.34560</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.34560</guid>
       <category>paper</category>
@@ -644,6 +644,33 @@
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?</title>
+      <link>https://arxiv.org/abs/2610.32046</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.32046</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yepeng Liu, Shengmai Chen, Xuandong Zhao, Chengzhi Liu, Dawn Song et al.</description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Memory Internalization via Test-Time Training for Long-Video Understanding</title>
+      <link>https://arxiv.org/abs/2610.26910</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.26910</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Haonan Zhao, Jiaxuan Chen, Qingyang Liu, Shuochen Chang, Siyu Sun et al.</description>
+      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Latent Compaction with Test-Time Training</title>
+      <link>https://arxiv.org/abs/2610.20582</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.20582</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yingfa Chen, Xingyu Shen, Chaojun Xiao, Xu Han</description>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models</title>
       <link>https://arxiv.org/abs/2610.17434</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2610.17434</guid>
@@ -653,12 +680,48 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] Error Correction in Trained TTT Layers</title>
+      <link>https://arxiv.org/abs/2610.16268</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.16268</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yuhe Hu</description>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] ChangeT³: Evaluating Vision Test-Time Training for Remote Sensing Change Detection</title>
+      <link>https://arxiv.org/abs/2610.15813</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.15813</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Sharukshan Niranjan, Oshadha Samarakoon, Nichula Wasalathilaka, Roshan Godaliyadda, Parakrama Ekanayake et al.</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Pretraining and Test-Time Training Budgets Matter for ARC: A Controlled Study of VARC and TRM</title>
+      <link>https://arxiv.org/abs/2610.13660</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.13660</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Adrien Deliege, Marc Van Droogenbroeck</description>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Agentic-TTT: Training Test-Time Policy for Test-Time Training</title>
       <link>https://arxiv.org/abs/2610.12002</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2610.12002</guid>
       <category>paper</category>
       <category>Curated</category>
       <description>arXiv 2026 · Curated — Learns a policy for deciding when and how to invoke test-time parameter adaptation.</description>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] ReTTT: Reflection-Driven Test-Time Training via Experience-Based Parametric Memory</title>
+      <link>https://arxiv.org/abs/2610.23942</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.23942</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Kangcong Li, Hangfan Zhang, Shuyue Hu, Shengji Tang, Tao Chen</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -680,12 +743,93 @@
       <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>[Unreviewed] ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience</title>
+      <link>https://arxiv.org/abs/2610.05303</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.05303</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Haodong Lu, Dong Gong</description>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Red-TTT: Test-Time Training for Automated Jailbreaking Large Language Models</title>
+      <link>https://arxiv.org/abs/2610.05282</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.05282</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Tongyan Hu, Hao Li, Xiaogeng Liu, Ruida Wang, Zhengyu Liu et al.</description>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Self-Generated Feedback Destabilizes Test-Time Training: A Causal Decomposition of Long-Horizon Adaptation</title>
+      <link>https://arxiv.org/abs/2610.05076</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.05076</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Cheng Luo, Bing Li, Bernard Ghanem</description>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Test-Time Training as Residual Memory for Robot Policies</title>
+      <link>https://arxiv.org/abs/2610.04701</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.04701</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Haoxuan Wang, Gengyu Zhang, Ramana Rao Kompella, Gaowen Liu, Yan Yan</description>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Decision Titan: Test-Time Training for Long-Term Memory in Offline Reinforcement Learning</title>
+      <link>https://arxiv.org/abs/2610.01513</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.01513</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Jude Waide, Robert Lieck</description>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>PrimeTTT: Priming Test-Time Training for LLMs via Meta-Learned Initialization</title>
       <link>https://aclanthology.org/2026.emnlp-main.271/</link>
       <guid isPermaLink="false">https://aclanthology.org/2026.emnlp-main.271/</guid>
       <category>paper</category>
       <category>Curated</category>
       <description>EMNLP 2026 · Curated — Meta-learns prompt-specific LoRA initializations to improve the utility of test-time gradient updates.</description>
+    </item>
+    <item>
+      <title>[Unreviewed] JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts</title>
+      <link>https://arxiv.org/abs/2610.00722</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.00722</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Zheyuan Zhang, Suyu Ye, Nakul Agarwal, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari et al.</description>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Using Context Is Not Enough: Test-Time Training for Personalized Reward Modeling</title>
+      <link>https://arxiv.org/abs/2609.35109</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.35109</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Bohao Wang, Xiaoyan Zhao, Yang Zhang, Jinghang Guo, Chun Chen et al.</description>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] GradLev: Token-Parallel Test-Time Training Via Costate Prediction</title>
+      <link>https://arxiv.org/abs/2609.34174</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.34174</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Bo Liu, Qiang Liu</description>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Position Aware Layer Queries for Test Time Training in Vision Language Models</title>
+      <link>https://arxiv.org/abs/2609.34021</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.34021</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Rajat Modi, Priyank Pathak, Xin Liang, Yogesh Singh Rawat</description>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ProTTT: Learning to Learn Semantic User Memory with Test-Time Training</title>
@@ -697,163 +841,67 @@
       <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Modular TTT: Rethinking Test-Time Training as Composable Modules</title>
-      <link>https://arxiv.org/abs/2608.07110</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2608.07110</guid>
+      <title>[Unreviewed] Info3R: Information-Adaptive Test-Time Training for 3D Reconstruction</title>
+      <link>https://arxiv.org/abs/2609.21938</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.21938</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>arXiv 2026 · Curated — Represents an inner learner as composable operations with train-view, backward and query-view rules.</description>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Sunghyun Baek, Hanna Bae, Minchan Kwon, Junmo Kim</description>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Test-Time Training with Next-Token Prediction</title>
-      <link>https://arxiv.org/abs/2606.21803</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2606.21803</guid>
+      <title>[Unreviewed] TTTIR: Unlocking Instance-Specific State Evolution via Test-Time Training for Image Restoration</title>
+      <link>https://arxiv.org/abs/2609.26151</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.26151</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>EMNLP 2026 Findings · Curated — Aligns fast-weight writes with next-token prediction using next-position contextual representations.</description>
-      <pubDate>Fri, 19 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Kaihang Zheng, Jun Li, Hang Guo, Hongyu Chi, Zimo Liu et al.</description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>In-Place Test-Time Training</title>
-      <link>https://arxiv.org/abs/2604.06169</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2604.06169</guid>
+      <title>[Unreviewed] LeCor: Learning to Be Corrected by Meta-Learned Test-Time Training for Interactive 3D Lung-Tumour Segmentation</title>
+      <link>https://arxiv.org/abs/2609.09477</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.09477</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>ICLR 2026 (Oral) · Curated — Reuses an existing Transformer MLP down-projection as fast weights for test-time adaptation.</description>
-      <pubDate>Tue, 07 Apr 2026 00:00:00 GMT</pubDate>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yi Luo, Yike Guo, Wenxuan Li, Zongwei Zhou, Rui Zhang et al.</description>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Test-Time Training with KV Binding Is Secretly Linear Attention</title>
-      <link>https://arxiv.org/abs/2602.21204</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2602.21204</guid>
+      <title>[Unreviewed] ViT3Flow: A Test-Time Training Transformer MeanFlow for Postoperative Radiograph Synthesis in Scoliosis</title>
+      <link>https://arxiv.org/abs/2609.05579</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.05579</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>ICML 2026 · Curated — Shows that broad KV-binding TTT formulations can be recast as learned linear-attention operators.</description>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Rui Tang, Sicheng Yang, Moxin Zhao, Hongqiu Wang, Guankun Wang et al.</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Reimagining LLM Memory: Using Context as Training Data Unlocks Models That Learn at Test-Time</title>
-      <link>https://developer.nvidia.com/blog/reimagining-llm-memory-using-context-as-training-data-unlocks-models-that-learn-at-test-time/</link>
-      <guid isPermaLink="false">https://developer.nvidia.com/blog/reimagining-llm-memory-using-context-as-training-data-unlocks-models-that-learn-at-test-time/</guid>
-      <category>blog</category>
-      <category>Curated</category>
-      <description>NVIDIA Technical Blog · Curated — Yu Sun and Yejin Choi explain how next-token prediction can compress context into model weights and where meta-training adds cost.</description>
-      <pubDate>Fri, 09 Jan 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>End-to-End Test-Time Training for Long Context</title>
-      <link>https://arxiv.org/abs/2512.23675</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2512.23675</guid>
+      <title>[Unreviewed] Distill Globally, Adapt Locally: Reasoning Distillation and Product-Type Test-Time Training for Scalable Trade-Up Recommendation</title>
+      <link>https://arxiv.org/abs/2609.05363</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.05363</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>arXiv 2025 · Curated — Updates the main model on context via next-token prediction and meta-learns a suitable initialization.</description>
-      <pubDate>Mon, 29 Dec 2025 00:00:00 GMT</pubDate>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Siliang Liu, Mohammad Ghasemi, Sapan Patel, Amin Banitalebi-Dehkordi</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Titans + MIRAS: Helping AI have long-term memory</title>
-      <link>https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/</link>
-      <guid isPermaLink="false">https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/</guid>
-      <category>blog</category>
-      <category>Curated</category>
-      <description>Google Research · Curated — A look at related neural memory models that use surprise to decide what to retain.</description>
-      <pubDate>Thu, 04 Dec 2025 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Rise of Test-Time Training</title>
-      <link>https://chen-yingfa.github.io/research_posts/2025-rise-of-ttt/</link>
-      <guid isPermaLink="false">https://chen-yingfa.github.io/research_posts/2025-rise-of-ttt/</guid>
-      <category>blog</category>
-      <category>Curated</category>
-      <description>Yingfa Chen · Curated — Derives linear attention and the delta rule from different learning objectives, then examines the cost of chunked updates.</description>
-      <pubDate>Mon, 07 Jul 2025 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>One-Minute Video Generation with Test-Time Training</title>
-      <link>https://openaccess.thecvf.com/content/CVPR2025/html/Dalal_One-Minute_Video_Generation_with_Test-Time_Training_CVPR_2025_paper.html</link>
-      <guid isPermaLink="false">https://openaccess.thecvf.com/content/CVPR2025/html/Dalal_One-Minute_Video_Generation_with_Test-Time_Training_CVPR_2025_paper.html</guid>
+      <title>[Unreviewed] LongVU-TTT: Causal Test-Time Training for Visual Resampling in Long Video Understanding</title>
+      <link>https://arxiv.org/abs/2608.25729</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2608.25729</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>CVPR 2025 · Curated — Inserts TTT memory layers into a diffusion Transformer to extend video generation to minute-long clips.</description>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Mahmoud Ahmed, Sameh Abdulah, Olatunji Ruwase, Sam Ade Jacobs, Mathis Bode et al.</description>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Test-Time Training Done Right (LaCT)</title>
-      <link>https://arxiv.org/abs/2505.23884</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2505.23884</guid>
+      <title>[Unreviewed] Rethinking Expressivity and Efficiency in Test-Time Training</title>
+      <link>https://arxiv.org/abs/2608.21308</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2608.21308</guid>
       <category>paper</category>
-      <category>Curated</category>
-      <description>ICLR 2026 · Curated — Uses very large chunk updates to improve GPU utilization and scale nonlinear fast-weight memory.</description>
-      <pubDate>Thu, 29 May 2025 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ATLAS: Learning to Optimally Memorize the Context at Test Time</title>
-      <link>https://arxiv.org/abs/2505.23735</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2505.23735</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>ICML 2026 · Curated — Expands long-term memory optimization to incorporate present and past context information.</description>
-      <pubDate>Thu, 29 May 2025 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Implementating Test-Time Training - Part 1</title>
-      <link>https://chen-yingfa.github.io/research_posts/2025-ttt-implementation/</link>
-      <guid isPermaLink="false">https://chen-yingfa.github.io/research_posts/2025-ttt-implementation/</guid>
-      <category>blog</category>
-      <category>Curated</category>
-      <description>Yingfa Chen · Curated — Implementation notes on the dual form for linear and multilayer fast weights.</description>
-      <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Titans: Learning to Memorize at Test Time</title>
-      <link>https://arxiv.org/abs/2501.00663</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2501.00663</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>arXiv 2025 · Curated — Combines attention with a neural long-term memory updated by a surprise-based learning rule.</description>
-    </item>
-    <item>
-      <title>Learning to (Learn at Test Time): RNNs with Expressive Hidden States</title>
-      <link>https://arxiv.org/abs/2407.04620</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2407.04620</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>ICML 2025 · Curated — Introduces TTT-Linear and TTT-MLP, treating a trainable model as a recurrent hidden state.</description>
-      <pubDate>Fri, 05 Jul 2024 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Test-Time Training on Video Streams</title>
-      <link>https://arxiv.org/abs/2307.05014</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2307.05014</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>JMLR 2025 · Curated — Adapts models on sequential video frames using a moving temporal window.</description>
-      <pubDate>Tue, 11 Jul 2023 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Test-Time Training on Nearest Neighbors for Large Language Models</title>
-      <link>https://arxiv.org/abs/2305.18466</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2305.18466</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>arXiv 2023 · Curated — Fine-tunes language models on retrieved nearby sequences during inference rather than adding them to the prompt.</description>
-      <pubDate>Mon, 29 May 2023 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Test-Time Training with Masked Autoencoders</title>
-      <link>https://arxiv.org/abs/2209.07522</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2209.07522</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>NeurIPS 2022 · Curated — Uses masked reconstruction as a per-image self-supervised objective for test-time adaptation.</description>
-      <pubDate>Thu, 15 Sep 2022 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Test-Time Training with Self-Supervision for Generalization under Distribution Shifts</title>
-      <link>https://arxiv.org/abs/1909.13231</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/1909.13231</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>ICML 2020 · Curated — Foundational test-time self-supervised adaptation on an unlabeled test example.</description>
-      <pubDate>Sun, 29 Sep 2019 00:00:00 GMT</pubDate>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Zeyun Zhong, Joya Chen, Manuel Martin, Frederik Diederichs, Juergen Gall et al.</description>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

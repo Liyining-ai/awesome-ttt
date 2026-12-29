@@ -2,6 +2,7 @@
 from __future__ import annotations
 import json
 import re
+import unicodedata
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -50,9 +51,14 @@ def validate(papers: list[dict]) -> list[str]:
             if not isinstance(p.get(field), str) or not p[field].strip():
                 errors.append(f'{name}: invalid {field}')
         if isinstance(p.get('title'), str):
-            title = p['title'].casefold()
+            title = title_key(p['title'])
             if title in titles: errors.append(f'{name}: duplicate title')
             titles.add(title)
+        if 'model' in p and (not isinstance(p['model'], str) or not p['model'].strip()):
+            errors.append(f'{name}: invalid model')
+        aliases = p.get('aliases', [])
+        if not isinstance(aliases, list) or any(not isinstance(a, str) or not a.strip() for a in aliases):
+            errors.append(f'{name}: invalid aliases')
         if not isinstance(p.get('date'), str) or not DATE_PATTERN.fullmatch(p['date']):
             errors.append(f'{name}: invalid date')
         if p.get('category') not in CATEGORIES: errors.append(f'{name}: unknown category')
@@ -89,8 +95,17 @@ def stats(papers: list[dict]) -> dict:
             'categories': dict(Counter(p['category'] for p in papers)),
             'tracks': dict(Counter(p['track'] for p in papers))}
 
+def display_title(p: dict) -> str:
+    """Expose the model name without changing the canonical title used for deduplication."""
+    title = re.sub(r'\$?\^(?:\\text)?\{?([0-9]+)\}?\$?', lambda m: m[1].translate(
+        str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')), p['title'])
+    return f"{p['model']} · {title}" if p.get('model') else title
+
+
 def title_key(title: str) -> str:
-    return re.sub(r'[\W_]+', ' ', title.casefold()).strip()
+    title = re.sub(r'\\text\{([^{}]+)\}', r'\1', title)
+    title = re.sub(r'\$?\^\{?([0-9]+)\}?\$?', r'\1', title)
+    return re.sub(r'[\W_]+', ' ', unicodedata.normalize('NFKC', title).casefold()).strip()
 
 
 def safe_url(value: str) -> bool:

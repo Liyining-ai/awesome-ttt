@@ -776,5 +776,2048 @@
     ],
     "first_seen": "2026-12-29",
     "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.32046",
+    "title": "Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?",
+    "authors": "Yepeng Liu, Shengmai Chen, Xuandong Zhao, Chengzhi Liu, Dawn Song et al.",
+    "published": "2026-10-23",
+    "updated": "2026-10-23",
+    "paper": "https://arxiv.org/abs/2610.32046",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.26910",
+    "title": "Memory Internalization via Test-Time Training for Long-Video Understanding",
+    "authors": "Haonan Zhao, Jiaxuan Chen, Qingyang Liu, Shuochen Chang, Siyu Sun et al.",
+    "published": "2026-10-17",
+    "updated": "2026-12-23",
+    "paper": "https://arxiv.org/abs/2610.26910",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.20582",
+    "title": "Latent Compaction with Test-Time Training",
+    "authors": "Yingfa Chen, Xingyu Shen, Chaojun Xiao, Xu Han",
+    "published": "2026-10-14",
+    "updated": "2026-10-14",
+    "paper": "https://arxiv.org/abs/2610.20582",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.16268",
+    "title": "Error Correction in Trained TTT Layers",
+    "authors": "Yuhe Hu",
+    "published": "2026-10-12",
+    "updated": "2026-10-16",
+    "paper": "https://arxiv.org/abs/2610.16268",
+    "keywords": [
+      "test time training",
+      "ttt layer",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.15813",
+    "title": "ChangeT$^3$: Evaluating Vision Test-Time Training for Remote Sensing Change Detection",
+    "authors": "Sharukshan Niranjan, Oshadha Samarakoon, Nichula Wasalathilaka, Roshan Godaliyadda, Parakrama Ekanayake et al.",
+    "published": "2026-10-11",
+    "updated": "2026-10-11",
+    "paper": "https://arxiv.org/abs/2610.15813",
+    "keywords": [
+      "test time training",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.13660",
+    "title": "Pretraining and Test-Time Training Budgets Matter for ARC: A Controlled Study of VARC and TRM",
+    "authors": "Adrien Deliege, Marc Van Droogenbroeck",
+    "published": "2026-10-09",
+    "updated": "2026-10-09",
+    "paper": "https://arxiv.org/abs/2610.13660",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.23942",
+    "title": "ReTTT: Reflection-Driven Test-Time Training via Experience-Based Parametric Memory",
+    "authors": "Kangcong Li, Hangfan Zhang, Shuyue Hu, Shengji Tang, Tao Chen",
+    "published": "2026-10-08",
+    "updated": "2026-10-08",
+    "paper": "https://arxiv.org/abs/2610.23942",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.05303",
+    "title": "ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience",
+    "authors": "Haodong Lu, Dong Gong",
+    "published": "2026-10-04",
+    "updated": "2026-10-04",
+    "paper": "https://arxiv.org/abs/2610.05303",
+    "keywords": [
+      "test time training",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.05282",
+    "title": "Red-TTT: Test-Time Training for Automated Jailbreaking Large Language Models",
+    "authors": "Tongyan Hu, Hao Li, Xiaogeng Liu, Ruida Wang, Zhengyu Liu et al.",
+    "published": "2026-10-04",
+    "updated": "2026-10-04",
+    "paper": "https://arxiv.org/abs/2610.05282",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.05076",
+    "title": "Self-Generated Feedback Destabilizes Test-Time Training: A Causal Decomposition of Long-Horizon Adaptation",
+    "authors": "Cheng Luo, Bing Li, Bernard Ghanem",
+    "published": "2026-10-04",
+    "updated": "2026-10-04",
+    "paper": "https://arxiv.org/abs/2610.05076",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.04701",
+    "title": "Test-Time Training as Residual Memory for Robot Policies",
+    "authors": "Haoxuan Wang, Gengyu Zhang, Ramana Rao Kompella, Gaowen Liu, Yan Yan",
+    "published": "2026-10-03",
+    "updated": "2026-10-03",
+    "paper": "https://arxiv.org/abs/2610.04701",
+    "keywords": [
+      "test time training",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.01513",
+    "title": "Decision Titan: Test-Time Training for Long-Term Memory in Offline Reinforcement Learning",
+    "authors": "Jude Waide, Robert Lieck",
+    "published": "2026-10-01",
+    "updated": "2026-10-01",
+    "paper": "https://arxiv.org/abs/2610.01513",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2610.00722",
+    "title": "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts",
+    "authors": "Zheyuan Zhang, Suyu Ye, Nakul Agarwal, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari et al.",
+    "published": "2026-09-30",
+    "updated": "2026-12-15",
+    "paper": "https://arxiv.org/abs/2610.00722",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.35109",
+    "title": "Using Context Is Not Enough: Test-Time Training for Personalized Reward Modeling",
+    "authors": "Bohao Wang, Xiaoyan Zhao, Yang Zhang, Jinghang Guo, Chun Chen et al.",
+    "published": "2026-09-28",
+    "updated": "2026-09-28",
+    "paper": "https://arxiv.org/abs/2609.35109",
+    "keywords": [
+      "test time training",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.34174",
+    "title": "GradLev: Token-Parallel Test-Time Training Via Costate Prediction",
+    "authors": "Bo Liu, Qiang Liu",
+    "published": "2026-09-28",
+    "updated": "2026-09-29",
+    "paper": "https://arxiv.org/abs/2609.34174",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.34021",
+    "title": "Position Aware Layer Queries for Test Time Training in Vision Language Models",
+    "authors": "Rajat Modi, Priyank Pathak, Xin Liang, Yogesh Singh Rawat",
+    "published": "2026-09-27",
+    "updated": "2026-09-27",
+    "paper": "https://arxiv.org/abs/2609.34021",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.21938",
+    "title": "Info3R: Information-Adaptive Test-Time Training for 3D Reconstruction",
+    "authors": "Sunghyun Baek, Hanna Bae, Minchan Kwon, Junmo Kim",
+    "published": "2026-09-18",
+    "updated": "2026-09-18",
+    "paper": "https://arxiv.org/abs/2609.21938",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.26151",
+    "title": "TTTIR: Unlocking Instance-Specific State Evolution via Test-Time Training for Image Restoration",
+    "authors": "Kaihang Zheng, Jun Li, Hang Guo, Hongyu Chi, Zimo Liu et al.",
+    "published": "2026-09-15",
+    "updated": "2026-09-15",
+    "paper": "https://arxiv.org/abs/2609.26151",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.09477",
+    "title": "LeCor: Learning to Be Corrected by Meta-Learned Test-Time Training for Interactive 3D Lung-Tumour Segmentation",
+    "authors": "Yi Luo, Yike Guo, Wenxuan Li, Zongwei Zhou, Rui Zhang et al.",
+    "published": "2026-09-08",
+    "updated": "2026-09-08",
+    "paper": "https://arxiv.org/abs/2609.09477",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.05579",
+    "title": "ViT3Flow: A Test-Time Training Transformer MeanFlow for Postoperative Radiograph Synthesis in Scoliosis",
+    "authors": "Rui Tang, Sicheng Yang, Moxin Zhao, Hongqiu Wang, Guankun Wang et al.",
+    "published": "2026-09-04",
+    "updated": "2026-09-04",
+    "paper": "https://arxiv.org/abs/2609.05579",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2609.05363",
+    "title": "Distill Globally, Adapt Locally: Reasoning Distillation and Product-Type Test-Time Training for Scalable Trade-Up Recommendation",
+    "authors": "Siliang Liu, Mohammad Ghasemi, Sapan Patel, Amin Banitalebi-Dehkordi",
+    "published": "2026-09-04",
+    "updated": "2026-09-04",
+    "paper": "https://arxiv.org/abs/2609.05363",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2608.25729",
+    "title": "LongVU-TTT: Causal Test-Time Training for Visual Resampling in Long Video Understanding",
+    "authors": "Mahmoud Ahmed, Sameh Abdulah, Olatunji Ruwase, Sam Ade Jacobs, Mathis Bode et al.",
+    "published": "2026-08-26",
+    "updated": "2026-08-26",
+    "paper": "https://arxiv.org/abs/2608.25729",
+    "keywords": [
+      "test time training",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2608.21308",
+    "title": "Rethinking Expressivity and Efficiency in Test-Time Training",
+    "authors": "Zeyun Zhong, Joya Chen, Manuel Martin, Frederik Diederichs, Juergen Gall et al.",
+    "published": "2026-08-21",
+    "updated": "2026-11-23",
+    "paper": "https://arxiv.org/abs/2608.21308",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2608.09448",
+    "title": "VANE: Reliable Test-Time Training for Vision-Language-Action Models via Future Visual Representation Prediction",
+    "authors": "Hongjin Ji, Guoyang Xia, Luoyang Sun, Fangxiang Feng, Lei Ren",
+    "published": "2026-08-10",
+    "updated": "2026-08-12",
+    "paper": "https://arxiv.org/abs/2608.09448",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2608.01672",
+    "title": "Learning What to Remember: Test-Time Training via Context Distillation",
+    "authors": "Zixuan Wang, Xingyu Dang, Rui-Jie Zhu, Zixin Wen, Hengyu Fu et al.",
+    "published": "2026-08-03",
+    "updated": "2026-08-03",
+    "paper": "https://arxiv.org/abs/2608.01672",
+    "keywords": [
+      "test time training",
+      "fast weight",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2607.20351",
+    "title": "Test-Time Training for Modality Order Consistency in Vision-Language Models",
+    "authors": "Aditi Gupta, Yossi Gandelsman",
+    "published": "2026-07-22",
+    "updated": "2026-07-22",
+    "paper": "https://arxiv.org/abs/2607.20351",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2607.09415",
+    "title": "Self-Guided Test-Time Training for Long-Context LLMs",
+    "authors": "Xinyu Zhu, Zhe Xu, Xiaohan Wei, Yunchen Pu, Fei Tian et al.",
+    "published": "2026-07-10",
+    "updated": "2026-07-10",
+    "paper": "https://arxiv.org/abs/2607.09415",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2607.03441",
+    "title": "No Time Like the Present: Agentic Test-Time Training for LLM Agents",
+    "authors": "Yanbo Wang, Jinhua Hao, Yuze Shi, Kun Yuan, Ming Sun",
+    "published": "2026-07-03",
+    "updated": "2026-07-03",
+    "paper": "https://arxiv.org/abs/2607.03441",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2607.00368",
+    "title": "Beyond Perplexity: A Behavioral Evaluation Framework for Deployment-Memory Claims in LLM Test-Time Training",
+    "authors": "Xiangchen Song, Zhenhao Chen, Lingjing Kong, Shaoan Xie, Xinshuai Dong et al.",
+    "published": "2026-07-01",
+    "updated": "2026-07-01",
+    "paper": "https://arxiv.org/abs/2607.00368",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.28202",
+    "title": "An Enhanced Source-Free Unsupervised Domain Adaptation Framework for Cross-Dataset EEG Emotion Recognition via Predictive Coding and Test-Time Training",
+    "authors": "Md Niaz Imtiaz, Naimul Khan",
+    "published": "2026-06-26",
+    "updated": "2026-06-26",
+    "paper": "https://arxiv.org/abs/2606.28202",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.26515",
+    "title": "Forget, Anticipate and Adapt: Test Time Training for Long Videos",
+    "authors": "Rajat Modi, Sebastian Noel, Xin Liang, Yogesh Singh Rawat",
+    "published": "2026-06-25",
+    "updated": "2026-07-10",
+    "paper": "https://arxiv.org/abs/2606.26515",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.21329",
+    "title": "MedTS-TTT: Test-Time Training for Medical Time Series Classification",
+    "authors": "Mingzhi Chen, Yiyu Gui, Guibo Luo",
+    "published": "2026-06-19",
+    "updated": "2026-06-19",
+    "paper": "https://arxiv.org/abs/2606.21329",
+    "keywords": [
+      "test time training",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.17601",
+    "title": "Test-Time Training for Robust Text-Guided Open-Vocabulary Object Counting",
+    "authors": "Hao-Yuan Ma, Yuda Zou, Li Zhang, Yongchao Xu",
+    "published": "2026-06-16",
+    "updated": "2026-06-16",
+    "paper": "https://arxiv.org/abs/2606.17601",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.15569",
+    "title": "A Decision-Theoretic View of Test-Time Training: When, How Far, and Which Directions to Adapt",
+    "authors": "Tomoya Wakayama",
+    "published": "2026-06-14",
+    "updated": "2026-10-19",
+    "paper": "https://arxiv.org/abs/2606.15569",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.11437",
+    "title": "The Power of Test-Time Training for Approximate Sampling",
+    "authors": "Noah Golowich, Ankur Moitra, Dhruv Rohatgi",
+    "published": "2026-06-09",
+    "updated": "2026-06-09",
+    "paper": "https://arxiv.org/abs/2606.11437",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.11032",
+    "title": "U-TTT: Towards Generalizable PET Image Denoising via Test-Time Training",
+    "authors": "Zhiwen Yang, Jiayin Li, Hao Lu, Hui Zhang, Zihua Wang et al.",
+    "published": "2026-06-09",
+    "updated": "2026-07-07",
+    "paper": "https://arxiv.org/abs/2606.11032",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.06906",
+    "title": "EASE-TTT: Evidence-Aligned Selective Test-Time Training for Long-Context Question Answering",
+    "authors": "Xiaopeng Yuan, Zebin Wang, Suwen Wang, Zongxin Yang, Haohan Wang et al.",
+    "published": "2026-06-05",
+    "updated": "2026-06-05",
+    "paper": "https://arxiv.org/abs/2606.06906",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.05253",
+    "title": "Alpha-RTL: Test-Time Training for RTL Hardware Optimization",
+    "authors": "Peilong Zhou, Zhirong Chen, Cangyuan Li, Haoyu Gao, Kaiyan Chang et al.",
+    "published": "2026-06-03",
+    "updated": "2026-06-03",
+    "paper": "https://arxiv.org/abs/2606.05253",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2606.01070",
+    "title": "Test-Time Training for Zero-Resource Dense Retrieval Reranking",
+    "authors": "Shiyan Liu, Yichen Li",
+    "published": "2026-05-31",
+    "updated": "2026-05-31",
+    "paper": "https://arxiv.org/abs/2606.01070",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2605.31108",
+    "title": "Remembering by Reconstructing: Domain Incremental Learning With Test-Time Training on Video Streams",
+    "authors": "Jonathan Swinnen, Tinne Tuytelaars",
+    "published": "2026-05-29",
+    "updated": "2026-05-29",
+    "paper": "https://arxiv.org/abs/2605.31108",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2605.30015",
+    "title": "Test Time Training for Supervised Causal Learning",
+    "authors": "Zizhen Deng, Jiaru Zhang, Rui Ding, Huang Bojun, Jinzhuo Wang et al.",
+    "published": "2026-05-28",
+    "updated": "2026-05-28",
+    "paper": "https://arxiv.org/abs/2605.30015",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2605.28053",
+    "title": "RW-TTT: Batched Serving for Request-Owned Test-Time Training State",
+    "authors": "Jian Yang, Zhizhuo Kou, Yao Tian, Hao Zhang, Han Chen et al.",
+    "published": "2026-05-27",
+    "updated": "2026-09-03",
+    "paper": "https://arxiv.org/abs/2605.28053",
+    "keywords": [
+      "test time training",
+      "fast weight",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2605.22984",
+    "title": "Test-Time Training Undermines Safety Guardrails",
+    "authors": "Simone Antonelli, Sadegh Akhondzadeh, Aleksandar Bojchevski",
+    "published": "2026-05-21",
+    "updated": "2026-05-21",
+    "paper": "https://arxiv.org/abs/2605.22984",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2605.08215",
+    "title": "Test-Time Training for Visual Foresight Vision-Language-Action Models",
+    "authors": "Sangwu Park, Wonjoong Kim, Yeonjun In, Sein Kim, Hongseok Kang et al.",
+    "published": "2026-05-06",
+    "updated": "2026-06-04",
+    "paper": "https://arxiv.org/abs/2605.08215",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2604.20915",
+    "title": "Absorber LLM: Harnessing Causal Synchronization for Test-Time Training",
+    "authors": "Zhixin Zhang, Shabo Zhang, Chengcan Wu, Zeming Wei, Meng Sun",
+    "published": "2026-04-22",
+    "updated": "2026-04-22",
+    "paper": "https://arxiv.org/abs/2604.20915",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2604.19295",
+    "title": "TEMPO: Scaling Test-time Training for Large Reasoning Models",
+    "authors": "Qingyang Zhang, Xinke Kong, Haitao Wu, Qinghua Hu, Minghao Wu et al.",
+    "published": "2026-04-21",
+    "updated": "2026-04-21",
+    "paper": "https://arxiv.org/abs/2604.19295",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2604.08542",
+    "title": "Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction",
+    "authors": "Tao Xie, Peishan Yang, Yudong Jin, Yingfeng Cai, Wei Yin et al.",
+    "published": "2026-04-09",
+    "updated": "2026-04-09",
+    "paper": "https://arxiv.org/abs/2604.08542",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2604.07350",
+    "title": "Fast Spatial Memory with Elastic Test-Time Training",
+    "authors": "Ziqiao Ma, Xueyang Yu, Haoyu Zhen, Yuncong Yang, Joyce Chai et al.",
+    "published": "2026-04-08",
+    "updated": "2026-04-08",
+    "paper": "https://arxiv.org/abs/2604.07350",
+    "keywords": [
+      "test time training",
+      "fast weight",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2604.01170",
+    "title": "Online Reasoning Calibration: Test-Time Training Enables Generalizable Conformal LLM Reasoning",
+    "authors": "Cai Zhou, Zekai Wang, Menghua Wu, Qianyu Julie Zhu, Flora C. Shi et al.",
+    "published": "2026-04-01",
+    "updated": "2026-08-06",
+    "paper": "https://arxiv.org/abs/2604.01170",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2603.26486",
+    "title": "ClipTTT: CLIP-Guided Test-Time Training Helps LVLMs See Better",
+    "authors": "Mriganka Nath, Anurag Das, Jiahao Xie, Bernt Schiele",
+    "published": "2026-03-27",
+    "updated": "2026-03-27",
+    "paper": "https://arxiv.org/abs/2603.26486",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2603.12255",
+    "title": "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training",
+    "authors": "Fangfu Liu, Diankun Wu, Jiawei Chi, Yimo Cai, Yi-Hsin Hung et al.",
+    "published": "2026-03-12",
+    "updated": "2026-03-12",
+    "paper": "https://arxiv.org/abs/2603.12255",
+    "keywords": [
+      "test time training",
+      "ttt layer",
+      "fast weight"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2603.04385",
+    "title": "ZipMap: Linear-Time Stateful 3D Reconstruction via Test-Time Training",
+    "authors": "Haian Jin, Rundi Wu, Tianyuan Zhang, Ruiqi Gao, Jonathan T. Barron et al.",
+    "published": "2026-03-04",
+    "updated": "2026-04-08",
+    "paper": "https://arxiv.org/abs/2603.04385",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2603.00518",
+    "title": "Vision-TTT: Efficient and Expressive Visual Representation Learning with Test-Time Training",
+    "authors": "Quan Kong, Yanru Xiao, Yuhao Shen, Cong Wang",
+    "published": "2026-02-28",
+    "updated": "2026-03-20",
+    "paper": "https://arxiv.org/abs/2603.00518",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2603.06642",
+    "title": "SR-TTT Does Not Learn Retrieval: A Correction and Mechanistic Post-Mortem of Surprisal-Aware Residual Test-Time Training",
+    "authors": "Swamynathan V P",
+    "published": "2026-02-26",
+    "updated": "2026-07-22",
+    "paper": "https://arxiv.org/abs/2603.06642",
+    "keywords": [
+      "test time training",
+      "fast weight",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2602.20160",
+    "title": "tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction",
+    "authors": "Chen Wang, Hao Tan, Wang Yifan, Zhiqin Chen, Yuheng Liu et al.",
+    "published": "2026-02-23",
+    "updated": "2026-03-02",
+    "paper": "https://arxiv.org/abs/2602.20160",
+    "keywords": [
+      "test time training",
+      "ttt layer",
+      "fast weight",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2602.06285",
+    "title": "MMEarth-Bench: Global Model Adaptation via Multimodal Test-Time Training",
+    "authors": "Lucia Gordon, Serge Belongie, Christian Igel, Nico Lang",
+    "published": "2026-02-06",
+    "updated": "2026-11-11",
+    "paper": "https://arxiv.org/abs/2602.06285",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2602.02633",
+    "title": "Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation",
+    "authors": "Tahir Qasim Syed, Behraj Khan",
+    "published": "2026-02-02",
+    "updated": "2026-02-02",
+    "paper": "https://arxiv.org/abs/2602.02633",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2602.02331",
+    "title": "TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour",
+    "authors": "Shaoting Zhu, Baijun Ye, Jiaxuan Wang, Jiakang Chen, Ziwen Zhuang et al.",
+    "published": "2026-02-02",
+    "updated": "2026-10-13",
+    "paper": "https://arxiv.org/abs/2602.02331",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2601.20379",
+    "title": "Policy of Thoughts: Scaling Test-Time Training for LLM Reasoning via Online Policy Evolution",
+    "authors": "Zhengbo Jiao, Hongyu Xian, Qinglong Wang, Yunpu Ma, Zhebo Wang et al.",
+    "published": "2026-01-28",
+    "updated": "2026-07-15",
+    "paper": "https://arxiv.org/abs/2601.20379",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2601.01605",
+    "title": "REE-TTT: Highly Adaptive Radar Echo Extrapolation Based on Test-Time Training",
+    "authors": "Xin Di, Xinglin Piao, Fei Wang, Guodong Jing, Yong Zhang",
+    "published": "2026-01-04",
+    "updated": "2026-01-04",
+    "paper": "https://arxiv.org/abs/2601.01605",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2601.00894",
+    "title": "When to Ponder: Adaptive Compute Allocation for Code Generation via Test-Time Training",
+    "authors": "Gihyeon Sim",
+    "published": "2025-12-31",
+    "updated": "2026-08-20",
+    "paper": "https://arxiv.org/abs/2601.00894",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2512.14666",
+    "title": "EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models",
+    "authors": "Zechen Bai, Chen Gao, Mike Zheng Shou",
+    "published": "2025-12-16",
+    "updated": "2025-12-16",
+    "paper": "https://arxiv.org/abs/2512.14666",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2512.13898",
+    "title": "Let's (not) just put things in Context: Test-Time Training for Long-Context LLMs",
+    "authors": "Rachit Bansal, Aston Zhang, Rishabh Tiwari, Lovish Madaan, Sai Surya Duvvuri et al.",
+    "published": "2025-12-15",
+    "updated": "2025-12-15",
+    "paper": "https://arxiv.org/abs/2512.13898",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2512.06652",
+    "title": "Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts",
+    "authors": "Xiaolei Lu, Shamim Nemati",
+    "published": "2025-12-07",
+    "updated": "2026-01-27",
+    "paper": "https://arxiv.org/abs/2512.06652",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2512.05354",
+    "title": "SplatPainter: Interactive Authoring of 3D Gaussians from 2D Edits via Test-Time Training",
+    "authors": "Yang Zheng, Hao Tan, Kai Zhang, Peng Wang, Leonidas Guibas et al.",
+    "published": "2025-12-05",
+    "updated": "2026-06-24",
+    "paper": "https://arxiv.org/abs/2512.05354",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2512.02315",
+    "title": "Few-shot Protein Fitness Prediction via In-context Learning and Test-time Training",
+    "authors": "Felix Teufel, Aaron W. Kollasch, Yining Huang, Ole Winther, Kevin K. Yang et al.",
+    "published": "2025-12-02",
+    "updated": "2025-12-02",
+    "paper": "https://arxiv.org/abs/2512.02315",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2511.22343",
+    "title": "Test Time Training for AC Power Flow Surrogates via Physics and Operational Constraint Refinement",
+    "authors": "Panteleimon Dogoulis, Mohammad Iman Alizadeh, Sylvain Kubler, Maxime Cordy",
+    "published": "2025-11-27",
+    "updated": "2025-11-27",
+    "paper": "https://arxiv.org/abs/2511.22343",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2511.15379",
+    "title": "Zero-Shot Open-Vocabulary Human Motion Grounding with Test-Time Training",
+    "authors": "Yunjiao Zhou, Xinyan Chen, Junlang Qian, Lihua Xie, Jianfei Yang",
+    "published": "2025-11-19",
+    "updated": "2025-11-19",
+    "paper": "https://arxiv.org/abs/2511.15379",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2511.16691",
+    "title": "Reproducibility Report: Test-Time Training on Nearest Neighbors for Large Language Models",
+    "authors": "Boyang Zhou, Johan Lindqvist, Lindsey Li",
+    "published": "2025-11-16",
+    "updated": "2025-11-16",
+    "paper": "https://arxiv.org/abs/2511.16691",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2511.12446",
+    "title": "CoTBox-TTT: Grounding Medical VQA with Visual Chain-of-Thought Boxes During Test-time Training",
+    "authors": "Jiahe Qian, Yuhao Shen, Zhangtianyi Chen, Juexiao Zhou, Peisong Wang",
+    "published": "2025-11-16",
+    "updated": "2025-11-16",
+    "paper": "https://arxiv.org/abs/2511.12446",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2511.10213",
+    "title": "Out-of-Context Misinformation Detection via Variational Domain-Invariant Learning with Test-Time Training",
+    "authors": "Xi Yang, Han Zhang, Zhijian Lin, Yibiao Hu, Hong Han",
+    "published": "2025-11-13",
+    "updated": "2025-11-15",
+    "paper": "https://arxiv.org/abs/2511.10213",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2510.17472",
+    "title": "Certified Self-Consistency: Statistical Guarantees and Test-Time Training for Reliable Reasoning in LLMs",
+    "authors": "Paula Cordero-Encinar, Andrew B. Duncan",
+    "published": "2025-10-20",
+    "updated": "2025-10-23",
+    "paper": "https://arxiv.org/abs/2510.17472",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2509.26645",
+    "title": "TTT3R: 3D Reconstruction as Test-Time Training",
+    "authors": "Xingyu Chen, Yue Chen, Yuliang Xiu, Andreas Geiger, Anpei Chen",
+    "published": "2025-09-30",
+    "updated": "2026-03-03",
+    "paper": "https://arxiv.org/abs/2509.26645",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2509.25741",
+    "title": "Test time training enhances in-context learning of nonlinear functions",
+    "authors": "Kento Kuwataka, Taiji Suzuki",
+    "published": "2025-09-30",
+    "updated": "2026-09-10",
+    "paper": "https://arxiv.org/abs/2509.25741",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2509.24510",
+    "title": "Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models",
+    "authors": "Jonas Hübotter, Patrik Wolf, Alexander Shevchenko, Dennis Jüni, Andreas Krause et al.",
+    "published": "2025-09-29",
+    "updated": "2026-02-06",
+    "paper": "https://arxiv.org/abs/2509.24510",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2509.11884",
+    "title": "SAM-TTT: Segment Anything Model via Reverse Parameter Configuration and Test-Time Training for Camouflaged Object Detection",
+    "authors": "Zhenni Yu, Li Zhao, Guobao Xiao, Xiaoqin Zhang",
+    "published": "2025-09-15",
+    "updated": "2025-09-15",
+    "paper": "https://arxiv.org/abs/2509.11884",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2509.06723",
+    "title": "Zo3T: Zero-Shot 3D-Aware Trajectory-Guided Image-to-Video Generation via Test-Time Training",
+    "authors": "Ruicheng Zhang, Jun Zhou, Zunnan Xu, Zihao Liu, Jiehui Huang et al.",
+    "published": "2025-09-08",
+    "updated": "2025-12-09",
+    "paper": "https://arxiv.org/abs/2509.06723",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2509.03012",
+    "title": "Uncertainty-aware Test-Time Training (UT$^3$) for Efficient On-the-fly Domain Adaptive Dense Regression",
+    "authors": "Uddeshya Upadhyay",
+    "published": "2025-09-03",
+    "updated": "2025-09-03",
+    "paper": "https://arxiv.org/abs/2509.03012",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2508.14809",
+    "title": "DINOv3 with Test-Time Training for Medical Image Registration",
+    "authors": "Shansong Wang, Mojtaba Safari, Mingzhe Hu, Qiang Li, Chih-Wei Chang et al.",
+    "published": "2025-08-20",
+    "updated": "2025-08-20",
+    "paper": "https://arxiv.org/abs/2508.14809",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2508.01847",
+    "title": "Test-Time Training for Speech Enhancement",
+    "authors": "Avishkar Behera, Riya Ann Easow, Venkatesh Parvathala, K. Sri Rama Murty",
+    "published": "2025-08-03",
+    "updated": "2025-10-20",
+    "paper": "https://arxiv.org/abs/2508.01847",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2507.20286",
+    "title": "T$^\\text{3}$SVFND: Towards an Evolving Fake News Detector for Emergencies with Test-time Training on Short Video Platforms",
+    "authors": "Liyuan Zhang, Zeyun Cheng, Yan Yang, Yong Liu, Jinke Ma",
+    "published": "2025-07-27",
+    "updated": "2025-07-27",
+    "paper": "https://arxiv.org/abs/2507.20286",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2507.07778",
+    "title": "Synchronizing Task Behavior: Aligning Multiple Tasks during Test-Time Training",
+    "authors": "Wooseong Jeong, Jegyeong Cho, Youngho Yoon, Kuk-Jin Yoon",
+    "published": "2025-07-10",
+    "updated": "2025-07-21",
+    "paper": "https://arxiv.org/abs/2507.07778",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2507.05221",
+    "title": "CTA: Cross-Task Alignment for Better Test Time Training",
+    "authors": "Samuel Barbeau, Pedram Fekri, David Osowiechi, Ali Bahri, Moslem Yazdanpanah et al.",
+    "published": "2025-07-07",
+    "updated": "2025-07-08",
+    "paper": "https://arxiv.org/abs/2507.05221",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2507.01597",
+    "title": "T3DM: Test-Time Training-Guided Distribution Shift Modelling for Temporal Knowledge Graph Reasoning",
+    "authors": "Yuehang Si, Zefan Zeng, Jincai Huang, Qing Cheng",
+    "published": "2025-07-02",
+    "updated": "2025-07-02",
+    "paper": "https://arxiv.org/abs/2507.01597",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2506.15929",
+    "title": "MoiréXNet: Adaptive Multi-Scale Demoiréing with Linear Attention Test-Time Training and Truncated Flow Matching Prior",
+    "authors": "Liangyan Li, Yimo Ning, Kevin Le, Wei Dong, Yunzhe Li et al.",
+    "published": "2025-06-19",
+    "updated": "2025-06-19",
+    "paper": "https://arxiv.org/abs/2506.15929",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2506.14541",
+    "title": "Exploring Diffusion with Test-Time Training on Efficient Image Restoration",
+    "authors": "Rongchang Lu, Tianduo Luo, Yunzhi Jiang, Conghan Yue, Pei Yang et al.",
+    "published": "2025-06-17",
+    "updated": "2025-12-12",
+    "paper": "https://arxiv.org/abs/2506.14541",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2506.13295",
+    "title": "Instance-Specific Test-Time Training for Speech Editing in the Wild",
+    "authors": "Taewoo Kim, Uijong Lee, Hayoung Park, Choongsang Cho, Nam In Park et al.",
+    "published": "2025-06-16",
+    "updated": "2025-11-03",
+    "paper": "https://arxiv.org/abs/2506.13295",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2506.05233",
+    "title": "MesaNet: Sequence Modeling by Locally Optimal Test-Time Training",
+    "authors": "Johannes von Oswald, Nino Scherrer, Seijin Kobayashi, Luca Versari, Songlin Yang et al.",
+    "published": "2025-06-05",
+    "updated": "2026-06-03",
+    "paper": "https://arxiv.org/abs/2506.05233",
+    "keywords": [
+      "test time training",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2505.19546",
+    "title": "SMART-PC: Skeletal Model Adaptation for Robust Test-Time Training in Point Clouds",
+    "authors": "Ali Bahri, Moslem Yazdanpanah, Sahar Dastani, Mehrdad Noori, Gustavo Adolfo Vargas Hakim et al.",
+    "published": "2025-05-26",
+    "updated": "2025-05-26",
+    "paper": "https://arxiv.org/abs/2505.19546",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2505.19475",
+    "title": "Continuous Self-Improvement of Large Language Models by Test-time Training with Verifier-Driven Sample Selection",
+    "authors": "Mohammad Mahdi Moradi, Hossam Amer, Sudhir Mudur, Weiwei Zhang, Yang Liu et al.",
+    "published": "2025-05-26",
+    "updated": "2025-05-28",
+    "paper": "https://arxiv.org/abs/2505.19475",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2505.14136",
+    "title": "Local Mixtures of Experts: Essentially Free Test-Time Training via Model Merging",
+    "authors": "Ryo Bertolissi, Jonas Hübotter, Ido Hakimi, Andreas Krause",
+    "published": "2025-05-20",
+    "updated": "2025-07-30",
+    "paper": "https://arxiv.org/abs/2505.14136",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2504.20362",
+    "title": "TTTFusion: A Test-Time Training-Based Strategy for Multimodal Medical Image Fusion in Surgical Robots",
+    "authors": "Qinhua Xie, Hao Tang",
+    "published": "2025-04-29",
+    "updated": "2025-04-29",
+    "paper": "https://arxiv.org/abs/2504.20362",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2503.23450",
+    "title": "AU-TTT: Vision Test-Time Training model for Facial Action Unit Detection",
+    "authors": "Bohao Xing, Kaishen Yuan, Zitong Yu, Xin Liu, Heikki Kälviäinen",
+    "published": "2025-03-30",
+    "updated": "2025-03-30",
+    "paper": "https://arxiv.org/abs/2503.23450",
+    "keywords": [
+      "test time training",
+      "ttt layer",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2503.11842",
+    "title": "Test-Time Training Provably Improves Transformers as In-context Learners",
+    "authors": "Halil Alperen Gozeten, M. Emrullah Ildiz, Xuechen Zhang, Mahdi Soltanolkotabi, Marco Mondelli et al.",
+    "published": "2025-03-14",
+    "updated": "2026-02-21",
+    "paper": "https://arxiv.org/abs/2503.11842",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2503.11650",
+    "title": "Centaur: Robust End-to-End Autonomous Driving with Test-Time Training",
+    "authors": "Chonghao Sima, Kashyap Chitta, Zhiding Yu, Shiyi Lan, Ping Luo et al.",
+    "published": "2025-03-14",
+    "updated": "2025-03-14",
+    "paper": "https://arxiv.org/abs/2503.11650",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2503.04131",
+    "title": "Q-PART: Quasi-Periodic Adaptive Regression with Test-time Training for Pediatric Left Ventricular Ejection Fraction Regression",
+    "authors": "Jie Liu, Tiexin Qin, Hui Liu, Yilei Shi, Lichao Mou et al.",
+    "published": "2025-03-06",
+    "updated": "2025-03-06",
+    "paper": "https://arxiv.org/abs/2503.04131",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2502.14293",
+    "title": "Cross-Domain Graph Anomaly Detection via Test-Time Training with Homophily-Guided Self-Supervision",
+    "authors": "Delaram Pirhayati, Arlei Silva",
+    "published": "2025-02-20",
+    "updated": "2025-10-19",
+    "paper": "https://arxiv.org/abs/2502.14293",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2502.02341",
+    "title": "Test Time Training for 4D Medical Image Interpolation",
+    "authors": "Qikang Zhang, Yingjie Lei, Zihao Zheng, Ziyang Chen, Zhonghao Xie",
+    "published": "2025-02-04",
+    "updated": "2025-02-04",
+    "paper": "https://arxiv.org/abs/2502.02341",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2502.02069",
+    "title": "LoRA-TTT: Low-Rank Test-Time Training for Vision-Language Models",
+    "authors": "Yuto Kojima, Jiarui Xu, Xueyan Zou, Xiaolong Wang",
+    "published": "2025-02-04",
+    "updated": "2025-02-04",
+    "paper": "https://arxiv.org/abs/2502.02069",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2501.19153",
+    "title": "Test-Time Training Scaling Laws for Chemical Exploration in Drug Design",
+    "authors": "Morgan Thomas, Albert Bou, Gianni De Fabritiis",
+    "published": "2025-01-31",
+    "updated": "2025-12-03",
+    "paper": "https://arxiv.org/abs/2501.19153",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2501.12898",
+    "title": "DocTTT: Test-Time Training for Handwritten Document Recognition Using Meta-Auxiliary Learning",
+    "authors": "Wenhao Gu, Li Gu, Ziqiang Wang, Ching Yee Suen, Yang Wang",
+    "published": "2025-01-22",
+    "updated": "2025-01-22",
+    "paper": "https://arxiv.org/abs/2501.12898",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2501.09213",
+    "title": "FineMedLM-o1: Enhancing Medical Knowledge Reasoning Ability of LLM from Supervised Fine-Tuning to Test-Time Training",
+    "authors": "Hongzhou Yu, Tianhao Cheng, Yingwen Wang, Wen He, Qing Wang et al.",
+    "published": "2025-01-16",
+    "updated": "2025-07-30",
+    "paper": "https://arxiv.org/abs/2501.09213",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2501.06718",
+    "title": "DRDT3: Diffusion-Refined Decision Test-Time Training Model",
+    "authors": "Xingshuai Huang, Di Wu, Benoit Boulet",
+    "published": "2025-01-12",
+    "updated": "2025-09-17",
+    "paper": "https://arxiv.org/abs/2501.06718",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2412.16901",
+    "title": "Learning to Generate Gradients for Test-Time Adaptation via Test-Time Training Layers",
+    "authors": "Qi Deng, Shuaicheng Niu, Ronghao Zhang, Yaofo Chen, Runhao Zeng et al.",
+    "published": "2024-12-22",
+    "updated": "2024-12-22",
+    "paper": "https://arxiv.org/abs/2412.16901",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2412.15646",
+    "title": "CustomTTT: Motion and Appearance Customized Video Generation via Test-Time Training",
+    "authors": "Xiuli Bi, Jian Lu, Bo Liu, Xiaodong Cun, Yong Zhang et al.",
+    "published": "2024-12-20",
+    "updated": "2024-12-23",
+    "paper": "https://arxiv.org/abs/2412.15646",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2411.17869",
+    "title": "ReC-TTT: Contrastive Feature Reconstruction for Test-Time Training",
+    "authors": "Marco Colussi, Sergio Mascetti, Jose Dolz, Christian Desrosiers",
+    "published": "2024-11-26",
+    "updated": "2024-11-26",
+    "paper": "https://arxiv.org/abs/2411.17869",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2411.15186",
+    "title": "Preliminary Evaluation of the Test-Time Training Layers in Recommendation System (Student Abstract)",
+    "authors": "Tianyu Zhan, Zheqi Lv, Shengyu Zhang, Jiwei Li",
+    "published": "2024-11-19",
+    "updated": "2024-11-19",
+    "paper": "https://arxiv.org/abs/2411.15186",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2411.07279",
+    "title": "The Surprising Effectiveness of Test-Time Training for Few-Shot Learning",
+    "authors": "Ekin Akyürek, Mehul Damani, Adam Zweiger, Linlu Qiu, Han Guo et al.",
+    "published": "2024-11-11",
+    "updated": "2025-03-25",
+    "paper": "https://arxiv.org/abs/2411.07279",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2411.06828",
+    "title": "Test-Time Training with Quantum Auto-Encoder: From Distribution Shift to Noisy Quantum Circuits",
+    "authors": "Damien Jian, Yu-Chao Huang, Hsi-Sheng Goan",
+    "published": "2024-11-11",
+    "updated": "2024-11-11",
+    "paper": "https://arxiv.org/abs/2411.06828",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2411.05771",
+    "title": "Equivariant Test-Time Training with Operator Sketching for Imaging Inverse Problems",
+    "authors": "Guixian Xu, Jinglai Li, Junqi Tang",
+    "published": "2024-11-08",
+    "updated": "2025-12-11",
+    "paper": "https://arxiv.org/abs/2411.05771",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.20535",
+    "title": "Asynchronous Perception Machine For Efficient Test-Time-Training",
+    "authors": "Rajat Modi, Yogesh Singh Rawat",
+    "published": "2024-10-27",
+    "updated": "2026-07-10",
+    "paper": "https://arxiv.org/abs/2410.20535",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.18668",
+    "title": "3D Shape Completion with Test-Time Training",
+    "authors": "Michael Schopf-Kuester, Zorah Lähner, Michael Moeller",
+    "published": "2024-10-24",
+    "updated": "2024-10-24",
+    "paper": "https://arxiv.org/abs/2410.18668",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.13257",
+    "title": "scFusionTTT: Single-cell transcriptomics and proteomics fusion with Test-Time Training layers",
+    "authors": "Dian Meng, Bohao Xing, Xinlei Huang, Yanran Liu, Yijun Zhou et al.",
+    "published": "2024-10-17",
+    "updated": "2024-10-17",
+    "paper": "https://arxiv.org/abs/2410.13257",
+    "keywords": [
+      "test time training",
+      "ttt layer",
+      "long context"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.04201",
+    "title": "IT$^3$: Idempotent Test-Time Training",
+    "authors": "Nikita Durasov, Assaf Shocher, Doruk Oner, Gal Chechik, Alexei A. Efros et al.",
+    "published": "2024-10-05",
+    "updated": "2025-05-25",
+    "paper": "https://arxiv.org/abs/2410.04201",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.04032",
+    "title": "ForgeryTTT: Zero-Shot Image Manipulation Localization with Test-Time Training",
+    "authors": "Weihuang Liu, Xi Shen, Chi-Man Pun, Xiaodong Cun",
+    "published": "2024-10-05",
+    "updated": "2024-10-05",
+    "paper": "https://arxiv.org/abs/2410.04032",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.02523",
+    "title": "Med-TTT: Vision Test-Time Training model for Medical Image Segmentation",
+    "authors": "Jiashu Xu",
+    "published": "2024-10-03",
+    "updated": "2024-10-03",
+    "paper": "https://arxiv.org/abs/2410.02523",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2410.01709",
+    "title": "Meta-TTT: A Meta-learning Minimax Framework For Test-Time Training",
+    "authors": "Chen Tao, Li Shen, Soumik Mondal",
+    "published": "2024-10-02",
+    "updated": "2024-10-02",
+    "paper": "https://arxiv.org/abs/2410.01709",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2409.19142",
+    "title": "TTT4Rec: A Test-Time Training Approach for Rapid Adaption in Sequential Recommendation",
+    "authors": "Zhaoqi Yang, Yanan Wang, Yong Ge",
+    "published": "2024-09-27",
+    "updated": "2024-09-27",
+    "paper": "https://arxiv.org/abs/2409.19142",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2409.11299",
+    "title": "TTT-Unet: Enhancing U-Net with Test-Time Training Layers for Biomedical Image Segmentation",
+    "authors": "Rong Zhou, Zhengqing Yuan, Zhiling Yan, Weixiang Sun, Kai Zhang et al.",
+    "published": "2024-09-17",
+    "updated": "2024-12-06",
+    "paper": "https://arxiv.org/abs/2409.11299",
+    "keywords": [
+      "test time training",
+      "ttt layer"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2409.09591",
+    "title": "Open-World Test-Time Training: Self-Training with Contrast Learning",
+    "authors": "Houcheng Su, Mengzhu Wang, Jiao Li, Bingli Wang, Daixian Liu et al.",
+    "published": "2024-09-15",
+    "updated": "2024-09-15",
+    "paper": "https://arxiv.org/abs/2409.09591",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2409.09370",
+    "title": "MotionTTT: 2D Test-Time-Training Motion Estimation for 3D Motion Corrected MRI",
+    "authors": "Tobit Klug, Kun Wang, Stefan Ruschke, Reinhard Heckel",
+    "published": "2024-09-14",
+    "updated": "2024-09-14",
+    "paper": "https://arxiv.org/abs/2409.09370",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2409.08667",
+    "title": "Test-time Training for Hyperspectral Image Super-resolution",
+    "authors": "Ke Li, Luc Van Gool, Dengxin Dai",
+    "published": "2024-09-13",
+    "updated": "2024-09-13",
+    "paper": "https://arxiv.org/abs/2409.08667",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2407.15620",
+    "title": "Dual Test-time Training for Out-of-distribution Recommender System",
+    "authors": "Xihong Yang, Yiqi Wang, Jin Chen, Wenqi Fan, Xiangyu Zhao et al.",
+    "published": "2024-07-22",
+    "updated": "2025-03-12",
+    "paper": "https://arxiv.org/abs/2407.15620",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2407.04396",
+    "title": "FunOTTA: On-the-Fly Adaptation on Cross-Domain Fundus Image via Stable Test-time Training",
+    "authors": "Qian Zeng, Le Zhang, Yipeng Liu, Ce Zhu, Fan Zhang",
+    "published": "2024-07-05",
+    "updated": "2025-11-07",
+    "paper": "https://arxiv.org/abs/2407.04396",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2405.14318",
+    "title": "Adaptive Retention & Correction: Test-Time Training for Continual Learning",
+    "authors": "Haoran Chen, Micah Goldblum, Zuxuan Wu, Yu-Gang Jiang",
+    "published": "2024-05-23",
+    "updated": "2025-01-24",
+    "paper": "https://arxiv.org/abs/2405.14318",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2404.13571",
+    "title": "Test-Time Training on Graphs with Large Language Models (LLMs)",
+    "authors": "Jiaxin Zhang, Yiqi Wang, Xihong Yang, Siwei Wang, Yu Feng et al.",
+    "published": "2024-04-21",
+    "updated": "2024-04-21",
+    "paper": "https://arxiv.org/abs/2404.13571",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2404.08392",
+    "title": "NC-TTT: A Noise Contrastive Approach for Test-Time Training",
+    "authors": "David Osowiechi, Gustavo A. Vargas Hakim, Mehrdad Noori, Milad Cheraghalikhani, Ali Bahri et al.",
+    "published": "2024-04-12",
+    "updated": "2024-04-12",
+    "paper": "https://arxiv.org/abs/2404.08392",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2404.05071",
+    "title": "Test-Time Training for Depression Detection",
+    "authors": "Sri Harsha Dumpala, Chandramouli Shama Sastry, Rudolf Uher, Sageev Oore",
+    "published": "2024-04-07",
+    "updated": "2024-04-07",
+    "paper": "https://arxiv.org/abs/2404.05071",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2404.03743",
+    "title": "Test Time Training for Industrial Anomaly Segmentation",
+    "authors": "Alex Costanzino, Pierluigi Zama Ramirez, Mirko Del Moro, Agostino Aiezzo, Giuseppe Lisanti et al.",
+    "published": "2024-04-04",
+    "updated": "2024-04-04",
+    "paper": "https://arxiv.org/abs/2404.03743",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2403.11691",
+    "title": "TTT-KD: Test-Time Training for 3D Semantic Segmentation through Knowledge Distillation from Foundation Models",
+    "authors": "Lisa Weijler, Muhammad Jehanzeb Mirza, Leon Sick, Can Ekkazan, Pedro Hermosilla",
+    "published": "2024-03-18",
+    "updated": "2024-03-18",
+    "paper": "https://arxiv.org/abs/2403.11691",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2403.10374",
+    "title": "Overcoming Distribution Shifts in Plug-and-Play Methods with Test-Time Training",
+    "authors": "Edward P. Chandler, Shirin Shoushtari, Jiaming Liu, M. Salman Asif, Ulugbek S. Kamilov",
+    "published": "2024-03-15",
+    "updated": "2024-03-15",
+    "paper": "https://arxiv.org/abs/2403.10374",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2403.10052",
+    "title": "T4P: Test-Time Training of Trajectory Prediction via Masked Autoencoder and Actor-specific Token Memory",
+    "authors": "Daehee Park, Jaeseok Jeong, Sung-Hoon Yoon, Jaewoo Jeong, Kuk-Jin Yoon",
+    "published": "2024-03-15",
+    "updated": "2024-03-15",
+    "paper": "https://arxiv.org/abs/2403.10052",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2403.04258",
+    "title": "Depth-aware Test-Time Training for Zero-shot Video Object Segmentation",
+    "authors": "Weihuang Liu, Xi Shen, Haolun Li, Xiuli Bi, Bo Liu et al.",
+    "published": "2024-03-07",
+    "updated": "2024-03-07",
+    "paper": "https://arxiv.org/abs/2403.04258",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2402.00068",
+    "title": "Adapting Amidst Degradation: Cross Domain Li-ion Battery Health Estimation via Physics-Guided Test-Time Training",
+    "authors": "Yuyuan Feng, Guosheng Hu, Xiaodong Li, Zhihong Zhang",
+    "published": "2024-01-30",
+    "updated": "2024-11-19",
+    "paper": "https://arxiv.org/abs/2402.00068",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2311.07877",
+    "title": "Test-Time Training for Semantic Segmentation with Output Contrastive Loss",
+    "authors": "Yunlong Zhang, Yuxuan Sun, Sunyi Zheng, Zhongyi Shui, Chenglu Zhu et al.",
+    "published": "2023-11-14",
+    "updated": "2023-11-14",
+    "paper": "https://arxiv.org/abs/2311.07877",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2310.12345",
+    "title": "ClusT3: Information Invariant Test-Time Training",
+    "authors": "Gustavo A. Vargas Hakim, David Osowiechi, Mehrdad Noori, Milad Cheraghalikhani, Ismail Ben Ayed et al.",
+    "published": "2023-10-18",
+    "updated": "2023-10-18",
+    "paper": "https://arxiv.org/abs/2310.12345",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2309.10930",
+    "title": "Test-Time Training for Speech",
+    "authors": "Sri Harsha Dumpala, Chandramouli Sastry, Sageev Oore",
+    "published": "2023-09-19",
+    "updated": "2023-09-28",
+    "paper": "https://arxiv.org/abs/2309.10930",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2308.09942",
+    "title": "On the Robustness of Open-World Test-Time Training: Self-Training with Dynamic Prototype Expansion",
+    "authors": "Yushu Li, Xun Xu, Yongyi Su, Kui Jia",
+    "published": "2023-08-19",
+    "updated": "2023-08-19",
+    "paper": "https://arxiv.org/abs/2308.09942",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2303.10856",
+    "title": "Revisiting Realistic Test-Time Training: Sequential Inference and Adaptation by Anchored Clustering Regularized Self-Training",
+    "authors": "Yongyi Su, Xun Xu, Tianrui Li, Kui Jia",
+    "published": "2023-03-20",
+    "updated": "2023-03-20",
+    "paper": "https://arxiv.org/abs/2303.10856",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2211.12870",
+    "title": "ActMAD: Activation Matching to Align Distributions for Test-Time-Training",
+    "authors": "Muhammad Jehanzeb Mirza, Pol Jané Soneira, Wei Lin, Mateusz Kozinski, Horst Possegger et al.",
+    "published": "2022-11-23",
+    "updated": "2023-03-23",
+    "paper": "https://arxiv.org/abs/2211.12870",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2210.11389",
+    "title": "TTTFlow: Unsupervised Test-Time Training with Normalizing Flow",
+    "authors": "David Osowiechi, Gustavo A. Vargas Hakim, Mehrdad Noori, Milad Cheraghalikhani, Ismail Ben Ayed et al.",
+    "published": "2022-10-20",
+    "updated": "2022-10-20",
+    "paper": "https://arxiv.org/abs/2210.11389",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2210.08813",
+    "title": "Test-Time Training for Graph Neural Networks",
+    "authors": "Yiqi Wang, Chaozhuo Li, Wei Jin, Rui Li, Jianan Zhao et al.",
+    "published": "2022-10-17",
+    "updated": "2022-10-17",
+    "paper": "https://arxiv.org/abs/2210.08813",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2210.07762",
+    "title": "Controllable Style Transfer via Test-time Training of Implicit Neural Representation",
+    "authors": "Sunwoo Kim, Youngjo Min, Younghun Jung, Seungryong Kim",
+    "published": "2022-10-14",
+    "updated": "2022-10-17",
+    "paper": "https://arxiv.org/abs/2210.07762",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2210.01640",
+    "title": "Mixup for Test-Time Training",
+    "authors": "Bochao Zhang, Rui Shao, Jingda Du, PC Yuen",
+    "published": "2022-10-04",
+    "updated": "2022-10-04",
+    "paper": "https://arxiv.org/abs/2210.01640",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2208.09198",
+    "title": "Test-time Training for Data-efficient UCDR",
+    "authors": "Soumava Paul, Titir Dutta, Aheli Saha, Abhishek Samanta, Soma Biswas",
+    "published": "2022-08-19",
+    "updated": "2023-04-11",
+    "paper": "https://arxiv.org/abs/2208.09198",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2208.02709",
+    "title": "Globally Consistent Video Depth and Pose Estimation with Efficient Test-Time Training",
+    "authors": "Yao-Chih Lee, Kuan-Wei Tseng, Guan-Sheng Chen, Chu-Song Chen",
+    "published": "2022-08-04",
+    "updated": "2022-08-04",
+    "paper": "https://arxiv.org/abs/2208.02709",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2206.02721",
+    "title": "Revisiting Realistic Test-Time Training: Sequential Inference and Adaptation by Anchored Clustering",
+    "authors": "Yongyi Su, Xun Xu, Kui Jia",
+    "published": "2022-06-06",
+    "updated": "2022-10-14",
+    "paper": "https://arxiv.org/abs/2206.02721",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2204.07204",
+    "title": "Test-Time Training Can Close the Natural Distribution Shift Performance Gap in Deep Learning Based Compressed Sensing",
+    "authors": "Mohammad Zalbagi Darestani, Jiayu Liu, Reinhard Heckel",
+    "published": "2022-04-14",
+    "updated": "2022-06-20",
+    "paper": "https://arxiv.org/abs/2204.07204",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2203.14691",
+    "title": "Sketch3T: Test-Time Training for Zero-Shot SBIR",
+    "authors": "Aneeshan Sain, Ayan Kumar Bhunia, Vaishnav Potlapalli, Pinaki Nath Chowdhury, Tao Xiang et al.",
+    "published": "2022-03-28",
+    "updated": "2022-03-28",
+    "paper": "https://arxiv.org/abs/2203.14691",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2112.06150",
+    "title": "Deep Translation Prior: Test-time Training for Photorealistic Style Transfer",
+    "authors": "Sunwoo Kim, Soohyun Kim, Seungryong Kim",
+    "published": "2021-12-12",
+    "updated": "2022-01-17",
+    "paper": "https://arxiv.org/abs/2112.06150",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2108.12280",
+    "title": "Stop Throwing Away Discriminators! Re-using Adversaries for Test-Time Training",
+    "authors": "Gabriele Valvano, Andrea Leo, Sotirios A. Tsaftaris",
+    "published": "2021-08-26",
+    "updated": "2021-08-26",
+    "paper": "https://arxiv.org/abs/2108.12280",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2108.11926",
+    "title": "Re-using Adversarial Mask Discriminators for Test-time Training under Distribution Shifts",
+    "authors": "Gabriele Valvano, Andrea Leo, Sotirios A. Tsaftaris",
+    "published": "2021-08-26",
+    "updated": "2022-05-27",
+    "paper": "https://arxiv.org/abs/2108.11926",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2103.16201",
+    "title": "MT3: Meta Test-Time Training for Self-Supervised Test-Time Adaption",
+    "authors": "Alexander Bartler, Andre Bühler, Felix Wiewel, Mario Döbler, Bin Yang",
+    "published": "2021-03-30",
+    "updated": "2022-01-20",
+    "paper": "https://arxiv.org/abs/2103.16201",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2103.13578",
+    "title": "Test-Time Training for Deformable Multi-Scale Image Registration",
+    "authors": "Wentao Zhu, Yufang Huang, Daguang Xu, Zhen Qian, Wei Fan et al.",
+    "published": "2021-03-25",
+    "updated": "2021-03-25",
+    "paper": "https://arxiv.org/abs/2103.13578",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2026-12-29",
+    "status": "UNVERIFIED — requires human review"
   }
 ]

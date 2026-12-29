@@ -2,7 +2,7 @@
 
 [Research index](https://liyining-ai.github.io/awesome-ttt/) · [Scope](TAXONOMY.md) · [README](README.md)
 
-**22 curated papers** · 18 core works · 10 code repositories linked.
+**24 curated papers** · 20 core works · 12 code repositories linked.
 
 ### Latest research
 
@@ -18,25 +18,27 @@
 | 2026-09-26 | [ProTTT: Learning to Learn Semantic User Memory with Test-Time Training](https://arxiv.org/abs/2609.32564) | Applications | — |
 | 2026-08-07 | [Modular TTT: Rethinking Test-Time Training as Composable Modules](https://arxiv.org/abs/2608.07110) | Architecture & Fast Weights | [Code](https://github.com/ByteDance-Seed/Modular-TTT) |
 | 2026-06-19 | [Test-Time Training with Next-Token Prediction](https://arxiv.org/abs/2606.21803) | End-to-End & In-Place | [Code](https://github.com/yancyou/TTT-NTP) |
+| 2026-05-04 | [T⁵ · Linearizing Vision Transformer with Test-Time Training](https://arxiv.org/abs/2605.02772) | Efficient & Parallel TTT | [Code](https://github.com/LeapLabTHU/Transformer-to-TTT) |
 | 2026-04-07 | [In-Place Test-Time Training](https://arxiv.org/abs/2604.06169) | End-to-End & In-Place | [Code](https://github.com/ByteDance-Seed/In-Place-TTT) |
-| 2026-02 | [Test-Time Training with KV Binding Is Secretly Linear Attention](https://arxiv.org/abs/2602.21204) | Theory & Analysis | [Code](https://github.com/nv-tlabs/tttla) |
 
 ### Browse by research direction
 
 <details>
-<summary><b>Architecture &amp; Fast Weights</b> (4)</summary>
+<summary><b>Architecture &amp; Fast Weights</b> (5)</summary>
 
 - **2026** — [DeltaTTT: Layerwise Optimization for Nonlinear Recurrent Memory](https://arxiv.org/abs/2610.08553) · arXiv 2026
 - **2026** — [Universal Test-Time Training](https://arxiv.org/abs/2610.05484) · arXiv 2026 · [Code](https://github.com/Zefan-Cai/uTTT)
 - **2026** — [Modular TTT: Rethinking Test-Time Training as Composable Modules](https://arxiv.org/abs/2608.07110) · arXiv 2026 · [Code](https://github.com/ByteDance-Seed/Modular-TTT)
+- **2025** — [ViT³: Unlocking Test-Time Training in Vision](https://arxiv.org/abs/2512.01643) · CVPR 2026 (Oral) · [Code](https://github.com/LeapLabTHU/ViTTT)
 - **2024** — [Learning to (Learn at Test Time): RNNs with Expressive Hidden States](https://arxiv.org/abs/2407.04620) · ICML 2025 · [Code](https://github.com/test-time-training/ttt-lm-jax)
 
 </details>
 
 <details>
-<summary><b>Efficient &amp; Parallel TTT</b> (2)</summary>
+<summary><b>Efficient &amp; Parallel TTT</b> (3)</summary>
 
 - **2026** — [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories](https://arxiv.org/abs/2610.38255) · arXiv 2026
+- **2026** — [T⁵ · Linearizing Vision Transformer with Test-Time Training](https://arxiv.org/abs/2605.02772) · ICML 2026 · [Code](https://github.com/LeapLabTHU/Transformer-to-TTT)
 - **2025** — [Test-Time Training Done Right (LaCT)](https://arxiv.org/abs/2505.23884) · ICLR 2026 · [Code](https://github.com/a1600012888/LaCT)
 
 </details>

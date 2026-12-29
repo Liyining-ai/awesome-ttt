@@ -1,26 +1,26 @@
 {
-  "total": 22,
-  "core": 18,
-  "code": 10,
+  "total": 24,
+  "core": 20,
+  "code": 12,
   "years": {
     "2019": 1,
     "2022": 1,
     "2023": 2,
     "2024": 2,
-    "2025": 4,
-    "2026": 12
+    "2025": 5,
+    "2026": 13
   },
   "categories": {
-    "Efficient & Parallel TTT": 2,
+    "Efficient & Parallel TTT": 3,
     "End-to-End & In-Place": 6,
     "Applications": 5,
-    "Architecture & Fast Weights": 4,
+    "Architecture & Fast Weights": 5,
     "Theory & Analysis": 1,
     "Related Neural Memory": 2,
     "Foundations & TTA": 2
   },
   "tracks": {
-    "core": 18,
+    "core": 20,
     "related": 2,
     "foundation": 2
   }
