@@ -52,7 +52,8 @@
     empty: ['No matching entries', '暂无匹配条目'], tryAgain: ['Try a different keyword or clear the filters.', '试试其他关键词，或清除筛选条件。'],
     noSaves: ['No saved entries yet', '暂无收藏'], hint: ['Use the bookmark next to a title to save it here.', '点击标题旁的书签图标即可收藏。'],
     browse: ['Browse all', '浏览全部'], more: ['Show more', '加载更多'], remaining: ['remaining', '条剩余'],
-    theme: ['Dark mode', '深色模式'], light: ['Light mode', '浅色模式'], results: ['results', '条结果'],
+    theme: ['Dark mode', '深色模式'], light: ['Light mode', '浅色模式'],
+    result: ['result', '条结果'], results: ['results', '条结果'],
     matched: ['Matched terms', '匹配词'], tags: ['Topics', '主题'], open: ['Open source', '查看原文'],
   };
   const areasZh = ['架构与快速权重', '高效与并行训练', '端到端与原位训练', '理论与分析', '应用', '基础与测试时自适应', '相关神经记忆'];
@@ -174,7 +175,7 @@
     if (sort === 'oldest') rows.sort((a,b) => a.date.localeCompare(b.date));
     if (sort === 'az') rows.sort((a,b) => a.title.localeCompare(b.title));
     $('list').innerHTML = rows.slice(0, limit).map(article).join('');
-    $('count').textContent = rows.length + ' ' + t('results');
+    $('count').textContent = rows.length + ' ' + t(rows.length === 1 ? 'result' : 'results');
     $('empty').hidden = rows.length !== 0;
     const noSaves = kind === 'saved' && !query && !n;
     $('empty').querySelector('h2').textContent = t(noSaves ? 'noSaves' : 'empty');
