@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Test-Time Training</title>
+  <desc id="desc">A sequence of parameter updates follows the contours of a loss surface toward a local minimum.</desc>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#a38869" opacity=".38"/>
+    </pattern>
+    <path id="ring" vector-effect="non-scaling-stroke" d="M-166 15C-181-55-115-88-51-99C28-113 36-164 120-137C206-110 166-32 181 26C197 92 115 119 53 100C-27 75-23 116-92 93C-134 78-161 50-166 15Z"/>
+    <clipPath id="frame"><rect width="1200" height="244" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#f9f6ee" d="M0 0h1200v244H0z"/>
+    <path fill="url(#grid)" d="M688 0h512v244H688z"/>
+    <g fill="none" stroke="#ca6847" stroke-width="1.35">
+    <use xlink:href="#ring" transform="translate(996 116) rotate(8.0) scale(0.100 0.100)"/>
+    <use xlink:href="#ring" transform="translate(993 117) rotate(6.4) scale(0.161 0.145)"/>
+    <use xlink:href="#ring" transform="translate(989 118) rotate(4.7) scale(0.223 0.189)"/>
+    <use xlink:href="#ring" transform="translate(986 118) rotate(3.1) scale(0.284 0.234)"/>
+    <use xlink:href="#ring" transform="translate(982 119) rotate(1.5) scale(0.345 0.278)"/>
+    <use xlink:href="#ring" transform="translate(979 120) rotate(-0.2) scale(0.407 0.323)"/>
+    <use xlink:href="#ring" transform="translate(975 121) rotate(-1.8) scale(0.468 0.367)"/>
+    <use xlink:href="#ring" transform="translate(972 122) rotate(-3.5) scale(0.530 0.412)"/>
+    <use xlink:href="#ring" transform="translate(968 123) rotate(-5.1) scale(0.591 0.456)"/>
+    <use xlink:href="#ring" transform="translate(965 123) rotate(-6.7) scale(0.652 0.501)"/>
+    <use xlink:href="#ring" transform="translate(961 124) rotate(-8.4) scale(0.714 0.545)"/>
+    <use xlink:href="#ring" transform="translate(958 125) rotate(-10.0) scale(0.775 0.590)"/>
+    <use xlink:href="#ring" transform="translate(955 126) rotate(-11.6) scale(0.836 0.635)"/>
+    <use xlink:href="#ring" transform="translate(951 127) rotate(-13.3) scale(0.898 0.679)"/>
+    <use xlink:href="#ring" transform="translate(948 127) rotate(-14.9) scale(0.959 0.724)"/>
+    <use xlink:href="#ring" transform="translate(944 128) rotate(-16.5) scale(1.020 0.768)"/>
+    <use xlink:href="#ring" transform="translate(941 129) rotate(-18.2) scale(1.082 0.813)"/>
+    <use xlink:href="#ring" transform="translate(937 130) rotate(-19.8) scale(1.143 0.857)"/>
+    <use xlink:href="#ring" transform="translate(934 131) rotate(-21.5) scale(1.205 0.902)"/>
+    <use xlink:href="#ring" transform="translate(930 132) rotate(-23.1) scale(1.266 0.946)"/>
+    <use xlink:href="#ring" transform="translate(927 132) rotate(-24.7) scale(1.327 0.991)"/>
+    <use xlink:href="#ring" transform="translate(923 133) rotate(-26.4) scale(1.389 1.035)"/>
+    <use xlink:href="#ring" transform="translate(920 134) rotate(-28.0) scale(1.450 1.080)"/>
+    </g>
+    <g stroke="#292620" fill="none">
+      <path d="M706 169L761 118 826 153 873 96 936 132 959 102 996 116" stroke="#f9f6ee" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M706 169L761 118 826 153 873 96 936 132 959 102 996 116" stroke-width="2.6" stroke-linejoin="round"/>
+      <g fill="#292620" stroke="#f9f6ee" stroke-width="2">
+        <circle cx="706" cy="169" r="6"/><circle cx="761" cy="118" r="5.5"/>
+        <circle cx="826" cy="153" r="5.5"/><circle cx="873" cy="96" r="5.5"/>
+        <circle cx="936" cy="132" r="5"/><circle cx="959" cy="102" r="5"/>
+        <circle cx="996" cy="116" r="8" fill="#c25633"/>
+      </g>
+    </g>
+    <path d="M48 44h29m-14.5-14.5v29M50 37l25 14M50 51l25-14M55.5 31.5l14 25M55.5 56.5l14-25" stroke="#c35c39" stroke-linecap="round" stroke-width="3.2"/>
+    <text x="94" y="51" font-family="Consolas,monospace" font-size="19" letter-spacing="3.8" font-weight="bold" fill="#844025">AWESOME TTT</text>
+    <text x="43" y="150" font-family="Georgia,'Times New Roman',serif" font-size="76" letter-spacing="-3.7" fill="#292621">Test-Time <tspan font-style="italic" fill="#b95231">Training</tspan></text>
+    <text x="48" y="202" font-family="'Segoe UI',Arial,sans-serif" font-size="23" fill="#594e43">Papers and essays on learning during inference</text>
+  </g>
+</svg>

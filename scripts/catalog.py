@@ -122,6 +122,18 @@ def research_index(papers: list[dict], data: Path = ROOT / 'data') -> dict:
                          authors=p['authors'], date=p['published'], venue='arXiv',
                          tags=p['keywords'], url=f'https://arxiv.org/abs/{aid}'))
 
+    paper_urls = {row['url'].casefold() for row in rows}
+    for p in load_catalog(data / 'doi_candidates.json'):
+        url = p['url']
+        if not safe_url(url) or not url.startswith('https://doi.org/10.'):
+            raise ValueError('Invalid candidate DOI link')
+        if url.casefold() in paper_urls or title_key(p['title']) in titles:
+            continue
+        titles.add(title_key(p['title']))
+        paper_urls.add(url.casefold())
+        rows.append(dict(kind='paper', curated=False, url=url, title=p['title'],
+                         authors=p['authors'], date=p['date'], venue=p['venue']))
+
     urls, titles = set(), set()
     for name, curated in [('blogs', True), ('blog_candidates', False)]:
         for post in load_catalog(data / (name + '.json')):
@@ -150,6 +162,6 @@ def research_index(papers: list[dict], data: Path = ROOT / 'data') -> dict:
             raise ValueError(f"Invalid metadata for {row['url']}")
         date.fromisoformat(day if len(day) == 10 else day + '-01')
     scans = load_catalog(data / 'last_scan.json')
-    sources = ['arXiv', *load_catalog(data / 'sources.json')]
+    sources = ['arXiv', 'OpenAlex', *load_catalog(data / 'sources.json')]
     return {'items': sorted(rows, key=lambda p: p['date'], reverse=True),
             'scans': {s: scans.get(s) for s in sources}, 'categories': list(CATEGORIES)}

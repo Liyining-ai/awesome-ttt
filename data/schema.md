@@ -20,4 +20,4 @@ The repository intentionally excludes pure chain-of-thought/test-time compute sc
 
 - `data/blogs.json` lists reviewed posts. Each entry has a unique `url` (HTTPS), `title`, `date` (YYYY-MM-DD), `source` and an original one-sentence `summary`. An optional `paper_id` connects the post to a catalog paper.
 - `data/sources.json` maps source names to HTTPS RSS or Atom feed URLs. Automatic posts must link to the source host.
-- `data/candidates.json` and `data/blog_candidates.json` hold unreviewed matches. A paper is identified by arXiv ID or normalized title. A blog post is identified by URL or normalized title. `data/last_scan.json` records the last successful calendar date in UTC+8 for each source.
+- `data/candidates.json`, `data/doi_candidates.json` and `data/blog_candidates.json` hold unreviewed matches. A paper is identified by arXiv ID, DOI URL or normalized title. Curated records take precedence, followed by arXiv and then OpenAlex. A blog post is identified by URL or normalized title. `data/last_scan.json` records the last successful calendar date in UTC+8 for each source.

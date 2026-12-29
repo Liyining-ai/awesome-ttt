@@ -10,12 +10,14 @@ from xml.etree import ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
-from build import generate
+from build import generate, latest_readings, replace_readings
 from catalog import load_catalog, research_index, safe_url
-from discover import STATUS, merge_blogs, parse_blog, parse_feed, scan
+from discover import (STATUS, fetch, merge_blogs, merge_dois, openalex_papers,
+                      parse_blog, parse_feed, record_run, scan, score_paper)
 
 ATOM = (Path(__file__).parent / 'fixtures/arxiv.xml').read_bytes()
 BLOG = 'https://research.example/feed.xml'
+EMPTY_DOIS = b'{"meta":{"count":0},"results":[]}'
 RSS = b"""<rss><channel>
 <item><title>Notes on fast weights &amp; memory</title>
 <link>https://research.example/post/#part</link>
@@ -31,7 +33,7 @@ class DiscoveryTest(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.path = Path(tmp.name)
-        for name in ['papers', 'blogs', 'candidates', 'blog_candidates']:
+        for name in ['papers', 'blogs', 'candidates', 'doi_candidates', 'blog_candidates']:
             self.write(name, [])
         self.write('sources', {'Research': BLOG})
         self.write('last_scan', {})
@@ -42,8 +44,8 @@ class DiscoveryTest(unittest.TestCase):
     def read(self, name):
         return load_catalog(self.path / (name + '.json'))
 
-    def run_scan(self, arxiv=ATOM, blog=RSS, today='2026-11-01', dry_run=False):
-        with patch('discover.download', side_effect=[arxiv, blog]), \
+    def run_scan(self, arxiv=ATOM, blog=RSS, today='2026-11-01', dry_run=False, doi=EMPTY_DOIS):
+        with patch('discover.download', side_effect=[arxiv, doi, blog]), \
                 redirect_stdout(StringIO()), redirect_stderr(StringIO()):
             return scan(today, '2026-10-01', 100, data=self.path, dry_run=dry_run)
 
@@ -108,18 +110,94 @@ class DiscoveryTest(unittest.TestCase):
         posts = self.read('blog_candidates')
         self.assertEqual(['Research'], self.run_scan(blog=b'<html>', today='2026-11-02'))
         self.assertEqual(posts, self.read('blog_candidates'))
-        self.assertEqual({'arXiv': '2026-11-02', 'Research': '2026-11-01'}, self.read('last_scan'))
+        self.assertEqual({'arXiv': '2026-11-02', 'OpenAlex': '2026-11-02', 'Research': '2026-11-01'}, self.read('last_scan'))
         self.assertEqual(['arXiv'], self.run_scan(arxiv=TimeoutError(), today='2026-11-03'))
         self.assertEqual(1, len(self.read('candidates')))
-        self.assertEqual({'arXiv': '2026-11-02', 'Research': '2026-11-03'}, self.read('last_scan'))
+        self.assertEqual({'arXiv': '2026-11-02', 'OpenAlex': '2026-11-03', 'Research': '2026-11-03'}, self.read('last_scan'))
 
     def test_total_failure_and_dry_run_never_write(self):
         before = self.snapshot()
         self.run_scan(dry_run=True)
         self.assertEqual(before, self.snapshot())
         with self.assertRaises(RuntimeError):
-            self.run_scan(arxiv=TimeoutError(), blog=OSError())
+            self.run_scan(arxiv=TimeoutError(), blog=OSError(), doi=TimeoutError())
         self.assertEqual(before, self.snapshot())
+
+    def test_scope_requires_evidence(self):
+        for title, abstract in [
+            ('TTT-Drive', 'Learn a TTT fast-weight memory from multiple views.'),
+            ('Mutable inference', 'Inference-time learning adds backward passes and weight updates.'),
+            ('Vision test-time adaptation', 'We update a sparse set of parameters at inference.'),
+            ('Adapting a detector', 'We propose an adapter for test-time training.'),
+        ]:
+            with self.subTest(title=title):
+                self.assertGreaterEqual(score_paper(dict(title=title, abstract=abstract))[0], 4)
+        for title, abstract in [
+            ('Fast-weight optimization', 'An optimizer for offline language model pretraining.'),
+            ('Test-time adaptation', 'Our method requires no parameter updates.'),
+            ('Test-time learning in agents', 'Store lessons in a text file.'),
+            ('Generalizing across domains', 'Our method works by bypassing test-time fine-tuning or gradient updates.'),
+            ('Training-free adaptation', 'A baseline uses test-time training with fast weights.'),
+            ('Corrections to TTT', 'A tensor calculation.'),
+        ]:
+            with self.subTest(title=title):
+                self.assertLess(score_paper(dict(title=title, abstract=abstract))[0], 4)
+
+    def test_arxiv_paging_dates_and_zero(self):
+        page = ATOM.replace(b'</feed>', b'<totalResults>4</totalResults></feed>')
+        with patch('discover.time.sleep') as delay, patch('discover.download', return_value=page) as download:
+            self.assertEqual(4, len(fetch(2, '2026-10-30', '2026-11-01')))
+            url = download.call_args_list[-1].args[0]
+            self.assertIn('start=2', url)
+            self.assertIn('202610300000+TO+202611012359', url)
+            delay.assert_called_once_with(3.2)
+        with patch('discover.download', return_value=b'<feed><totalResults>0</totalResults></feed>'):
+            self.assertEqual([], fetch(20, '2026-10-30', '2026-11-01'))
+
+    def test_openalex_scope_and_precedence(self):
+        article = dict(title='Test-time training in 3D', doi='https://doi.org/10.1234/example',
+                       publication_date='2026-10-15', type='article')
+        body = json.dumps({'results': [
+            article, dict(article, type='dataset'), dict(article, title='Fast weight gain'),
+            dict(article, doi='https://doi.org/10.48550/arXiv.2610.12345'), dict(article, doi='javascript:bad')
+        ]}).encode()
+        item, = openalex_papers(body)
+        self.assertEqual([], merge_dois([], [item], [], [{'title': 'Test Time Training in 3D'}],
+                                        '2026-10-01', '2026-11-01'))
+        self.run_scan(doi=body)
+        rows = research_index([], self.path)['items']
+        self.assertEqual(1, len([r for r in rows if r['url'] == article['doi'] and not r['curated']]))
+        self.assertEqual(['OpenAlex'], self.run_scan(doi=b'{}'))
+        self.assertEqual([item], self.read('doi_candidates'))
+        with self.assertRaises(ValueError):
+            openalex_papers(b'{"meta":{"count":101},"results":[]}')
+
+    def test_history_preserves_zero_and_replaces_retries(self):
+        log = self.path / 'DISCOVERY.md'
+        log.write_text('# Runs\n\n<!-- RUNS -->\n', encoding='utf-8')
+        for run in range(1, 33):
+            record_run(log, str(run), 'schedule', '2026-11-02', 3, 3, 2, 1)
+        record_run(log, '32', 'schedule', '2026-11-02', 3, 3, 0, 0)
+        text = log.read_text(encoding='utf-8')
+        self.assertEqual(30, text.count('Scheduled'))
+        self.assertEqual(1, text.count('runs/32)'))
+        self.assertIn('3/3 | 0 | 0 |', text)
+        self.assertNotIn('runs/2)', text)
+
+    def test_markdown_has_safe_links_and_both_kinds(self):
+        rows = [dict(kind='paper', title='Title | [x](bad)\n<img>', date='2026-11-01',
+                     url='https://doi.org/10.1234/(abc)', curated=False)] * 4
+        rows.append(dict(rows[0], kind='blog', title='Older post', date='2026-01-01', curated=True))
+        for zh in (False, True):
+            text = latest_readings(rows, zh)
+            self.assertEqual(3, text.count('[Title'))
+            self.assertIn('Older post', text)
+            self.assertIn('Title \\|', text)
+            self.assertIn('%28abc%29', text)
+            self.assertNotIn('<img>', text)
+            self.assertNotIn('[x](bad)', text)
+            with self.assertRaises(ValueError):
+                replace_readings('missing markers', text)
 
     def test_feeds_and_site_match_the_index(self):
         papers = load_catalog()
