@@ -1,4 +1,5 @@
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -11,8 +12,8 @@ from xml.etree import ElementTree as ET
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 from build import generate, latest_readings, replace_readings
-from catalog import load_catalog, research_index, safe_url
-from discover import (STATUS, fetch, merge_blogs, merge_dois, openalex_papers,
+from catalog import load_catalog, research_index, safe_url, title_key
+from discover import (HISTORY_KEY, STATUS, fetch, merge_blogs, merge_candidates, merge_dois, openalex_papers,
                       parse_blog, parse_feed, record_run, scan, score_paper)
 
 ATOM = (Path(__file__).parent / 'fixtures/arxiv.xml').read_bytes()
@@ -154,6 +155,58 @@ class DiscoveryTest(unittest.TestCase):
         with patch('discover.download', return_value=b'<feed><totalResults>0</totalResults></feed>'):
             self.assertEqual([], fetch(20, '2026-10-30', '2026-11-01'))
 
+    def test_monthly_history_recovers_older_titles_and_retries_failures(self):
+        old = ATOM.replace(b'2610.99999', b'2512.01643').replace(b'2026-10-30', b'2025-12-01')
+        old = old.replace(b'Test-Time Training with Fast Weights for Memory',
+                          b'ViT$^3$: Unlocking Test-Time Training in Vision')
+        env = dict(GITHUB_EVENT_NAME='schedule', GITHUB_RUN_ID='15',
+                   GITHUB_STEP_SUMMARY=str(self.path / 'summary.txt'))
+        self.write('last_scan', {HISTORY_KEY: '2026-10-31'})
+        with patch.dict(os.environ, env), patch('discover.time.sleep'), patch('discover.record_run') as log, \
+                redirect_stdout(StringIO()), redirect_stderr(StringIO()):
+            def run(history):
+                with patch('discover.download', side_effect=[ATOM, EMPTY_DOIS, RSS, history]) as req:
+                    failed = scan('2026-11-01', '2026-10-01', 200, report=True, data=self.path)
+                return failed, req
+            failed, _ = run(TimeoutError())
+            self.assertEqual([HISTORY_KEY], failed)
+            self.assertEqual('2026-10-31', self.read('last_scan')[HISTORY_KEY])
+            self.assertEqual(1, len(self.read('candidates')))
+            failed, req = run(old)
+            self.assertEqual([], failed)
+            self.assertIn('201901010000+TO+202609302359', req.call_args.args[0])
+            self.assertNotIn('abs%3A', req.call_args.args[0])
+            self.assertEqual((1, 0, 1, 'checked'), log.call_args.args[-4:])
+            self.assertEqual('2026-11-01', self.read('last_scan')[HISTORY_KEY])
+            self.assertEqual(['2610.99999', '2512.01643'], [p['arxiv'] for p in self.read('candidates')])
+            self.assertEqual(3, run(old)[1].call_count)
+            self.assertEqual((0, 0, 0, ''), log.call_args.args[-4:])
+            self.assertEqual(2, len(self.read('candidates')))
+            self.assertEqual([], self.read('papers'))
+
+    def test_curated_vision_papers_survive_the_window_and_have_no_duplicates(self):
+        index = research_index(load_catalog())['items']
+        for aid, name in [('2512.01643', 'ViT³'), ('2605.02772', 'T⁵')]:
+            paper, = [p for p in index if p.get('arxiv') == aid]
+            self.assertTrue(paper['curated'] and paper['featured'])
+            self.assertIn('vision', paper['tags'])
+            self.assertIn('github.com/LeapLabTHU/', paper['code'])
+            self.assertIn(name, paper.get('model', paper['title']))
+            candidate = dict(title=paper['title'], abstract='', published=paper['date'], arxiv=aid)
+            self.assertGreaterEqual(score_paper(candidate)[0], 4)
+            self.assertEqual(([], 0), merge_candidates([], [candidate], set(), '2026-10-31', '2026-12-29'))
+        for spelling in ('ViT$^3$', 'ViT^3', 'ViT³', r'$\text{ViT}^{3}$'):
+            self.assertEqual('vit3', title_key(spelling))
+        self.assertNotEqual(title_key('ET$^5$'), title_key('T⁵'))
+
+    def test_explicit_titles_survive_a_full_broad_queue(self):
+        old = dict(title='Test-Time Training in Vision', published='2025-12-01', arxiv='2512.01643')
+        busy = [dict(title=f'Online learning {i}', published='2026-12-01', arxiv=f'2612.{i:05d}')
+                for i in range(301)]
+        queue, _ = merge_candidates(busy + [old], [], set(), '2026-12-01', '2026-12-29')
+        self.assertEqual(301, len(queue))
+        self.assertEqual(old, queue[-1])
+
     def test_openalex_scope_and_precedence(self):
         article = dict(title='Test-time training in 3D', doi='https://doi.org/10.1234/example',
                        publication_date='2026-10-15', type='article')
@@ -183,6 +236,8 @@ class DiscoveryTest(unittest.TestCase):
         self.assertEqual(1, text.count('runs/32)'))
         self.assertIn('3/3 | 0 | 0 |', text)
         self.assertNotIn('runs/2)', text)
+        record_run(log, '33', 'schedule', '2026-12-01', 3, 3, 7, 0, 6, 'checked')
+        self.assertIn('3/3 (history checked) | 7 (6 historical) | 0 |', log.read_text(encoding='utf-8'))
 
     def test_markdown_has_safe_links_and_both_kinds(self):
         rows = [dict(kind='paper', title='Title | [x](bad)\n<img>', date='2026-11-01',

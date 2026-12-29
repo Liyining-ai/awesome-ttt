@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
-from catalog import ROOT, CATEGORIES, load_catalog, validate, sorted_papers, paper_link, stats, research_index
+from catalog import ROOT, CATEGORIES, display_title, load_catalog, validate, sorted_papers, paper_link, stats, research_index
 
 SITE = 'https://liyining-ai.github.io/awesome-ttt/'
 START = '<!-- CATALOG:START -->'
@@ -18,7 +18,7 @@ END = '<!-- CATALOG:END -->'
 
 
 def table_link(p):
-    title = p["title"].replace("|", "\\|")
+    title = display_title(p).replace("|", "\\|")
     return f"[{title}]({paper_link(p)})"
 
 
@@ -61,7 +61,7 @@ def latest_readings(items, zh=False):
         kind = ('论文' if row['kind'] == 'paper' else '博客') if zh else row['kind'].title()
         label = ('精选' if row['curated'] else '自动') if zh else ('Curated' if row['curated'] else 'Auto')
         # Feed titles are untrusted. Keep each link inside a single table cell.
-        title = html.escape(' '.join(row['title'].split()), quote=False)
+        title = html.escape(' '.join(display_title(row).split()), quote=False)
         title = re.sub(r'([\\`*_\[\]|~$])', r'\\\1', title)
         url = quote(row['url'], safe=':/?&=%+.,#@_-')
         lines.append(f"| {row['date']} | {kind} · {label} | [{title}]({url}) |")
@@ -103,7 +103,7 @@ def feed(rows, title):
     for row in rows:
         item = ET.SubElement(channel, 'item')
         label = 'Curated' if row['curated'] else 'Unreviewed'
-        ET.SubElement(item, 'title').text = ('[Unreviewed] ' if not row['curated'] else '') + row['title']
+        ET.SubElement(item, 'title').text = ('[Unreviewed] ' if not row['curated'] else '') + display_title(row)
         ET.SubElement(item, 'link').text = row['url']
         guid = 'awesome-ttt:' + row['id'] if title == 'Curated papers' else row['url']
         ET.SubElement(item, 'guid', isPermaLink='false').text = guid

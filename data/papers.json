@@ -27,6 +27,22 @@
     "id": "ttt-ntp-2026", "title": "Test-Time Training with Next-Token Prediction", "authors": "Xuan Ouyang, Zefan Cai, Junjie Hu", "date": "2026-06-19", "venue": "EMNLP 2026 Findings", "category": "End-to-End & In-Place", "track": "core", "arxiv": "2606.21803", "code": "https://github.com/yancyou/TTT-NTP", "project": "", "tags": ["pretrained-llm", "next-token-prediction", "long-context", "fast-weights"], "summary": "Aligns fast-weight writes with next-token prediction using next-position contextual representations.", "featured": true
   },
   {
+    "id": "t5-2026",
+    "title": "Linearizing Vision Transformer with Test-Time Training",
+    "model": "T⁵",
+    "aliases": ["Transformer to Test Time Training", "Transformer-to-TTT", "SD3.5-T⁵", "DiT⁵"],
+    "authors": "Yining Li, Dongchen Han, Zeyu Liu, Hanyi Wang, Yulin Wang, Gao Huang",
+    "date": "2026-05-04",
+    "venue": "ICML 2026",
+    "category": "Efficient & Parallel TTT",
+    "track": "core",
+    "arxiv": "2605.02772",
+    "code": "https://github.com/LeapLabTHU/Transformer-to-TTT",
+    "tags": ["vision", "diffusion", "fast-weights", "linear-attention"],
+    "summary": "Transfers pretrained attention weights to a two-layer TTT module and uses key normalization and local features to preserve the behavior of the original vision model.",
+    "featured": true
+  },
+  {
     "id": "in-place-ttt-2026", "title": "In-Place Test-Time Training", "authors": "Guhao Feng et al.", "date": "2026-04-07", "venue": "ICLR 2026 (Oral)", "category": "End-to-End & In-Place", "track": "core", "arxiv": "2604.06169", "code": "https://github.com/ByteDance-Seed/In-Place-TTT", "project": "", "tags": ["pretrained-llm", "fast-weights", "long-context", "language-modeling"], "summary": "Reuses an existing Transformer MLP down-projection as fast weights for test-time adaptation.", "featured": true
   },
   {
@@ -34,6 +50,21 @@
   },
   {
     "id": "ttt-e2e-2025", "title": "End-to-End Test-Time Training for Long Context", "authors": "Arnuv Tandon et al.", "date": "2025-12-29", "venue": "arXiv 2025", "category": "End-to-End & In-Place", "track": "core", "arxiv": "2512.23675", "code": "https://github.com/test-time-training/e2e", "project": "https://test-time-training.github.io/", "tags": ["meta-learning", "next-token-prediction", "long-context", "language-modeling"], "summary": "Updates the main model on context via next-token prediction and meta-learns a suitable initialization.", "featured": true
+  },
+  {
+    "id": "vit3-2025",
+    "title": "ViT³: Unlocking Test-Time Training in Vision",
+    "aliases": ["ViTTT", "Vision Test-Time Training"],
+    "authors": "Dongchen Han, Yining Li, Tianyu Li, Zixuan Cao, Ziming Wang, Jun Song, Yu Cheng, Bo Zheng, Gao Huang",
+    "date": "2025-12-01",
+    "venue": "CVPR 2026 (Oral)",
+    "category": "Architecture & Fast Weights",
+    "track": "core",
+    "arxiv": "2512.01643",
+    "code": "https://github.com/LeapLabTHU/ViTTT",
+    "tags": ["vision", "fast-weights", "kv-binding", "parallelism"],
+    "summary": "Fits a small inner network to each image’s key–value pairs in a single full-batch update, then applies it to the queries to mix visual tokens.",
+    "featured": true
   },
   {
     "id": "lact-2025", "title": "Test-Time Training Done Right (LaCT)", "authors": "Tianyuan Zhang et al.", "date": "2025-05-29", "venue": "ICLR 2026", "category": "Efficient & Parallel TTT", "track": "core", "arxiv": "2505.23884", "code": "https://github.com/a1600012888/LaCT", "project": "https://tianyuanzhang.com/projects/ttt-done-right/", "tags": ["large-chunk", "nonlinear-memory", "parallelism", "multimodal"], "summary": "Uses very large chunk updates to improve GPU utilization and scale nonlinear fast-weight memory.", "featured": true

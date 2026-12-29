@@ -94,6 +94,15 @@
       <pubDate>Fri, 19 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>T⁵ · Linearizing Vision Transformer with Test-Time Training</title>
+      <link>https://arxiv.org/abs/2605.02772</link>
+      <guid isPermaLink="false">awesome-ttt:t5-2026</guid>
+      <category>paper</category>
+      <category>Curated</category>
+      <description>ICML 2026 · Curated — Transfers pretrained attention weights to a two-layer TTT module and uses key normalization and local features to preserve the behavior of the original vision model.</description>
+      <pubDate>Mon, 04 May 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>In-Place Test-Time Training</title>
       <link>https://arxiv.org/abs/2604.06169</link>
       <guid isPermaLink="false">awesome-ttt:in-place-ttt-2026</guid>
@@ -118,6 +127,15 @@
       <category>Curated</category>
       <description>arXiv 2025 · Curated — Updates the main model on context via next-token prediction and meta-learns a suitable initialization.</description>
       <pubDate>Mon, 29 Dec 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ViT³: Unlocking Test-Time Training in Vision</title>
+      <link>https://arxiv.org/abs/2512.01643</link>
+      <guid isPermaLink="false">awesome-ttt:vit3-2025</guid>
+      <category>paper</category>
+      <category>Curated</category>
+      <description>CVPR 2026 (Oral) · Curated — Fits a small inner network to each image’s key–value pairs in a single full-batch update, then applies it to the queries to mix visual tokens.</description>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>One-Minute Video Generation with Test-Time Training</title>

@@ -32,6 +32,10 @@ TERMS = {
             'test-time trainable', 'test-time learning'),
 }
 QUERY = ' OR '.join(f'{field}:"{term}"' for field, terms in TERMS.items() for term in terms)
+HISTORY_START = '2019-01-01'
+HISTORY_QUERY = 'ti:"test-time training" OR ti:"test time training" OR ti:"TTT layers"'
+HISTORY_TITLE = re.compile(r'\b(?:test time training|ttt layers?)\b')
+HISTORY_KEY = 'arXiv history'
 NS = {'a': 'http://www.w3.org/2005/Atom'}
 ID_PATTERN = re.compile(r'/abs/(\d{4}\.\d{4,5})(?:v\d+)?$')
 KEYWORDS = {
@@ -137,7 +141,17 @@ def merge_candidates(existing, incoming, curated, cutoff, today):
             'published': p['published'], 'updated': p['updated'], 'paper': p['paper'],
             'keywords': keywords, 'first_seen': previous.get('first_seen', today), 'status': STATUS,
         }
-    return sorted(combined.values(), key=lambda p: (p['published'], p['arxiv']), reverse=True)[:300], added
+    # Keep explicit TTT titles across future runs. The broad queue is still bounded.
+    ordered = sorted(combined.values(), key=lambda p: (p['published'], p['arxiv']), reverse=True)
+    queue = []
+    broad = 0
+    for p in ordered:
+        if not HISTORY_TITLE.search(title_key(p['title'])):
+            if broad >= 300:
+                continue
+            broad += 1
+        queue.append(p)
+    return queue, added
 
 
 def blog_date(raw: str) -> str:
@@ -211,11 +225,11 @@ def download(url: str) -> bytes:
             time.sleep(5 * (attempt + 1))
 
 
-def fetch(max_results: int, cutoff: str, today: str) -> list[dict]:
+def fetch(max_results: int, cutoff: str, today: str, *, terms=QUERY) -> list[dict]:
     """Walk the submitted-date window sequentially, respecting arXiv's interval."""
     start = 0
     results = []
-    query = f"({QUERY}) AND submittedDate:[{cutoff.replace('-', '')}0000 TO {today.replace('-', '')}2359]"
+    query = f"({terms}) AND submittedDate:[{cutoff.replace('-', '')}0000 TO {today.replace('-', '')}2359]"
     for page in range(5):
         if page:
             time.sleep(3.2)
@@ -289,21 +303,23 @@ def merge_dois(existing, incoming, papers, queue, cutoff, today):
     return sorted(merged, key=lambda p: (p['date'], p['url']), reverse=True)[:150]
 
 
-def record_run(path, run_id, event, today, succeeded, total, papers, posts):
+def record_run(path, run_id, event, today, succeeded, total, papers, posts, historical=0, audit=''):
     """Save one bounded, linkable row per GitHub run, replacing retries."""
     if not run_id.isdigit() or event not in ('schedule', 'workflow_dispatch'):
         raise ValueError('Expected a scheduled or manually dispatched GitHub run')
     link = 'https://github.com/Liyining-ai/awesome-ttt/actions/runs/' + run_id
     trigger = 'Scheduled' if event == 'schedule' else 'Manual'
     header, rows = path.read_text(encoding='utf-8').split('<!-- RUNS -->\n', 1)
-    row = f'| {today} | [{trigger}]({link}) | {succeeded}/{total} | {papers} | {posts} |'
+    paper_count = f'{papers} ({historical} historical)' if historical else str(papers)
+    checks = f'{succeeded}/{total}' + (f' (history {audit})' if audit else '')
+    row = f'| {today} | [{trigger}]({link}) | {checks} | {paper_count} | {posts} |'
     table = ['| Date | Trigger | Sources checked | New papers | New posts |', '| :--- | :--- | ---: | ---: | ---: |']
     prior = [s for s in rows.splitlines() if re.match(r'^\| \d{4}-', s) and f'({link})' not in s]
     path.write_text(header + '<!-- RUNS -->\n' + '\n'.join(table + [row] + prior[:29]) + '\n',
                     encoding='utf-8', newline='\n')
 
 
-def scan(today, cutoff, limit, *, fixture=None, dry_run=False, data=DATA, report=False):
+def scan(today, cutoff, limit, *, fixture=None, dry_run=False, data=DATA, report=False, backfill=False):
     papers = load_catalog(data / 'papers.json')
     curated = {p.get('arxiv') for p in papers}
     titles = {title_key(p['title']) for p in papers}
@@ -335,9 +351,30 @@ def scan(today, cutoff, limit, *, fixture=None, dry_run=False, data=DATA, report
             failed.append(name)
             print(f'{name} failed, retaining prior data: {exc}', file=sys.stderr)
     total = 1 + len(sources)
+    succeeded = total - len(failed)
     if len(failed) == total:
         raise RuntimeError('All sources failed. No files were changed.')
-    queue, _ = merge_candidates(old_papers, incoming, curated, cutoff, today)
+    # Treat the historical query independently. A failed audit must not lose
+    # today's successful results or advance the last successful audit date.
+    due = report and scans.get(HISTORY_KEY, '')[:7] != today[:7]
+    history = []
+    audit = ''
+    if (backfill or due) and not fixture and 'arXiv' not in failed and cutoff > HISTORY_START:
+        try:
+            time.sleep(3.2)
+            end = (date.fromisoformat(cutoff) - timedelta(days=1)).isoformat()
+            rows = fetch(limit, HISTORY_START, end, terms=HISTORY_QUERY)
+            history = [p for p in rows if HISTORY_TITLE.search(title_key(p['title']))
+                       and HISTORY_START <= p['published'] < cutoff]
+            scans[HISTORY_KEY] = today
+            audit = 'checked'
+            print(f'{HISTORY_KEY}: {len(history)} explicit titles through {end}')
+        except (OSError, ValueError, ET.ParseError) as exc:
+            failed.append(HISTORY_KEY)
+            audit = 'failed'
+            print(f'{HISTORY_KEY} failed, retaining prior data: {exc}', file=sys.stderr)
+    recent = [p for p in incoming if cutoff <= p['published'] <= today]
+    queue, _ = merge_candidates(old_papers, recent + history, curated, min(cutoff, HISTORY_START), today)
     unique = []
     for p in queue:
         key = title_key(p['title'])
@@ -352,8 +389,9 @@ def scan(today, cutoff, limit, *, fixture=None, dry_run=False, data=DATA, report
                    (p.get('url') or p['paper']).casefold() not in previous_urls for p in items)
 
     added, added_posts = additions(unique + doi_queue), additions(blog_queue)
-    summary = (f'{total - len(failed)}/{total} sources checked. New after deduplication: '
-               f'{added} papers, {added_posts} posts. Failed sources: {failed}')
+    historical = additions(p for p in unique if p['published'] < cutoff)
+    summary = (f'{succeeded}/{total} sources checked. New after deduplication: '
+               f'{added} papers ({historical} historical), {added_posts} posts. Failed checks: {failed}')
     print(summary)
     print(f'Queues: {len(unique)} arXiv, {len(doi_queue)} DOI, {len(blog_queue)} blog posts.')
     if not dry_run and not fixture:
@@ -363,7 +401,7 @@ def scan(today, cutoff, limit, *, fixture=None, dry_run=False, data=DATA, report
                                          encoding='utf-8', newline='\n')
         if report:
             record_run(data.parent / 'DISCOVERY.md', os.environ['GITHUB_RUN_ID'], os.environ['GITHUB_EVENT_NAME'],
-                       today, total - len(failed), total, added, added_posts)
+                       today, succeeded, total, added, added_posts, historical, audit)
             with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
                 print(summary, file=f)
     return failed
@@ -375,13 +413,15 @@ def main():
     ap.add_argument('--max-results', type=int, default=200)
     ap.add_argument('--fixture', type=Path, help='read a local Atom fixture without network or writes')
     ap.add_argument('--report', action='store_true', help='write a GitHub Actions run summary and history')
+    ap.add_argument('--backfill', action='store_true', help='also check older arXiv titles back to 2019')
     ap.add_argument('--dry-run', action='store_true')
     args = ap.parse_args()
     if not (1 <= args.days <= 365 and 1 <= args.max_results <= 300):
         ap.error('invalid lookback or result limit')
     today = datetime.now(LOCAL).date()
     failed = scan(today.isoformat(), (today - timedelta(days=args.days - 1)).isoformat(),
-                  args.max_results, fixture=args.fixture, dry_run=args.dry_run, report=args.report)
+                  args.max_results, fixture=args.fixture, dry_run=args.dry_run, report=args.report,
+                  backfill=args.backfill)
     if failed:
         sys.exit(2)  # Workflow publishes healthy sources first, then flags partial coverage.
 

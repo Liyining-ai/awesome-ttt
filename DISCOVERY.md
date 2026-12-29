@@ -4,6 +4,8 @@
 
 Each row links to a scan that saved a snapshot. Dates use Beijing time. **New** counts previously unseen entries after deduplication across sources, regardless of publication date. Zero means no new matches among the sources checked. A partial run retains older records for unavailable sources. See Actions for failed attempts that could not save a snapshot.
 
+Historical matches count toward the total with a separate subtotal. On 2026-12-29 a local check of arXiv titles from 2019-01-01 through 2026-10-30 added 154 unreviewed papers after deduplication. [ViT³](https://arxiv.org/abs/2512.01643) and [T⁵](https://arxiv.org/abs/2605.02772) joined the reviewed catalog separately. This initial import is outside the Actions table.
+
 <!-- RUNS -->
 | Date | Trigger | Sources checked | New papers | New posts |
 | :--- | :--- | ---: | ---: | ---: |

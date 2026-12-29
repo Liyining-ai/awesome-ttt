@@ -137,7 +137,7 @@
   function article(p) {
     const active = saved.has(p.url);
     const label = t(active ? 'unsave' : 'save');
-    const title = p.title.replace(/\$\^\{?(\d)\}?\$/g, (_, n) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[n]);
+    const title = TTTSearch.title(p);
     const byline = [p.authors, p.venue, !p.curated && t('auto')].filter(Boolean).map(esc);
     if (p.code) byline.push(link(p.code, t('code')));
     return '<article><div class="stamp"><time datetime="' + p.date + '">' + formatDate(p.date) +
@@ -151,12 +151,12 @@
 
   const inKind = (p, view) => view === 'all' || p.kind === view || (view === 'saved' && saved.has(p.url));
   const fields = ['review', 'category', 'track', 'year', 'sort'];
-  const normalize = value => value.toLowerCase().replace(/[\s‐‑–—-]+/g, ' ').trim();
-  const searchText = new Map(data.items.map(p => [p, normalize([p.title, p.authors, p.summary, p.venue,
-    p.category, p.arxiv, p.tags?.join(' ')].join(' '))]));
+  const searchText = new Map(data.items.map(p => [p, TTTSearch.index(p)]));
+  $('search').value = new URLSearchParams(location.search).get('q') || '';
   function render() {
     const [review, category, track, year, sort] = fields.map(id => $(id).value);
-    const query = normalize($('search').value);
+    const query = $('search').value.trim();
+    const matches = TTTSearch.matcher(query);
     const code = $('code').checked, featured = $('featured').checked;
     const n = fields.filter(id => $(id).selectedIndex > 0).length + Number(code) + Number(featured);
     $('filter-count').textContent = n || '';
@@ -164,7 +164,7 @@
       (review === 'all' || p.curated === (review === 'curated')) &&
       (category === 'all' || p.category === category) && (track === 'all' || p.track === track) &&
       (year === 'all' || p.date.startsWith(year)) && (!code || p.code) && (!featured || p.featured) &&
-      (!query || searchText.get(p).includes(query)));
+      (!query || matches(searchText.get(p))));
     document.querySelectorAll('[data-kind]').forEach(btn => {
       const view = btn.dataset.kind;
       btn.setAttribute('aria-pressed', view === kind);

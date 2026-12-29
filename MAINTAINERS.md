@@ -18,7 +18,9 @@ Each scheduled or manual scan searches the last **60 calendar dates** ending on 
 | [OpenAlex](https://help.openalex.org/api/authentication/) | Articles and preprints with a DOI and a title mentioning test-time training or fast-weight memory. | Up to 100 hits. Skip arXiv mirrors, Kaggle records and normalized title duplicates. A shared anonymous quota can limit access. |
 | [Blog feeds](data/sources.json) | RSS or Atom titles and the start of the supplied descriptions, with English and Chinese keywords. | Only posts retained in each feed and linked to that publisher's host. |
 
-These searches cover selected metadata, not the full text or the whole web. New terminology, unindexed proceedings, short feeds, different titles for the same work and incidental mentions can cause misses or false positives. The queues keep the newest 300 arXiv papers, 150 DOI papers and 150 posts. Automatic results remain unreviewed.
+The first successful history check each Beijing calendar month also covers arXiv from 2019-01-01 through the day before the daily window. It looks specifically for “test-time training” or “TTT layers” in titles. This catches older papers missed when the catalog was first assembled. The job retries on the next run if the check fails. The history check uses the same arXiv source and has its own date in `data/last_scan.json`. Run `python scripts/discover.py --backfill --dry-run` to preview it at any time. Omit `--dry-run` to save the results.
+
+Automatic matches stay unreviewed. The catalog retains explicit TTT titles alongside the newest 300 other arXiv matches, 150 DOI papers and 150 posts. These queries use selected metadata. Papers using other terminology, abstracts without matching titles outside the daily window, and work missing from the indexes can still escape detection.
 
 - Preview the scan with `python scripts/discover.py --dry-run`. Run without `--dry-run` to update local queues and successful source dates.
 - The scheduled job uses `--report` to record new matches and source failures in GitHub Actions. If a feed fails or a query exceeds its cap, its prior snapshot stays available. A partial scan publishes the healthy sources before reporting failure. A total outage leaves the published snapshot unchanged.
@@ -26,14 +28,15 @@ These searches cover selected metadata, not the full text or the whole web. New 
 
 ## Review
 
-Check each title, publication date, author or publisher, mechanism and canonical link. Confirm implementation links separately. Add reviewed items to [papers.json](data/papers.json) or [blogs.json](data/blogs.json) using the [schema](data/schema.md). The build gives reviewed records priority. The next scan removes matching candidates.
+Check each title, publication date, author or publisher, mechanism and canonical link. Confirm implementation links separately. Add reviewed items to [papers.json](data/papers.json) or [blogs.json](data/blogs.json) using the [schema](data/schema.md). Include model names missing from paper titles. Check the site with common spellings such as [ViT^3](https://liyining-ai.github.io/awesome-ttt/?q=ViT%5E3) and [T5](https://liyining-ai.github.io/awesome-ttt/?q=T5). The build gives reviewed records priority. The next scan removes matching candidates.
 
-Run the following commands with Python 3.10 or newer from the repository root.
+Run the following commands with Python 3.10+ and Node.js 20+ from the repository root.
 
 ```sh
 python scripts/build.py
 python -m unittest discover -s tests -v
 python scripts/build.py --check
+node --test tests/search.test.cjs
 ```
 
 Open `site/index.html` locally to review the page. Commit modified data and generated files together. CI on contributions uses fixtures and requires no network access to research sources.

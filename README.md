@@ -9,7 +9,7 @@
 <!-- CATALOG:START -->
 ## Recent papers and posts
 
-**89 papers** (22 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
+**245 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
 
 | Published | Type | Title |
 | :--- | :--- | :--- |
@@ -20,7 +20,7 @@
 | 2026-12-02 | Blog · Curated | [Universal Test-Time Training](https://zefancai.com/en/blog/uttt/) |
 <!-- CATALOG:END -->
 
-## Four papers to start with
+## A short reading path
 
 | Research question | Paper | Key idea |
 | :--- | :--- | :--- |
@@ -28,6 +28,7 @@
 | Can a network be the hidden state? | [TTT layers · 2024](https://arxiv.org/abs/2407.04620) | Store context in the weights of a small recurrent learner. |
 | How can updates run efficiently? | [LaCT · 2025](https://arxiv.org/abs/2505.23884) | Update fast weights over large chunks of tokens. |
 | Can the whole model learn from context? | [TTT-E2E · 2025](https://arxiv.org/abs/2512.23675) | Meta-learn an initialization for next-token updates. |
+| How does TTT work in vision? | [ViT³ · CVPR 2026](https://arxiv.org/abs/2512.01643) · [T⁵ · ICML 2026](https://arxiv.org/abs/2605.02772) | Build a visual backbone with TTT or convert a pretrained Transformer. |
 
 [Scope](TAXONOMY.md) covers adaptation, fast weights and related neural memory. Search, sampling and retrieval alone fall outside the index.
 
