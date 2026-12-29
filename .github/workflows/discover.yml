@@ -1,0 +1,86 @@
+name: Daily research and Pages
+on:
+  schedule:
+    - cron: '18 4 * * *' # 12:18 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      partial: ${{ steps.scan.outputs.partial }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check source and committed artifacts
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/build.py --check
+          node --check site/assets/app.js
+      - name: Check arXiv and blogs
+        if: github.event_name != 'push'
+        id: scan
+        run: |
+          status=0
+          python scripts/discover.py || status=$?
+          case "$status" in
+            0) ;;
+            2) echo "partial=true" >> "$GITHUB_OUTPUT"
+               echo "::warning::Some sources failed. Their previous records were kept." ;;
+            *) exit "$status" ;;
+          esac
+      - name: Build and verify both feeds
+        run: |
+          python scripts/build.py
+          python scripts/build.py --check
+          python -m unittest discover -s tests -v
+      - name: Save discoveries and successful check dates
+        if: github.event_name != 'push'
+        run: |
+          git add data/candidates.json data/blog_candidates.json data/last_scan.json site/assets/catalog.js site/latest.xml
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh TTT paper and blog discoveries"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish site
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Flag incomplete coverage after publishing healthy sources
+        if: needs.build.outputs.partial == 'true'
+        run: |
+          echo "::error::Partial scan published. Check the source log and retry."
+          exit 1

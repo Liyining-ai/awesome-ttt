@@ -1,18 +1,10 @@
-<div align="center">
+# Awesome Test-Time Training
 
-# 🧠 Awesome Test-Time Training (TTT)
+A searchable collection of papers and research blogs about models that learn at inference time.
 
-**A living map of models that learn at inference time.**
+[Web index](https://liyining-ai.github.io/awesome-ttt/) · [Curated papers](./LATEST.md) · [Blog notes](./data/blogs.json) · [Daily RSS](https://liyining-ai.github.io/awesome-ttt/latest.xml) · [中文介绍](./README_zh.md) · [Contribute](./CONTRIBUTING.md)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://img.shields.io/badge/CI-validated-14b8a6?style=flat-square)](./.github/workflows/ci.yml) [![Update](https://img.shields.io/badge/discovery-daily-8b5cf6?style=flat-square)](./.github/workflows/discover.yml) [![License: CC BY 4.0](https://img.shields.io/badge/curation-CC%20BY%204.0-0ea5e9?style=flat-square)](./LICENSE)
-
-**[🔎 Interactive Explorer](./site/index.html) · [🗞️ Latest Papers](./LATEST.md) · [📡 RSS](./site/feed.xml) · [📘 中文介绍](./README_zh.md) · [🤝 Contribute](./CONTRIBUTING.md)**
-
-*TTT layers · nonlinear memory · fast weights · long-context LMs · efficient kernels · meta-learning · applications*
-
-</div>
-
----
+Open `site/index.html` directly after downloading the repository. The web index and hosted RSS links require [GitHub Pages setup](./MAINTAINERS.md).
 
 ## What is TTT?
 
@@ -23,17 +15,13 @@
 
 **Boundary:** We do **not** mix in every paper that says “test-time”. Pure chain-of-thought search, sampling-time compute scaling, ordinary RAG, and models with no test-time weight update are out of scope. Titans and ATLAS appear in an explicitly labeled *related neural memory* track. See [TAXONOMY.md](./TAXONOMY.md).
 
-## Why this repository?
+## Following new work
 
-- **Live research discovery:** a scheduled GitHub Action queries arXiv daily and opens **reviewable candidate PRs**; candidate papers are *never* silently labeled as curated.
-- **Research-first organization:** one canonical JSON catalog, multiple research directions and tags; distinguish core / foundational / related work.
-- **Readable from day one:** a clean Markdown paper index plus a fast, searchable, filterable, **offline-capable static site**.
-- **Evidence over hype:** verified paper/code links, honest missing-code markers, no invented benchmarks, editorial must-read tags are not rankings.
-- **Easy community maintenance:** lightweight issue forms, JSON schema validation, deterministic builds, and GitHub Pages publishing.
+The [daily workflow](.github/workflows/discover.yml) checks arXiv and [research blog feeds](data/sources.json) at **04:18 UTC (12:18 Beijing time)** once enabled on `main`. Check dates reflect successful scans and may vary by source. Select the date in the web index to see the full list.
 
-> **Freshness note:** automated discovery runs daily *after deployment and enabling GitHub Actions*. Newly discovered papers are only **candidates** until a human merges a review PR. This is a near-daily tracking workflow, not a claim of second-by-second indexing.
+Automatic matches appear under **Auto-discovered**. Choose **Filters → Review → Curated** for reviewed entries only. Search titles, authors, arXiv IDs and topics, or use bookmarks to save items in your browser. The web index supports English and Chinese controls.
 
-## 🗺️ Research map
+## Research map
 
 | Direction | Key question |
 |:--|:--|
@@ -45,9 +33,9 @@
 | Foundations & TTA | Historical roots in self-supervised adaptation to distribution shift |
 | Related Neural Memory | Closely related ideas, explicitly separated from core TTT |
 
-## 📚 Paper catalog
+## Curated papers
 
-*Papers are sorted by first public preprint date (where verified), not conference year. Visit the [interactive explorer](./site/index.html) for filters, tags, and a timeline.*
+Entries are ordered by their earliest known public date. The venue may reflect a later conference year.
 
 <!-- CATALOG:START -->
 **22 curated papers** · 18 core works · 10 code repositories linked.
@@ -143,46 +131,26 @@
 </details>
 <!-- CATALOG:END -->
 
-## 🚀 Getting started
+## Local development
 
-```bash
-# 1. Download or clone this repository
-python3 scripts/build.py           # regenerate README index, site data, RSS, stats
-python3 -m unittest discover -s tests -v
+Use Python 3.10 or newer. The site needs no JavaScript dependencies, server or API key.
 
-# 2. Open site/index.html in a browser (works without a web server)
-# 3. Submit a paper: edit data/papers.json and run the build + tests
+```sh
+# Optional live preview of discovery without writing files
+python scripts/discover.py --dry-run
 
-# Optional: discover candidate papers (requires internet; does NOT auto-curate)
-python3 scripts/discover.py --days 21 --max-results 100
+# Rebuild the static data and validate it offline
+python scripts/build.py
+python -m unittest discover -s tests -v
+python scripts/build.py --check
 ```
 
-No frontend packages, build dependencies, API keys or server required. All scripts use the Python standard library.
+[Contribute a paper or post](CONTRIBUTING.md) · [Configure updates and publishing](MAINTAINERS.md) · [Curated paper RSS](https://liyining-ai.github.io/awesome-ttt/feed.xml)
 
-## 🔄 How updates work
+## Acknowledgements
 
-```text
-arXiv metadata (daily) ──> candidate filter ──> GitHub review PR
-                                                │
-                                         human verification
-                                                │
-                                         data/papers.json
-                                                │
-                                   deterministic scripts/build.py
-                                                │
-                            README + site + RSS + GitHub Pages
-```
+Inspired by the organization and interactive discovery experience of [Awesome Loop Models](https://github.com/huskydoge/Awesome-Loop-Models). For complementary resources, see the [TTT research group](https://test-time-training.github.io/) and [Awesome Test-Time Adaptation](https://github.com/Test-Time-Learning/adaptation). This catalog is independent of the authors and projects it lists. Paper rights remain with their respective copyright holders.
 
-The discovery job is *suggestion-only* by design. Read [MAINTAINERS.md](./MAINTAINERS.md) to configure automated discovery and Pages after pushing to GitHub. Subscribers can **Watch → Custom → Pull requests** on GitHub and follow the curated [RSS feed](./site/feed.xml).
-
-## 🤝 Add a paper
-
-Please start with [Contributing](./CONTRIBUTING.md). A paper should have a verifiable publication link, correct metadata, a one-sentence neutral summary, and a meaningful connection to TTT. We prioritize reproducibility and well-scoped contributions over raw paper count.
-
-## 🙏 Acknowledgements
-
-Inspired by the organization and interactive discovery experience of [Awesome Loop Models](https://github.com/huskydoge/Awesome-Loop-Models). For complementary resources, see the [TTT research group](https://test-time-training.github.io/) and [Awesome Test-Time Adaptation](https://github.com/Test-Time-Learning/adaptation). This catalog is independent of the authors and projects it lists; paper rights remain with their respective copyright holders.
-
-## 📄 License
+## License
 
 Original catalog annotations, metadata organization and documentation in this repository are shared under [Creative Commons Attribution 4.0](./LICENSE). All source code and assets authored for this repository are available under the [MIT License](./LICENSE-CODE). Linked research has its own licenses.

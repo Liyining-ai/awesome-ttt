@@ -3,56 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="An open, living research map of Test-Time Training, fast weights, nonlinear recurrent memory and long-context language models.">
-  <meta name="theme-color" content="#08111d">
-  <link rel="alternate" type="application/rss+xml" title="Awesome TTT research feed" href="./feed.xml">
+  <meta name="description" content="Explore papers and blog posts on test-time training, fast weights and online adaptation. Follow daily finds from arXiv and research blogs.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="alternate" type="application/rss+xml" title="Awesome TTT · Papers and blogs" href="./latest.xml">
+  <link rel="alternate" type="application/rss+xml" title="Awesome TTT · Curated papers" href="./feed.xml">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/style.css">
-  <title>Awesome TTT · The living map of test-time learning</title>
+  <title>Awesome TTT · Test-Time Training</title>
   <script src="./assets/catalog.js" defer></script>
   <script src="./assets/app.js" defer></script>
 </head>
 <body>
-  <div class="site-shell">
-    <header class="topbar">
-      <a class="identity" href="#top" aria-label="Awesome TTT home"><span class="mark" aria-hidden="true">✳</span><span>awesome<span class="identity-em">TTT</span><span class="identity-dot">.</span></span></a>
-      <nav aria-label="Primary navigation">
-        <a href="#explore">Explore</a><a href="#landscape">Landscape</a><a href="#about">About</a>
-        <a class="nav-cta" href="../README.md" data-repo-file="README.md" id="repo-link" title="Repository documentation">Repository <span aria-hidden="true">↗</span></a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 1a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.32-3.8-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.28.93.1-.73.4-1.22.72-1.5-2.5-.28-5.13-1.24-5.13-5.55 0-1.22.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.5 10.5 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.69.11 2.98.72.79 1.16 1.8 1.16 3.02 0 4.32-2.64 5.26-5.15 5.54.41.36.77 1.04.77 2.1v3.07c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 1Z"/>
+    </symbol>
+    <symbol id="rss" viewBox="0 0 24 24"><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/><circle cx="5.5" cy="18.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.2"/><circle cx="15" cy="17" r="2.2"/></symbol>
+    <symbol id="mark" viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.8L5 21V5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M13 3H5v18h14V9l-6-6Zm0 0v6h6M9 13h6m-6 4h5"/></symbol>
+    <symbol id="blog" viewBox="0 0 24 24"><path d="M3 21 14 10m-9 9C4 10 12 3 21 3c0 3-.7 5-2 7l-5 1 3 2c-2 3-6 6-12 6Z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="./index.html" class="brand"><img src="./assets/favicon.svg" alt="" width="31" height="31">Awesome TTT</a>
+      <nav aria-label="Resources">
+        <a href="https://github.com/Liyining-ai/awesome-ttt" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg><span>GitHub</span></a>
+        <a href="./latest.xml" aria-label="RSS"><svg><use href="#rss"/></svg><span>RSS</span></a>
+        <button id="language" type="button" lang="zh-CN">中文</button>
+        <button id="theme" type="button" aria-label="Dark mode"><svg><use href="#moon"/></svg></button>
       </nav>
-    </header>
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="pulse"></span> OPEN RESEARCH INDEX <span class="eyebrow-separator">/</span> 2026 EDITION</div>
-          <h1 id="hero-title">Models that <span class="accent">learn</span><br>while they think<span class="accent">.</span></h1>
-          <p class="hero-description">The living research map of <strong>Test-Time Training</strong> — from online fast weights and expressive memory to long-context language models, efficient kernels, and real-world applications.</p>
-          <div class="hero-actions"><a class="primary-btn" href="#explore">Explore papers <span aria-hidden="true">↗</span></a><a class="secondary-btn" href="./feed.xml">Subscribe to updates <span aria-hidden="true">↗</span></a></div>
-          <p class="transparency"><span aria-hidden="true">◉</span> Human-curated · arXiv discovery automated daily after deployment</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">Test-Time <em>Training</em></h1>
+        <p data-label="intro">Papers and blog posts on models that learn during inference.</p>
+        <details id="scan">
+          <summary><i></i><span id="fresh"></span><span class="divider"></span><span data-label="daily">Daily at 12:18 UTC+8</span><svg><use href="#chevron"/></svg></summary>
+          <div class="sources"><strong data-label="checks">Last successful check by source</strong><dl id="checks"></dl></div>
+        </details>
+      </div>
+      <svg id="terrain" viewBox="0 0 430 200" aria-hidden="true"></svg>
+    </section>
+    <section id="explore" aria-label="Research index">
+      <div class="toolbar">
+        <div id="tabs" role="group" aria-label="Views">
+          <button data-kind="all" aria-pressed="true"><span data-label="all">All</span><small></small></button>
+          <button data-kind="paper"><span data-label="papers">Papers</span><small></small></button>
+          <button data-kind="blog"><span data-label="blogs">Blogs</span><small></small></button>
+          <button data-kind="saved"><svg><use href="#mark"/></svg><span data-label="saved">Saved</span><small></small></button>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="diagram-label top">INFERENCE-TIME MEMORY</div>
-          <div class="neural-scene"><div class="track-ring outer"></div><div class="track-ring mid"></div><div class="track-ring inner"></div><div class="node n1"></div><div class="node n2"></div><div class="node n3"></div><div class="node n4"></div><div class="node n5"></div><div class="core"><span class="core-small">θ</span><span class="core-caption">UPDATE</span></div><div class="ray r1"></div><div class="ray r2"></div><div class="ray r3"></div></div>
-          <div class="diagram-label bottom"><span>CONTEXT</span><span class="arrow">→</span><span>GRADIENT</span><span class="arrow">→</span><span>MEMORY</span></div>
+        <div class="tools">
+          <label class="search"><svg><use href="#glass"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search" placeholder="Search papers and blogs"><kbd>/</kbd></label>
+          <button id="toggle" aria-expanded="false" aria-controls="filters"><svg><use href="#sliders"/></svg><span data-label="filter">Filters</span><b id="filter-count"></b></button>
         </div>
-      </section>
-      <section class="metric-strip" aria-label="Catalog summary"><div><span class="metric" id="count-all">—</span><span class="metric-name">Curated papers</span></div><div><span class="metric" id="count-core">—</span><span class="metric-name">Core TTT works</span></div><div><span class="metric" id="count-code">—</span><span class="metric-name">With code links</span></div><div><span class="metric" id="count-years">—</span><span class="metric-name">Years of research</span></div></section>
-      <section class="section landscape" id="landscape">
-        <div class="section-heading"><div><p class="kicker">01 / RESEARCH LANDSCAPE</p><h2>One field. Multiple frontiers.</h2><p>Follow the research questions, not just a growing bibliography.</p></div><div class="muted-note">Tap a direction to filter papers ↘</div></div>
-        <div class="category-grid" id="category-grid" aria-label="Filter by research direction"></div>
-      </section>
-      <section class="section explore" id="explore">
-        <div class="section-heading"><div><p class="kicker">02 / THE PAPER INDEX</p><h2>Find your next paper.</h2><p>Search titles, authors, research tags, or methods. Every entry links to its source.</p></div><a href="./feed.xml" class="feed-link">RSS feed <span aria-hidden="true">↗</span></a></div>
-        <div class="explorer-panel"><div class="search-row"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search TTT, LaCT, nonlinear memory, authors..." autocomplete="off" aria-label="Search papers"><kbd>/</kbd></label><button id="reset" type="button" class="reset-btn">Reset filters ↺</button></div>
-          <div class="filter-row"><label>Research area<select id="filter-category" aria-label="Research area"><option value="all">All areas</option></select></label><label>Research track<select id="filter-track" aria-label="Research track"><option value="all">All tracks</option><option value="core">Core TTT</option><option value="foundation">Foundations</option><option value="related">Related memory</option></select></label><label>Year<select id="filter-year" aria-label="Year"><option value="all">All years</option></select></label><label>Code<select id="filter-code" aria-label="Code availability"><option value="all">All papers</option><option value="yes">Code available</option></select></label><label>Sort<select id="sort" aria-label="Sort papers"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="title">Title A–Z</option></select></label></div>
-          <div class="results-top"><div><span id="result-count">0 papers</span><span class="results-hint" id="results-hint"> across all research areas</span></div><label class="featured-switch"><input type="checkbox" id="featured-only"><span>Must-read only</span></label></div>
-          <div id="paper-list" class="paper-list" aria-live="polite"></div><div id="empty-state" class="empty-state" hidden><span>⌕</span><h3>No matching papers</h3><p>Try fewer filters or a broader search query.</p><button id="empty-reset" type="button" class="primary-btn">Clear filters</button></div>
-          <p class="catalog-note">A missing code link means <em>not verified in this catalog</em>, not necessarily that code does not exist. Dates denote first public preprint where known. <a href="../TAXONOMY.md" data-repo-file="TAXONOMY.md">Scope & taxonomy ↗</a></p>
+      </div>
+      <form id="filters" hidden>
+        <label><span data-label="review">Review</span><select id="review"></select></label>
+        <label><span data-label="area">Research area</span><select id="category"></select></label>
+        <label><span data-label="track">Track</span><select id="track"></select></label>
+        <label><span data-label="year">Year</span><select id="year"></select></label>
+        <label><span data-label="sort">Sort</span><select id="sort"></select></label>
+        <div class="checks">
+          <label><input type="checkbox" id="code"><span data-label="codeOnly">With code</span></label>
+          <label><input type="checkbox" id="featured"><span data-label="featured">Must-read</span></label>
+          <button type="reset" data-label="reset">Reset</button>
         </div>
-      </section>
-      <section class="section lower-grid" id="about"><div class="how-card"><p class="kicker">03 / HOW WE KEEP UP</p><h2>Automated discovery.<br><span class="accent">Human judgment.</span></h2><p>Each day, a lightweight bot searches new arXiv metadata, deduplicates it and opens reviewable candidates. Maintainers verify the scope, update mechanism, date, and code before an entry joins the curated index.</p><div class="process"><span>arXiv</span><b>→</b><span>Candidate PR</span><b>→</b><span>Review</span><b>→</b><span>Catalog + RSS</span></div></div><div class="contribute-card"><p class="kicker">OPEN COMMUNITY</p><h3>Research moves fast.<br>Help the map keep up.</h3><p>Know a missing paper, better implementation, or taxonomy correction? Contributions are welcome.</p><a class="primary-btn" href="../CONTRIBUTING.md" data-repo-file="CONTRIBUTING.md">Contribution guide <span aria-hidden="true">↗</span></a><div class="smallprint">The live site is compiled from an auditable JSON catalog. No user accounts or tracking pixels.</div></div></section>
-    </main>
-    <footer><div class="footer-brand">✳ awesomeTTT<span>.</span></div><span>Curated with care for the research community · <span id="year-footer">2026</span></span><a href="https://github.com/huskydoge/Awesome-Loop-Models" target="_blank" rel="noopener noreferrer">Inspired by Awesome Loop Models ↗</a></footer>
-  </div>
+      </form>
+      <p id="count" class="sr-only" role="status"></p>
+      <div id="list"></div>
+      <noscript>Enable JavaScript to browse, or <a href="https://github.com/Liyining-ai/awesome-ttt">read the Markdown catalog</a>.</noscript>
+      <div id="empty" hidden><h2></h2><p></p><button type="button" data-label="clear">Clear filters</button></div>
+      <button type="button" id="more" hidden></button>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span data-label="note">Auto-discovered entries await review. Saves stay in this browser.</span>
+    <a data-label="scope" href="https://github.com/Liyining-ai/awesome-ttt/blob/main/TAXONOMY.md">Scope</a>
+    <a data-label="contribute" href="https://github.com/Liyining-ai/awesome-ttt/blob/main/CONTRIBUTING.md">Contribute</a>
+    <a data-label="curatedFeed" href="./feed.xml">Curated RSS</a>
+  </footer>
 </body>
 </html>

@@ -1,6 +1,6 @@
-# 🧠 Awesome Test-Time Training (TTT) · 中文介绍
+# Awesome Test-Time Training (TTT) · 中文介绍
 
-[English](./README.md) · [交互式论文浏览器](./site/index.html) · [最新论文](./LATEST.md) · [贡献指南](./CONTRIBUTING.md)
+[English](./README.md) · [论文与博客](https://liyining-ai.github.io/awesome-ttt/) · [精选论文](./LATEST.md) · [每日订阅](https://liyining-ai.github.io/awesome-ttt/latest.xml) · [贡献指南](./CONTRIBUTING.md)
 
 这是一个**持续维护的 Test-Time Training（测试时训练）研究追踪项目**，特别关注大模型的长上下文建模、fast weights、非线性记忆、在线更新机制、并行化与工程实现。
 
@@ -14,19 +14,24 @@
 
 **不纳入**只增加思考 token、只做采样搜索、普通 RAG、没有测试时参数更新的项目。具体边界见 [TAXONOMY.md](./TAXONOMY.md)。
 
-## 核心特性
+## 每日更新
 
-每日报送机制由 GitHub Actions 在部署后触发：自动扫描 arXiv，筛选候选论文并提交审核 PR。**自动发现不等于自动收录**，正式目录经维护者核验后更新。交互式网页支持关键词搜索、年份与类别筛选、代码可用性筛选、研究时间线；无需安装前端框架。
+工作流合入主分支并启用 GitHub Pages 后，计划在北京时间每天 **12:18** 检查 arXiv 和[研究博客订阅源](./data/sources.json)。GitHub 排队可能造成延迟。点击网页上的检查日期可以查看每个来源最近一次成功获取的日期。
 
-## 如何使用
+自动发现的论文和博客会标记为「自动发现」，供读者及时浏览。选择「筛选 → 收录状态 → 精选」可只看人工审核的内容。网页支持中英文界面、按作者或关键词搜索、研究方向和年份筛选，以及仅保存在当前浏览器的收藏。论文和博客保留原文标题。
 
-下载仓库后直接打开 `site/index.html`。修改 `data/papers.json` 后，执行：
+## 本地使用
 
-```bash
-python3 scripts/build.py
-python3 -m unittest discover -s tests -v
+下载仓库后打开 `site/index.html` 即可离线浏览。使用 Python 3.10 或更高版本运行下列命令。
+
+```sh
+# 可选，联网试跑，不写入文件
+python scripts/discover.py --dry-run
+
+# 修改 data/papers.json 或 data/blogs.json 后重新构建
+python scripts/build.py
+python -m unittest discover -s tests -v
+python scripts/build.py --check
 ```
 
-生成的 `README.md`、站点索引、`LATEST.md` 和 RSS 会自动保持一致。发布与自动更新部署步骤见 [MAINTAINERS.md](./MAINTAINERS.md)。
-
-欢迎通过 Issue / Pull Request 推荐论文、补充官方代码或纠正元信息。我们更重视**论文来源可靠、分类准确、系统性和可长期维护**，而不单纯追求条目数量。
+[发布与自动更新指南](./MAINTAINERS.md) · [推荐论文与博客](./CONTRIBUTING.md) · [仅订阅精选论文](https://liyining-ai.github.io/awesome-ttt/feed.xml)
