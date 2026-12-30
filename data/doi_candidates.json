@@ -1,5 +1,13 @@
 [
   {
+    "title": "Test-time training in molecular machine learning: insights from molecular property prediction",
+    "date": "2026-12-29",
+    "url": "https://doi.org/10.26434/chemrxiv.15015100/v1",
+    "venue": "ChemRxiv",
+    "authors": "Hosein Fooladi, Miriam Mathea, Johannes Kirchmair",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "title": "Position as Structure: Scaling Attention-Free, Position-Encoding-Free Language Models via Dyadic Fenwick Trees and Associative Fast-Weight Memory",
     "date": "2026-12-22",
     "url": "https://doi.org/10.5281/zenodo.25514621",

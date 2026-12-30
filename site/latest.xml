@@ -5,6 +5,15 @@
     <link>https://liyining-ai.github.io/awesome-ttt/</link>
     <description>Test-time training research. Automatic matches are marked unreviewed.</description>
     <item>
+      <title>[Unreviewed] Test-time training in molecular machine learning: insights from molecular property prediction</title>
+      <link>https://doi.org/10.26434/chemrxiv.15015100/v1</link>
+      <guid isPermaLink="false">https://doi.org/10.26434/chemrxiv.15015100/v1</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>ChemRxiv · Unreviewed — Hosein Fooladi, Miriam Mathea, Johannes Kirchmair</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation</title>
       <link>https://arxiv.org/abs/2612.44892</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.44892</guid>
@@ -893,15 +902,6 @@
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Yi Luo, Yike Guo, Wenxuan Li, Zongwei Zhou, Rui Zhang et al.</description>
       <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] ViT3Flow: A Test-Time Training Transformer MeanFlow for Postoperative Radiograph Synthesis in Scoliosis</title>
-      <link>https://arxiv.org/abs/2609.05579</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.05579</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Rui Tang, Sicheng Yang, Moxin Zhao, Hongqiu Wang, Guankun Wang et al.</description>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

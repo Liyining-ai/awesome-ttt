@@ -9,13 +9,13 @@
 <!-- CATALOG:START -->
 ## Recent papers and posts
 
-**248 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
+**249 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
 
 | Published | Type | Title |
 | :--- | :--- | :--- |
+| 2026-12-29 | Paper · Auto | [Test-time training in molecular machine learning: insights from molecular property prediction](https://doi.org/10.26434/chemrxiv.15015100/v1) |
 | 2026-12-28 | Paper · Auto | [Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation](https://arxiv.org/abs/2612.44892) |
 | 2026-12-28 | Paper · Auto | [DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency](https://arxiv.org/abs/2612.44342) |
-| 2026-12-28 | Paper · Auto | [Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery](https://arxiv.org/abs/2612.44312) |
 | 2026-12-16 | Blog · Auto | [Test-Time Generation](https://zefancai.com/en/blog/ttg/) |
 | 2026-12-02 | Blog · Curated | [Universal Test-Time Training](https://zefancai.com/en/blog/uttt/) |
 <!-- CATALOG:END -->
