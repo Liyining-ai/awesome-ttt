@@ -1,5 +1,20 @@
 [
   {
+    "arxiv": "2612.48634",
+    "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+    "authors": "Yuan Zhuang, Robert P. Trevino, Dan Klarman, Dongjin Song, Fei Miao et al.",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "paper": "https://arxiv.org/abs/2612.48634",
+    "keywords": [
+      "test time training",
+      "fast weight",
+      "long context"
+    ],
+    "first_seen": "2026-12-31",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.44892",
     "title": "Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation",
     "authors": "Yachen Gao, Kengyi Wang, Wenxiao Wu, Yanwei Fu, Xinwei Sun",

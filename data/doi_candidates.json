@@ -1,5 +1,21 @@
 [
   {
+    "title": "Breaking Silent Collapse in Deep Test-Time-Training Memories: SVD-Free Spectral Isotropy and Direction Repulsion",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.5281/zenodo.25799426",
+    "venue": "Zenodo",
+    "authors": "Laerti Shabani",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "title": "HybridBrain: Linear-Time Language Modeling via Hebbian Fast-Weight Memory, Sliding-Window Attention, and SwiGLU",
+    "date": "2026-12-30",
+    "url": "https://doi.org/10.5281/zenodo.25792138",
+    "venue": "Zenodo",
+    "authors": "Naveen Chikile",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "title": "Test-time training in molecular machine learning: insights from molecular property prediction",
     "date": "2026-12-29",
     "url": "https://doi.org/10.26434/chemrxiv.15015100/v1",

@@ -9,13 +9,13 @@
 <!-- CATALOG:START -->
 ## Recent papers and posts
 
-**249 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
+**252 papers** (24 curated) · **6 blog posts** · Daily search at 04:18 UTC. Automatic matches await review.
 
 | Published | Type | Title |
 | :--- | :--- | :--- |
-| 2026-12-29 | Paper · Auto | [Test-time training in molecular machine learning: insights from molecular property prediction](https://doi.org/10.26434/chemrxiv.15015100/v1) |
-| 2026-12-28 | Paper · Auto | [Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation](https://arxiv.org/abs/2612.44892) |
-| 2026-12-28 | Paper · Auto | [DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency](https://arxiv.org/abs/2612.44342) |
+| 2026-12-30 | Paper · Auto | [AdaWrite: Adaptive Write Depth Routing for Test-Time Training](https://arxiv.org/abs/2612.48634) |
+| 2026-12-30 | Paper · Auto | [Breaking Silent Collapse in Deep Test-Time-Training Memories: SVD-Free Spectral Isotropy and Direction Repulsion](https://doi.org/10.5281/zenodo.25799426) |
+| 2026-12-30 | Paper · Auto | [HybridBrain: Linear-Time Language Modeling via Hebbian Fast-Weight Memory, Sliding-Window Attention, and SwiGLU](https://doi.org/10.5281/zenodo.25792138) |
 | 2026-12-16 | Blog · Auto | [Test-Time Generation](https://zefancai.com/en/blog/ttg/) |
 | 2026-12-02 | Blog · Curated | [Universal Test-Time Training](https://zefancai.com/en/blog/uttt/) |
 <!-- CATALOG:END -->

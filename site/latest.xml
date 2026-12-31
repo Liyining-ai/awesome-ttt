@@ -5,6 +5,33 @@
     <link>https://liyining-ai.github.io/awesome-ttt/</link>
     <description>Test-time training research. Automatic matches are marked unreviewed.</description>
     <item>
+      <title>[Unreviewed] AdaWrite: Adaptive Write Depth Routing for Test-Time Training</title>
+      <link>https://arxiv.org/abs/2612.48634</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.48634</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yuan Zhuang, Robert P. Trevino, Dan Klarman, Dongjin Song, Fei Miao et al.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] Breaking Silent Collapse in Deep Test-Time-Training Memories: SVD-Free Spectral Isotropy and Direction Repulsion</title>
+      <link>https://doi.org/10.5281/zenodo.25799426</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.25799426</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — Laerti Shabani</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] HybridBrain: Linear-Time Language Modeling via Hebbian Fast-Weight Memory, Sliding-Window Attention, and SwiGLU</title>
+      <link>https://doi.org/10.5281/zenodo.25792138</link>
+      <guid isPermaLink="false">https://doi.org/10.5281/zenodo.25792138</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>Zenodo · Unreviewed — Naveen Chikile</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] Test-time training in molecular machine learning: insights from molecular property prediction</title>
       <link>https://doi.org/10.26434/chemrxiv.15015100/v1</link>
       <guid isPermaLink="false">https://doi.org/10.26434/chemrxiv.15015100/v1</guid>
@@ -875,33 +902,6 @@
       <category>Curated</category>
       <description>arXiv 2026 · Curated — Meta-learns an initialization that compresses evolving user histories into lightweight semantic memory.</description>
       <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] Info3R: Information-Adaptive Test-Time Training for 3D Reconstruction</title>
-      <link>https://arxiv.org/abs/2609.21938</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.21938</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Sunghyun Baek, Hanna Bae, Minchan Kwon, Junmo Kim</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] TTTIR: Unlocking Instance-Specific State Evolution via Test-Time Training for Image Restoration</title>
-      <link>https://arxiv.org/abs/2609.26151</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.26151</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Kaihang Zheng, Jun Li, Hang Guo, Hongyu Chi, Zimo Liu et al.</description>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] LeCor: Learning to Be Corrected by Meta-Learned Test-Time Training for Interactive 3D Lung-Tumour Segmentation</title>
-      <link>https://arxiv.org/abs/2609.09477</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.09477</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Yi Luo, Yike Guo, Wenxuan Li, Zongwei Zhou, Rui Zhang et al.</description>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
