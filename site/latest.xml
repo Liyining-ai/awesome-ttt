@@ -5,6 +5,24 @@
     <link>https://liyining-ai.github.io/awesome-ttt/</link>
     <description>Test-time training research. Automatic matches are marked unreviewed.</description>
     <item>
+      <title>[Unreviewed] The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training</title>
+      <link>https://arxiv.org/abs/2612.50590</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.50590</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — Yakov Golovanev, Anastasiia Chaikova, Hassan Jbara, Volker Tresp, Yunpu Ma</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Unreviewed] TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation</title>
+      <link>https://arxiv.org/abs/2612.50049</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.50049</guid>
+      <category>paper</category>
+      <category>Unreviewed</category>
+      <description>arXiv · Unreviewed — YiPeng Chen, Zhichao Ye, Xiaoyu Zhang, Donghui Shen, Chaoran Tian et al.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>[Unreviewed] AdaWrite: Adaptive Write Depth Routing for Test-Time Training</title>
       <link>https://arxiv.org/abs/2612.48634</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.48634</guid>
@@ -884,24 +902,6 @@
       <category>Unreviewed</category>
       <description>arXiv · Unreviewed — Bo Liu, Qiang Liu</description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Unreviewed] Position Aware Layer Queries for Test Time Training in Vision Language Models</title>
-      <link>https://arxiv.org/abs/2609.34021</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.34021</guid>
-      <category>paper</category>
-      <category>Unreviewed</category>
-      <description>arXiv · Unreviewed — Rajat Modi, Priyank Pathak, Xin Liang, Yogesh Singh Rawat</description>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ProTTT: Learning to Learn Semantic User Memory with Test-Time Training</title>
-      <link>https://arxiv.org/abs/2609.32564</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.32564</guid>
-      <category>paper</category>
-      <category>Curated</category>
-      <description>arXiv 2026 · Curated — Meta-learns an initialization that compresses evolving user histories into lightweight semantic memory.</description>
-      <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

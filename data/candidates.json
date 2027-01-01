@@ -1,5 +1,31 @@
 [
   {
+    "arxiv": "2612.50590",
+    "title": "The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training",
+    "authors": "Yakov Golovanev, Anastasiia Chaikova, Hassan Jbara, Volker Tresp, Yunpu Ma",
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "paper": "https://arxiv.org/abs/2612.50590",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2027-01-01",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
+    "arxiv": "2612.50049",
+    "title": "TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation",
+    "authors": "YiPeng Chen, Zhichao Ye, Xiaoyu Zhang, Donghui Shen, Chaoran Tian et al.",
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "paper": "https://arxiv.org/abs/2612.50049",
+    "keywords": [
+      "test time training"
+    ],
+    "first_seen": "2027-01-01",
+    "status": "UNVERIFIED — requires human review"
+  },
+  {
     "arxiv": "2612.48634",
     "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
     "authors": "Yuan Zhuang, Robert P. Trevino, Dan Klarman, Dongjin Song, Fei Miao et al.",

@@ -9,13 +9,13 @@
 <!-- CATALOG:START -->
 ## 近期论文与博客
 
-**252 篇论文**（含 24 篇精选） · **6 篇博客** · 每天北京时间 12:18 检索。自动发现的条目待审核。
+**254 篇论文**（含 24 篇精选） · **6 篇博客** · 每天北京时间 12:18 检索。自动发现的条目待审核。
 
 | 发布日期 | 类型 | 标题 |
 | :--- | :--- | :--- |
+| 2026-12-31 | 论文 · 自动 | [The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training](https://arxiv.org/abs/2612.50590) |
+| 2026-12-31 | 论文 · 自动 | [TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation](https://arxiv.org/abs/2612.50049) |
 | 2026-12-30 | 论文 · 自动 | [AdaWrite: Adaptive Write Depth Routing for Test-Time Training](https://arxiv.org/abs/2612.48634) |
-| 2026-12-30 | 论文 · 自动 | [Breaking Silent Collapse in Deep Test-Time-Training Memories: SVD-Free Spectral Isotropy and Direction Repulsion](https://doi.org/10.5281/zenodo.25799426) |
-| 2026-12-30 | 论文 · 自动 | [HybridBrain: Linear-Time Language Modeling via Hebbian Fast-Weight Memory, Sliding-Window Attention, and SwiGLU](https://doi.org/10.5281/zenodo.25792138) |
 | 2026-12-16 | 博客 · 自动 | [Test-Time Generation](https://zefancai.com/en/blog/ttg/) |
 | 2026-12-02 | 博客 · 精选 | [Universal Test-Time Training](https://zefancai.com/en/blog/uttt/) |
 <!-- CATALOG:END -->

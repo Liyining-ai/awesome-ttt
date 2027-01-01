@@ -9,6 +9,7 @@ Historical matches count toward the total with a separate subtotal. On 2026-12-2
 <!-- RUNS -->
 | Date | Trigger | Sources checked | New papers | New posts |
 | :--- | :--- | ---: | ---: | ---: |
+| 2027-01-01 | [Scheduled](https://github.com/Liyining-ai/awesome-ttt/actions/runs/53141602654) | 14/14 (history checked) | 2 | 0 |
 | 2026-12-31 | [Scheduled](https://github.com/Liyining-ai/awesome-ttt/actions/runs/52964700207) | 14/14 | 3 | 0 |
 | 2026-12-30 | [Scheduled](https://github.com/Liyining-ai/awesome-ttt/actions/runs/52745299929) | 14/14 | 1 | 0 |
 | 2026-12-29 | [Scheduled](https://github.com/Liyining-ai/awesome-ttt/actions/runs/52523786878) | 14/14 | 3 | 0 |
